@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "MyHotels.API\\MyHotels.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ProdutosBlazor\\MyHotels.Cliente.Blazor.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

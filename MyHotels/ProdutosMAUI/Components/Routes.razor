@@ -1,0 +1,13 @@
+﻿@using System.Reflection
+@using Microsoft.AspNetCore.Components.Routing
+@using MyHotels.RCL.Comum.Layout
+@using MyHotels.Cliente.MAUI
+@namespace MyHotels.Cliente.MAUI.Components
+
+<Router AppAssembly="@typeof(MauiProgram).Assembly"
+        AdditionalAssemblies="@(new Assembly[] { typeof(MyHotels.RCL.Comum._Imports).Assembly, typeof(RCLAlojamentos._Imports).Assembly, typeof(RCLReservas._Imports).Assembly })">
+    <Found Context="routeData">
+        <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)" />
+        <FocusOnNavigate RouteData="@routeData" Selector="h1" />
+    </Found>
+</Router>

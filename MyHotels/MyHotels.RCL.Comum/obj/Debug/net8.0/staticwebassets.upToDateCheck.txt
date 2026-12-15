@@ -1,0 +1,3 @@
+wwwroot\background.png
+wwwroot\css\myhotels.css
+wwwroot\exampleJsInterop.js

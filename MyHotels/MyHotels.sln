@@ -7,6 +7,18 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyHotels.Gestao", "MyHotels
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyHotels.API", "MyHotels.API\MyHotels.API.csproj", "{EF08C288-0E58-43FC-8BC7-887F16C0CB11}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyHotels.Cliente.MAUI", "ProdutosMAUI\MyHotels.Cliente.MAUI.csproj", "{75C50E49-E0DC-47F4-8D9E-678DF4734E14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyHotels.Cliente.Blazor", "ProdutosBlazor\MyHotels.Cliente.Blazor.csproj", "{05F62BD9-88C6-41C6-B429-09A7E85E46C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyHotels.RCL.API", "MyHotels.RCL.API\MyHotels.RCL.API.csproj", "{C7CE3611-CCE2-460A-BD5E-C1CB4B30C4DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyHotels.RCL.Comum", "MyHotels.RCL.Comum\MyHotels.RCL.Comum.csproj", "{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RCLAlojamentos", "RCLAlojamentos\RCLAlojamentos.csproj", "{AD1A2D69-1D66-421A-973A-0AF60A1DBA45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RCLReservas", "RCLReservas\RCLReservas.csproj", "{627112C5-28E9-4CB7-B714-F9A931FC5188}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +33,32 @@ Global
 		{EF08C288-0E58-43FC-8BC7-887F16C0CB11}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EF08C288-0E58-43FC-8BC7-887F16C0CB11}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EF08C288-0E58-43FC-8BC7-887F16C0CB11}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75C50E49-E0DC-47F4-8D9E-678DF4734E14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75C50E49-E0DC-47F4-8D9E-678DF4734E14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75C50E49-E0DC-47F4-8D9E-678DF4734E14}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{75C50E49-E0DC-47F4-8D9E-678DF4734E14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75C50E49-E0DC-47F4-8D9E-678DF4734E14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75C50E49-E0DC-47F4-8D9E-678DF4734E14}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{05F62BD9-88C6-41C6-B429-09A7E85E46C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05F62BD9-88C6-41C6-B429-09A7E85E46C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05F62BD9-88C6-41C6-B429-09A7E85E46C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05F62BD9-88C6-41C6-B429-09A7E85E46C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7CE3611-CCE2-460A-BD5E-C1CB4B30C4DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7CE3611-CCE2-460A-BD5E-C1CB4B30C4DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7CE3611-CCE2-460A-BD5E-C1CB4B30C4DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7CE3611-CCE2-460A-BD5E-C1CB4B30C4DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD1A2D69-1D66-421A-973A-0AF60A1DBA45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD1A2D69-1D66-421A-973A-0AF60A1DBA45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD1A2D69-1D66-421A-973A-0AF60A1DBA45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD1A2D69-1D66-421A-973A-0AF60A1DBA45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{627112C5-28E9-4CB7-B714-F9A931FC5188}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{627112C5-28E9-4CB7-B714-F9A931FC5188}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{627112C5-28E9-4CB7-B714-F9A931FC5188}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{627112C5-28E9-4CB7-B714-F9A931FC5188}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

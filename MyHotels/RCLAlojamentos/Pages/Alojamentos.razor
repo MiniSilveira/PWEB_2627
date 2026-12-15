@@ -1,0 +1,98 @@
+@page "/alojamentos"
+@inject ApiLeituraService ApiService
+
+<h2>Alojamentos</h2>
+
+<div style="display: flex; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap;">
+    <select @bind="categoriaSelecionadaId" @bind:after="CarregarAlojamentosAsync">
+        <option value="">Todas as categorias</option>
+        @foreach (var cat in categorias)
+        {
+            <option value="@cat.Id">@cat.Nome</option>
+        }
+    </select>
+
+    <input type="text" @bind="textoPesquisa" placeholder="Pesquisar alojamento..." />
+    <button type="button" @onclick="CarregarAlojamentosAsync">Pesquisar</button>
+</div>
+
+@if (aCarregar)
+{
+    <p>A carregar dados da API...</p>
+}
+else if (!string.IsNullOrWhiteSpace(mensagemErro))
+{
+    <p style="color: #b32121;">@mensagemErro</p>
+}
+else if (alojamentos.Count == 0)
+{
+    <p>Não foram encontrados alojamentos.</p>
+}
+else
+{
+    <ul>
+        @foreach (var item in alojamentos)
+        {
+            <li>
+                <strong>@item.Nome</strong> — @item.PrecoBase.ToString("0.00") €
+                @if (!string.IsNullOrWhiteSpace(item.Descricao))
+                {
+                    <div><small>@item.Descricao</small></div>
+                }
+            </li>
+        }
+    </ul>
+}
+
+@code {
+    private List<CategoriaItemDto> categorias = new();
+    private List<AlojamentoItemDto> alojamentos = new();
+    private int? categoriaSelecionadaId;
+    private string? textoPesquisa;
+    private bool aCarregar = true;
+    private string? mensagemErro;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await CarregarTudoAsync();
+    }
+
+    private async Task CarregarTudoAsync()
+    {
+        aCarregar = true;
+        mensagemErro = null;
+
+        try
+        {
+            categorias = await ApiService.ObterCategoriasAsync();
+            alojamentos = await ApiService.ObterAlojamentosAsync(categoriaSelecionadaId, textoPesquisa);
+        }
+        catch (Exception ex)
+        {
+            mensagemErro = $"Não foi possível comunicar com a API: {ex.Message}";
+        }
+        finally
+        {
+            aCarregar = false;
+        }
+    }
+
+    private async Task CarregarAlojamentosAsync()
+    {
+        aCarregar = true;
+        mensagemErro = null;
+
+        try
+        {
+            alojamentos = await ApiService.ObterAlojamentosAsync(categoriaSelecionadaId, textoPesquisa);
+        }
+        catch (Exception ex)
+        {
+            mensagemErro = $"Não foi possível carregar os alojamentos: {ex.Message}";
+        }
+        finally
+        {
+            aCarregar = false;
+        }
+    }
+}
