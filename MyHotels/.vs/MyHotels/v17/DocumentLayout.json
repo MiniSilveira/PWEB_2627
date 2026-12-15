@@ -3,6 +3,66 @@
   "WorkspaceRootPath": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}|MyHotels.RCL.Comum\\MyHotels.RCL.Comum.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\myhotels.rcl.comum\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}|MyHotels.RCL.Comum\\MyHotels.RCL.Comum.csproj|solutionrelative:myhotels.rcl.comum\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\produtosmaui\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|solutionrelative:produtosmaui\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F62BD9-88C6-41C6-B429-09A7E85E46C9}|ProdutosBlazor\\MyHotels.Cliente.Blazor.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\produtosblazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05F62BD9-88C6-41C6-B429-09A7E85E46C9}|ProdutosBlazor\\MyHotels.Cliente.Blazor.csproj|solutionrelative:produtosblazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}|MyHotels.RCL.Comum\\MyHotels.RCL.Comum.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\myhotels.rcl.comum\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}|MyHotels.RCL.Comum\\MyHotels.RCL.Comum.csproj|solutionrelative:myhotels.rcl.comum\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F62BD9-88C6-41C6-B429-09A7E85E46C9}|ProdutosBlazor\\MyHotels.Cliente.Blazor.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\produtosblazor\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05F62BD9-88C6-41C6-B429-09A7E85E46C9}|ProdutosBlazor\\MyHotels.Cliente.Blazor.csproj|solutionrelative:produtosblazor\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}|MyHotels.RCL.Comum\\MyHotels.RCL.Comum.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\myhotels.rcl.comum\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFED342-0B3B-4CA3-BD8F-2B11B6145FAA}|MyHotels.RCL.Comum\\MyHotels.RCL.Comum.csproj|solutionrelative:myhotels.rcl.comum\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\produtosmaui\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|solutionrelative:produtosmaui\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\produtosmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|solutionrelative:produtosmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB122F8B-2B87-48CA-AC94-BD3FCF087841}|MyHotels.Gestao\\MyHotels.Gestao.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\myhotels.gestao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB122F8B-2B87-48CA-AC94-BD3FCF087841}|MyHotels.Gestao\\MyHotels.Gestao.csproj|solutionrelative:myhotels.gestao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB122F8B-2B87-48CA-AC94-BD3FCF087841}|MyHotels.Gestao\\MyHotels.Gestao.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\myhotels.gestao\\data\\inicializacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB122F8B-2B87-48CA-AC94-BD3FCF087841}|MyHotels.Gestao\\MyHotels.Gestao.csproj|solutionrelative:myhotels.gestao\\data\\inicializacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProdutosMAUI\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\produtosmaui\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|solutionrelative:produtosmaui\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\produtosmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75C50E49-E0DC-47F4-8D9E-678DF4734E14}|ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj|solutionrelative:produtosmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF08C288-0E58-43FC-8BC7-887F16C0CB11}|MyHotels.API\\MyHotels.API.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\myhotels.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF08C288-0E58-43FC-8BC7-887F16C0CB11}|MyHotels.API\\MyHotels.API.csproj|solutionrelative:myhotels.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB122F8B-2B87-48CA-AC94-BD3FCF087841}|MyHotels.Gestao\\MyHotels.Gestao.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\myhotels.gestao\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DB122F8B-2B87-48CA-AC94-BD3FCF087841}|MyHotels.Gestao\\MyHotels.Gestao.csproj|solutionrelative:myhotels.gestao\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{627112C5-28E9-4CB7-B714-F9A931FC5188}|RCLReservas\\RCLReservas.csproj|c:\\users\\minis\\documents\\github\\pweb_2627\\myhotels\\rclreservas\\reservas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{627112C5-28E9-4CB7-B714-F9A931FC5188}|RCLReservas\\RCLReservas.csproj|solutionrelative:rclreservas\\reservas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -75,6 +135,201 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "MyHotels.RCL.Comum\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\Pages\\Home.razor",
+              "RelativeToolTip": "MyHotels.RCL.Comum\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T05:28:13.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ProdutosMAUI\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\wwwroot\\index.html",
+              "RelativeToolTip": "ProdutosMAUI\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-15T05:16:25.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "MyHotels.RCL.Comum\\wwwroot\\app.css",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\app.css",
+              "RelativeToolTip": "MyHotels.RCL.Comum\\wwwroot\\app.css",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAAJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-15T05:13:40.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosBlazor\\Components\\App.razor",
+              "RelativeDocumentMoniker": "ProdutosBlazor\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosBlazor\\Components\\App.razor",
+              "RelativeToolTip": "ProdutosBlazor\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T05:12:28.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosBlazor\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "ProdutosBlazor\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosBlazor\\Components\\Routes.razor",
+              "RelativeToolTip": "ProdutosBlazor\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T05:15:58.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "MyHotels.RCL.Comum\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "MyHotels.RCL.Comum\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T05:06:56.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "ProdutosMAUI\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\Components\\Routes.razor",
+              "RelativeToolTip": "ProdutosMAUI\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T05:01:38.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\MainPage.xaml",
+              "RelativeDocumentMoniker": "ProdutosMAUI\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\MainPage.xaml",
+              "RelativeToolTip": "ProdutosMAUI\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-15T04:59:23.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.Gestao\\Program.cs",
+              "RelativeDocumentMoniker": "MyHotels.Gestao\\Program.cs",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.Gestao\\Program.cs",
+              "RelativeToolTip": "MyHotels.Gestao\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T04:55:17.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Inicializacao.cs",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.Gestao\\Data\\Inicializacao.cs",
+              "RelativeDocumentMoniker": "MyHotels.Gestao\\Data\\Inicializacao.cs",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.Gestao\\Data\\Inicializacao.cs",
+              "RelativeToolTip": "MyHotels.Gestao\\Data\\Inicializacao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T04:54:20.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ProdutosMAUI\\Platforms\\Windows\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeToolTip": "ProdutosMAUI\\Platforms\\Windows\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T04:49:43.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "ProdutosMAUI\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "ProdutosMAUI\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T04:48:50.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ProdutosMAUI\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\App.xaml.cs",
+              "RelativeToolTip": "ProdutosMAUI\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T04:46:57.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.API\\appsettings.json",
+              "RelativeDocumentMoniker": "MyHotels.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.API\\appsettings.json",
+              "RelativeToolTip": "MyHotels.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T04:44:59.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.Gestao\\appsettings.json",
+              "RelativeDocumentMoniker": "MyHotels.Gestao\\appsettings.json",
+              "ToolTip": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.Gestao\\appsettings.json",
+              "RelativeToolTip": "MyHotels.Gestao\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T04:44:19.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "Reservas.razor",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLReservas\\Reservas.razor",
               "RelativeDocumentMoniker": "RCLReservas\\Reservas.razor",
@@ -87,7 +342,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 16,
               "Title": "LinhaReservaItem.cs",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLReservas\\Models\\LinhaReservaItem.cs",
               "RelativeDocumentMoniker": "RCLReservas\\Models\\LinhaReservaItem.cs",
@@ -99,7 +354,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 17,
               "Title": "_Imports.razor",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLReservas\\_Imports.razor",
               "RelativeDocumentMoniker": "RCLReservas\\_Imports.razor",
@@ -111,7 +366,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 20,
               "Title": "ProdutoDto.cs",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.API\\DTOs\\ProdutoDto.cs",
               "RelativeDocumentMoniker": "MyHotels.API\\DTOs\\ProdutoDto.cs",
@@ -123,7 +378,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 18,
               "Title": "Alojamentos.razor",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLAlojamentos\\Pages\\Alojamentos.razor",
               "RelativeDocumentMoniker": "RCLAlojamentos\\Pages\\Alojamentos.razor",
@@ -135,7 +390,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 21,
               "Title": "_Imports.razor",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLAlojamentos\\_Imports.razor",
               "RelativeDocumentMoniker": "RCLAlojamentos\\_Imports.razor",
@@ -147,7 +402,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 19,
               "Title": "AlojamentoItemDto.cs",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.API\\Models\\AlojamentoItemDto.cs",
               "RelativeDocumentMoniker": "MyHotels.RCL.API\\Models\\AlojamentoItemDto.cs",
@@ -159,7 +414,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 24,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosBlazor\\Program.cs",
               "RelativeDocumentMoniker": "ProdutosBlazor\\Program.cs",
@@ -171,7 +426,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 25,
               "Title": "MauiProgram.cs",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\MauiProgram.cs",
               "RelativeDocumentMoniker": "ProdutosMAUI\\MauiProgram.cs",
@@ -183,7 +438,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 23,
               "Title": "ApiLeituraService.cs",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.API\\ApiLeituraService.cs",
               "RelativeDocumentMoniker": "MyHotels.RCL.API\\ApiLeituraService.cs",
@@ -195,7 +450,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 22,
               "Title": "MyHotels.RCL.API.csproj",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.API\\MyHotels.RCL.API.csproj",
               "RelativeDocumentMoniker": "MyHotels.RCL.API\\MyHotels.RCL.API.csproj",
@@ -207,7 +462,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 26,
               "Title": "CategoriaItemDto.cs",
               "DocumentMoniker": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.API\\Models\\CategoriaItemDto.cs",
               "RelativeDocumentMoniker": "MyHotels.RCL.API\\Models\\CategoriaItemDto.cs",

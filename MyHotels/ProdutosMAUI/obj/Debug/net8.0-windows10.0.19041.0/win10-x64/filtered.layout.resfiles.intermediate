@@ -1,3 +1,6 @@
+wwwroot\_content\MyHotels.RCL.API\background.png
+wwwroot\_content\MyHotels.RCL.API\exampleJsInterop.js
+wwwroot\_content\MyHotels.RCL.Comum\app.css
 Components\Layout\MainLayout.razor.css
 Components\Layout\NavMenu.razor.css
 OpenSans-Regular.ttf
@@ -57,11 +60,15 @@ splashSplashScreen.scale-125.png
 splashSplashScreen.scale-150.png
 splashSplashScreen.scale-200.png
 splashSplashScreen.scale-400.png
-wwwroot\ProdutosMAUI.styles.css
-wwwroot\ProdutosMAUI.h55ysl1cy6.bundle.scp.css
+wwwroot\MyHotels.Cliente.MAUI.styles.css
+wwwroot\MyHotels.Cliente.MAUI.nwqo5goohx.bundle.scp.css
 AboutAssets.txt
 wwwroot\css\app.css
 wwwroot\css\bootstrap\bootstrap.min.css
 wwwroot\css\bootstrap\bootstrap.min.css.map
 wwwroot\favicon.png
 wwwroot\index.html
+wwwroot\_content\RCLAlojamentos\background.png
+wwwroot\_content\RCLAlojamentos\exampleJsInterop.js
+wwwroot\_content\RCLReservas\background.png
+wwwroot\_content\RCLReservas\exampleJsInterop.js

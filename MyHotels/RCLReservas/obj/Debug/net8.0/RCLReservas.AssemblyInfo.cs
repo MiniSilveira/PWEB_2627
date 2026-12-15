@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RCLReservas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ced94f18af856a67e0fd9e25b28ffed31728252")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66bfac6d1077d8868b2710135bd6699542ba6d98")]
 [assembly: System.Reflection.AssemblyProductAttribute("RCLReservas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RCLReservas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

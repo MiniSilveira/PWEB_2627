@@ -92,12 +92,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>w8saysgef0</Fingerprint>
-      <Integrity>gICf+mVDr52aYjPUES/MwlAsgKWHuz7BzJSJYANwHrM=</Integrity>
+      <Fingerprint>1jaenqc9w1</Fingerprint>
+      <Integrity>zUsV8DUdg6dexnL+lPrzmk0+EIUyJsznVpIS7TLzwoA=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <FileLength>964</FileLength>
-      <LastWriteTime>Sat, 05 Dec 2026 01:41:49 GMT</LastWriteTime>
+      <FileLength>796</FileLength>
+      <LastWriteTime>Tue, 15 Dec 2026 05:23:08 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.Cliente.MAUI.styles.css'))">
@@ -117,7 +117,7 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <FileLength>5481</FileLength>
-      <LastWriteTime>Sat, 05 Dec 2026 01:25:56 GMT</LastWriteTime>
+      <LastWriteTime>Tue, 15 Dec 2026 05:18:37 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.Cliente.MAUI.styles.css'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>
