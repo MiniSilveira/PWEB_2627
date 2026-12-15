@@ -1,16 +1,8 @@
 {
   "Files": [
     {
-      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\background.png",
-      "PackagePath": "staticwebassets\\background.png"
-    },
-    {
-      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\css\\myhotels.css",
-      "PackagePath": "staticwebassets\\css\\myhotels.css"
-    },
-    {
-      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\exampleJsInterop.js",
-      "PackagePath": "staticwebassets\\exampleJsInterop.js"
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
     },
     {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MyHotels.RCL.Comum.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
