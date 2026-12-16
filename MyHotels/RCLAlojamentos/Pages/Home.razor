@@ -1,0 +1,85 @@
+@page "/"
+@* Home: friso de categorias, friso de alojamentos e um alojamento em destaque.
+   Está na RCLAlojamentos: é a MESMA página na Web e no MAUI. *@
+@inject ICategoriasApi CategoriasApi
+@inject IAlojamentosApi AlojamentosApi
+
+<PageTitle>MyHotels</PageTitle>
+
+@if (erro is not null)
+{
+    <div class="caixa-erro" role="alert">
+        <span>@erro</span>
+        <button class="btn-secundario" @onclick="CarregarAsync">Tentar outra vez</button>
+    </div>
+}
+else if (categorias is null || alojamentos is null)
+{
+    <Carregando Texto="A abrir o MyHotels..." />
+}
+else
+{
+    <Carrossel Itens="categorias" Titulo="Categorias">
+        <ItemTemplate Context="categoria">
+            <CartaoCategoria Categoria="categoria" />
+        </ItemTemplate>
+    </Carrossel>
+
+    <Carrossel Itens="alojamentos" Titulo="Alojamentos" MostrarIndicadores="true">
+        <ItemTemplate Context="alojamento">
+            <CartaoAlojamento Alojamento="alojamento" />
+        </ItemTemplate>
+        <Vazio>
+            <p>Ainda não há alojamentos disponíveis. Volta mais tarde.</p>
+        </Vazio>
+    </Carrossel>
+
+    @if (destaque is not null)
+    {
+        <Destaque Alojamento="destaque" />
+    }
+}
+
+@code {
+    private List<CategoriaDto>? categorias;
+    private List<AlojamentoDto>? alojamentos;
+    private AlojamentoDto? destaque;
+    private string? erro;
+
+    protected override Task OnInitializedAsync() => CarregarAsync();
+
+    private async Task CarregarAsync()
+    {
+        erro = null;
+        categorias = null;
+        alojamentos = null;
+
+        // Os dois pedidos ao mesmo tempo.
+        var pedidoCategorias = CategoriasApi.ObterTodasAsync();
+        var pedidoAlojamentos = AlojamentosApi.ObterTodosAsync();
+        await Task.WhenAll(pedidoCategorias, pedidoAlojamentos);
+
+        var rCategorias = pedidoCategorias.Result;
+        var rAlojamentos = pedidoAlojamentos.Result;
+
+        if (!rCategorias.Sucesso || !rAlojamentos.Sucesso)
+        {
+            erro = rCategorias.Sucesso ? rAlojamentos.Mensagem : rCategorias.Mensagem;
+            return;
+        }
+
+        // "Todos" (id 0) primeiro, depois as categorias pela Ordem da Gestão.
+        categorias = [new CategoriaDto { Id = 0, Nome = "Todos" }, .. rCategorias.Dados!.OrderBy(c => c.Ordem)];
+
+        // Só os visíveis; os disponíveis primeiro.
+        alojamentos = rAlojamentos.Dados!
+            .Where(a => a.Visivel)
+            .OrderByDescending(a => a.Disponivel)
+            .ToList();
+
+        // Destaque aleatório, entre os disponíveis.
+        var candidatos = alojamentos.Where(a => a.Disponivel).ToList();
+        destaque = candidatos.Count == 0 ? null : candidatos[Random.Shared.Next(candidatos.Count)];
+    
+    }
+}

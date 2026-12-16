@@ -1,0 +1,50 @@
+﻿@* Janela por cima da página. Só Razor e CSS: igual na Web e no MAUI.
+   Fecha com ✕, Esc ou clique no fundo.
+   Com rodapé, as duas partes têm nome:
+   <Modal Titulo="..." Aberto="aberto" AoFechar="() => aberto = false">
+       <ChildContent>...</ChildContent>
+       <Rodape>...</Rodape>
+   </Modal> *@
+@if (Aberto)
+{
+    <div class="modal-fundo" @onclick="FecharAsync"></div>
+
+    <div class="modal-caixa" role="dialog" aria-modal="true" aria-label="@Titulo"
+         tabindex="-1" @ref="caixa" @onkeydown="TeclaAsync">
+        <header class="modal-topo">
+            <h2 class="modal-titulo">@Titulo</h2>
+            <button type="button" class="modal-fechar" title="Fechar" @onclick="FecharAsync">
+                <Icone Nome="fechar" Tamanho="20" Titulo="Fechar" />
+            </button>
+        </header>
+
+        <div class="modal-corpo">@ChildContent</div>
+
+        @if (Rodape is not null)
+        {
+            <footer class="modal-rodape">@Rodape</footer>
+        }
+    </div>
+}
+
+@code {
+    [Parameter] public string Titulo { get; set; } = "";
+    [Parameter] public bool Aberto { get; set; }
+    [Parameter] public EventCallback AoFechar { get; set; }
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+    [Parameter] public RenderFragment? Rodape { get; set; }
+
+    private ElementReference caixa;
+    private bool estavaAberto;
+
+    // Ao abrir, dá o foco à caixa para a tecla Esc chegar aqui.
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (Aberto && !estavaAberto)
+            await caixa.FocusAsync();
+        estavaAberto = Aberto;
+    }
+
+    private Task FecharAsync() => AoFechar.InvokeAsync();
+    private Task TeclaAsync(KeyboardEventArgs e) => e.Key == "Escape" ? FecharAsync() : Task.CompletedTask;
+}

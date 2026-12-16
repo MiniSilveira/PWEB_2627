@@ -17,7 +17,7 @@ namespace MyHotels.Gestao.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "8.0.22")
+                .HasAnnotation("ProductVersion", "8.0.23")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -268,6 +268,87 @@ namespace MyHotels.Gestao.Migrations
                     b.ToTable("Categorias");
                 });
 
+            modelBuilder.Entity("MyHotels.Gestao.Entities.Favorito", b =>
+                {
+                    b.Property<string>("UtilizadorId")
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<int>("ProdutoId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("DataAdicao")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("UtilizadorId", "ProdutoId");
+
+                    b.HasIndex("ProdutoId");
+
+                    b.ToTable("Favoritos");
+                });
+
+            modelBuilder.Entity("MyHotels.Gestao.Entities.LinhaReserva", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateOnly>("CheckIn")
+                        .HasColumnType("date");
+
+                    b.Property<DateOnly>("CheckOut")
+                        .HasColumnType("date");
+
+                    b.Property<string>("DetalheAlojamento")
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)");
+
+                    b.Property<int>("Noites")
+                        .HasColumnType("int");
+
+                    b.Property<string>("NomeAlojamento")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<decimal>("PrecoNoite")
+                        .HasColumnType("decimal(10,2)");
+
+                    b.Property<int>("ProdutoId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("Quantidade")
+                        .HasColumnType("int");
+
+                    b.Property<string>("RegimeNome")
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<int>("ReservaId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("TaxaIva")
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("TotalLinha")
+                        .HasColumnType("decimal(10,2)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ProdutoId");
+
+                    b.HasIndex("ReservaId");
+
+                    b.ToTable("LinhasReserva", t =>
+                        {
+                            t.HasCheckConstraint("CK_LinhasReserva_Datas", "[CheckOut] > [CheckIn]");
+
+                            t.HasCheckConstraint("CK_LinhasReserva_Quantidade", "[Quantidade] > 0");
+                        });
+                });
+
             modelBuilder.Entity("MyHotels.Gestao.Entities.ModoDisponibilizacao", b =>
                 {
                     b.Property<int>("Id")
@@ -351,6 +432,11 @@ namespace MyHotels.Gestao.Migrations
                     b.Property<decimal>("PrecoBase")
                         .HasColumnType("decimal(10,2)");
 
+                    b.Property<int>("TaxaIva")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .HasDefaultValue(6);
+
                     b.Property<string>("UrlImagem")
                         .HasMaxLength(200)
                         .HasColumnType("nvarchar(200)");
@@ -367,6 +453,129 @@ namespace MyHotels.Gestao.Migrations
                     b.ToTable("Produtos", t =>
                         {
                             t.HasCheckConstraint("CK_Produtos_PrecoBase", "[PrecoBase] > 0");
+
+                            t.HasCheckConstraint("CK_Produtos_TaxaIva", "[TaxaIva] IN (6, 13, 23)");
+                        });
+                });
+
+            modelBuilder.Entity("MyHotels.Gestao.Entities.Reserva", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("Data")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("DataDecisao")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("DataEnvioDocumentos")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("DataPagamento")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Estado")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<int?>("MoradaFaturacaoId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("MotivoRejeicao")
+                        .HasMaxLength(300)
+                        .HasColumnType("nvarchar(300)");
+
+                    b.Property<long?>("NifFaturacao")
+                        .HasColumnType("bigint");
+
+                    b.Property<string>("NomeCliente")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
+                    b.Property<string>("Numero")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("ReferenciaPagamento")
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<decimal>("Total")
+                        .HasColumnType("decimal(10,2)");
+
+                    b.Property<decimal>("TotalIva")
+                        .HasColumnType("decimal(10,2)");
+
+                    b.Property<decimal>("TotalSemIva")
+                        .HasColumnType("decimal(10,2)");
+
+                    b.Property<string>("UtilizadorId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MoradaFaturacaoId");
+
+                    b.HasIndex("Numero")
+                        .IsUnique();
+
+                    b.HasIndex("UtilizadorId");
+
+                    b.ToTable("Reservas", t =>
+                        {
+                            t.HasCheckConstraint("CK_Reservas_Total", "[Total] >= 0");
+                        });
+                });
+
+            modelBuilder.Entity("MyHotels.Gestao.Entities.ReservaItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateOnly>("CheckIn")
+                        .HasColumnType("date");
+
+                    b.Property<DateOnly>("CheckOut")
+                        .HasColumnType("date");
+
+                    b.Property<DateTime>("DataAdicao")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("ProdutoId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("Quantidade")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UtilizadorId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ProdutoId");
+
+                    b.HasIndex("UtilizadorId", "ProdutoId")
+                        .IsUnique();
+
+                    b.ToTable("ReservaItens", t =>
+                        {
+                            t.HasCheckConstraint("CK_ReservaItens_Datas", "[CheckOut] > [CheckIn]");
+
+                            t.HasCheckConstraint("CK_ReservaItens_Quantidade", "[Quantidade] > 0");
                         });
                 });
 
@@ -430,6 +639,42 @@ namespace MyHotels.Gestao.Migrations
                     b.Navigation("morada");
                 });
 
+            modelBuilder.Entity("MyHotels.Gestao.Entities.Favorito", b =>
+                {
+                    b.HasOne("MyHotels.Gestao.Entities.Produto", "Produto")
+                        .WithMany()
+                        .HasForeignKey("ProdutoId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("MyHotels.Gestao.Data.ApplicationUser", null)
+                        .WithMany()
+                        .HasForeignKey("UtilizadorId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Produto");
+                });
+
+            modelBuilder.Entity("MyHotels.Gestao.Entities.LinhaReserva", b =>
+                {
+                    b.HasOne("MyHotels.Gestao.Entities.Produto", "Produto")
+                        .WithMany()
+                        .HasForeignKey("ProdutoId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("MyHotels.Gestao.Entities.Reserva", "Reserva")
+                        .WithMany("Linhas")
+                        .HasForeignKey("ReservaId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Produto");
+
+                    b.Navigation("Reserva");
+                });
+
             modelBuilder.Entity("MyHotels.Gestao.Entities.Produto", b =>
                 {
                     b.HasOne("MyHotels.Gestao.Entities.Categoria", "Categoria")
@@ -447,6 +692,39 @@ namespace MyHotels.Gestao.Migrations
                     b.Navigation("ModoDisponibilizacao");
                 });
 
+            modelBuilder.Entity("MyHotels.Gestao.Entities.Reserva", b =>
+                {
+                    b.HasOne("MyHotels.Gestao.Entities.Morada", "MoradaFaturacao")
+                        .WithMany()
+                        .HasForeignKey("MoradaFaturacaoId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
+                    b.HasOne("MyHotels.Gestao.Data.ApplicationUser", null)
+                        .WithMany()
+                        .HasForeignKey("UtilizadorId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("MoradaFaturacao");
+                });
+
+            modelBuilder.Entity("MyHotels.Gestao.Entities.ReservaItem", b =>
+                {
+                    b.HasOne("MyHotels.Gestao.Entities.Produto", "Produto")
+                        .WithMany()
+                        .HasForeignKey("ProdutoId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("MyHotels.Gestao.Data.ApplicationUser", null)
+                        .WithMany()
+                        .HasForeignKey("UtilizadorId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Produto");
+                });
+
             modelBuilder.Entity("MyHotels.Gestao.Entities.Categoria", b =>
                 {
                     b.Navigation("Produtos");
@@ -455,6 +733,11 @@ namespace MyHotels.Gestao.Migrations
             modelBuilder.Entity("MyHotels.Gestao.Entities.ModoDisponibilizacao", b =>
                 {
                     b.Navigation("Produtos");
+                });
+
+            modelBuilder.Entity("MyHotels.Gestao.Entities.Reserva", b =>
+                {
+                    b.Navigation("Linhas");
                 });
 #pragma warning restore 612, 618
         }

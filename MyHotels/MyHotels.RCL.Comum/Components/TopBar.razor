@@ -1,0 +1,71 @@
+@* Barra de topo, igual na Web e no MAUI. Os contadores atualizam-se sozinhos (evento Mudou).
+   O nome do cliente e o Sair chegam na aula B. *@
+@using System.Globalization
+@implements IDisposable
+@inject IReservaEstado Reserva
+@inject IFavoritosEstado Favoritos
+
+<div class="topbar">
+    <a class="topbar-marca" href="">
+        <img class="topbar-logo" src="@Recursos.Marca.Logotipo" alt="" />
+        <span>@Loja.Nome</span>
+    </a>
+    <span class="topbar-local">
+        <Icone Nome="localizacao" Tamanho="18" />
+        <span>@Loja.Localidade</span>
+    </span>
+
+    <nav class="topbar-grupo">
+        <a class="topbar-acao" href="reserva">
+            <Icone Nome="reserva" />
+            <span class="topbar-texto">A minha reserva</span>
+            @if (Reserva.Total > 0)
+            {
+                <span class="topbar-contador">@Reserva.Total</span>
+                @if (Reserva.Valor is decimal valor)
+                {
+                    <span class="topbar-valor">@valor.ToString("N2", Portugues) €</span>
+                }
+            }
+        </a>
+        <a class="topbar-acao" href="favoritos">
+            <Icone Nome="coracao" />
+            <span class="topbar-texto">Favoritos</span>
+            @if (Favoritos.Total > 0)
+            {
+                <span class="topbar-contador">@Favoritos.Total</span>
+            }
+        </a>
+    </nav>
+
+    <nav class="topbar-grupo topbar-conta">
+        <a class="topbar-botao topbar-entrar" href="conta/entrar">
+            <Icone Nome="entrar" Tamanho="20" />
+            <span class="topbar-texto">Entrar</span>
+        </a>
+        <a class="topbar-botao topbar-registar" href="conta/registar">
+            <Icone Nome="registar" Tamanho="20" />
+            <span class="topbar-texto">Registar</span>
+        </a>
+    </nav>
+</div>
+
+@code {
+    private static readonly CultureInfo Portugues = CultureInfo.GetCultureInfo("pt-PT");
+
+    // No arranque: começa a ouvir e lê o que estava guardado no dispositivo.
+    protected override async Task OnInitializedAsync()
+    {
+        Reserva.Mudou += Atualizar;
+        Favoritos.Mudou += Atualizar;
+        await Task.WhenAll(Reserva.CarregarAsync(), Favoritos.CarregarAsync());
+    }
+
+    private void Atualizar() => _ = InvokeAsync(StateHasChanged);
+
+    public void Dispose()
+    {
+        Reserva.Mudou -= Atualizar;
+        Favoritos.Mudou -= Atualizar;
+    }
+}

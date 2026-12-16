@@ -1,0 +1,37 @@
+﻿@* Detalhe rápido de um alojamento (botão ⓘ). A página completa é /alojamento/{id}. *@
+<Modal Titulo="@Alojamento.Nome" Aberto="Aberto" AoFechar="AoFechar">
+    <ChildContent>
+        <div class="detalhe">
+            <div class="detalhe-imagem">
+                <ImagemAlojamento Imagem="Alojamento.Imagem" Alt="@Alojamento.Nome" />
+            </div>
+            <div>
+                @if (!string.IsNullOrWhiteSpace(Alojamento.Detalhe))
+                {
+                    <p>@Alojamento.Detalhe</p>
+                }
+                <p><Preco Valor="Alojamento.PrecoBase" Unidade="noite" /></p>
+                <dl class="detalhe-dados">
+                    <dt>Categoria</dt>
+                    <dd>@Alojamento.Categoria.Nome</dd>
+                    @if (Alojamento.ModoDisponibilizacao is not null)
+                    {
+                        <dt>Regime</dt>
+                        <dd>@Alojamento.ModoDisponibilizacao.Nome</dd>
+                    }
+                    <dt>Disponíveis</dt>
+                    <dd>@(Alojamento.Disponivel? Alojamento.Disponibilidade.ToString() : "Esgotado")</dd>
+                </dl>
+            </div>
+        </div>
+    </ChildContent>
+    <Rodape>
+        <a class="btn-secundario" href="alojamento/@Alojamento.Id">Ver a página do alojamento</a>
+    </Rodape>
+</Modal>
+
+@code {
+    [Parameter, EditorRequired] public AlojamentoDto Alojamento { get; set; } = default!;
+    [Parameter] public bool Aberto { get; set; }
+    [Parameter] public EventCallback AoFechar { get; set; }
+}

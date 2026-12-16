@@ -1,6 +1,10 @@
 {
   "Files": [
     {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLReservas\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\RCLReservas.bundle.scp.css",
+      "PackagePath": "staticwebassets\\RCLReservas.xhaiqs010i.bundle.scp.css"
+    },
+    {
       "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLReservas\\wwwroot\\background.png",
       "PackagePath": "staticwebassets\\background.png"
     },

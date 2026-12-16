@@ -29,25 +29,25 @@
     <AppXManifest Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2026-12-15T05:28:42.353</Modified>
+      <Modified>2026-12-16T00:54:50.807</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2026-12-15T05:24:55.638</Modified>
+      <Modified>2026-12-16T00:27:58.498</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\MyHotels.Cliente.MAUI.runtimeconfig.json">
       <PackagePath>MyHotels.Cliente.MAUI.runtimeconfig.json</PackagePath>
-      <Modified>2026-12-15T05:24:55.525</Modified>
+      <Modified>2026-12-16T00:51:50.675</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\MyHotels.Cliente.MAUI.dll">
       <PackagePath>MyHotels.Cliente.MAUI.dll</PackagePath>
-      <Modified>2026-12-15T05:28:41.480</Modified>
+      <Modified>2026-12-16T00:54:49.695</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\apphost.exe">
       <PackagePath>MyHotels.Cliente.MAUI.exe</PackagePath>
-      <Modified>2026-12-15T05:28:41.496</Modified>
+      <Modified>2026-12-16T00:54:49.753</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\Resources\Raw\AboutAssets.txt">
       <PackagePath>AboutAssets.txt</PackagePath>
@@ -63,7 +63,99 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\app.css">
       <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\app.css</PackagePath>
-      <Modified>2026-12-15T05:13:42.588</Modified>
+      <Modified>2026-12-15T23:10:12.502</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\aviso.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\aviso.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\coracao.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\coracao.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\coracao-cheio.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\coracao-cheio.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\entrar.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\entrar.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\erro.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\erro.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\fechar.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\fechar.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\info.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\info.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\lixo.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\lixo.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\localizacao.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\localizacao.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\lupa.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\lupa.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\mais.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\mais.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\menos.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\menos.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\registar.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\registar.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\reserva.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\reserva.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\sair.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\sair.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\seta-direita.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\seta-direita.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\seta-esquerda.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\seta-esquerda.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\sucesso.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\sucesso.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\utilizador.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\utilizador.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\marca\frutilandia.jpg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\marca\frutilandia.jpg</PackagePath>
+      <Modified>2026-12-01T17:49:18.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\marca\logotipo.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\marca\logotipo.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\marca\myhotels.jpg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\marca\myhotels.jpg</PackagePath>
+      <Modified>2026-11-11T04:47:31.428</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\sem-imagem.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\sem-imagem.svg</PackagePath>
+      <Modified>2026-12-01T17:49:42.000</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\wwwroot\css\app.css">
       <PackagePath>wwwroot\css\app.css</PackagePath>
@@ -103,23 +195,23 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-100.png">
       <PackagePath>splashSplashScreen.scale-100.png</PackagePath>
-      <Modified>2026-12-15T05:18:48.742</Modified>
+      <Modified>2026-12-16T00:27:56.456</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-125.png">
       <PackagePath>splashSplashScreen.scale-125.png</PackagePath>
-      <Modified>2026-12-15T05:18:48.758</Modified>
+      <Modified>2026-12-16T00:27:56.468</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-150.png">
       <PackagePath>splashSplashScreen.scale-150.png</PackagePath>
-      <Modified>2026-12-15T05:18:48.774</Modified>
+      <Modified>2026-12-16T00:27:56.483</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-200.png">
       <PackagePath>splashSplashScreen.scale-200.png</PackagePath>
-      <Modified>2026-12-15T05:18:48.806</Modified>
+      <Modified>2026-12-16T00:27:56.506</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-400.png">
       <PackagePath>splashSplashScreen.scale-400.png</PackagePath>
-      <Modified>2026-12-15T05:18:48.902</Modified>
+      <Modified>2026-12-16T00:27:56.596</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\f\OpenSans-Regular.ttf">
       <PackagePath>OpenSans-Regular.ttf</PackagePath>
@@ -127,211 +219,211 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appicon.ico">
       <PackagePath>appicon.ico</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.238</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-100.png">
       <PackagePath>appiconLargeTile.scale-100.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.229</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-125.png">
       <PackagePath>appiconLargeTile.scale-125.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.229</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-150.png">
       <PackagePath>appiconLargeTile.scale-150.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.229</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-200.png">
       <PackagePath>appiconLargeTile.scale-200.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.229</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-400.png">
       <PackagePath>appiconLargeTile.scale-400.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.229</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-16.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-16.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.234</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-24.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-24.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.234</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-256.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-256.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.234</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-32.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-32.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.234</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-48.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-48.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.234</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-16.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-16.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.236</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-24.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-24.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.235</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-256.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-256.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.235</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-32.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-32.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.235</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-48.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-48.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.235</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-100.png">
       <PackagePath>appiconLogo.scale-100.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.238</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-125.png">
       <PackagePath>appiconLogo.scale-125.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.238</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-150.png">
       <PackagePath>appiconLogo.scale-150.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.238</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-200.png">
       <PackagePath>appiconLogo.scale-200.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.237</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-400.png">
       <PackagePath>appiconLogo.scale-400.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.237</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-16.png">
       <PackagePath>appiconLogo.targetsize-16.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.237</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-24.png">
       <PackagePath>appiconLogo.targetsize-24.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.237</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-256.png">
       <PackagePath>appiconLogo.targetsize-256.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.236</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-32.png">
       <PackagePath>appiconLogo.targetsize-32.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.236</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-48.png">
       <PackagePath>appiconLogo.targetsize-48.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.661</Modified>
+      <Modified>2026-12-16T00:27:57.236</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-100.png">
       <PackagePath>appiconMediumTile.scale-100.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.231</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-125.png">
       <PackagePath>appiconMediumTile.scale-125.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.231</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-150.png">
       <PackagePath>appiconMediumTile.scale-150.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.231</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-200.png">
       <PackagePath>appiconMediumTile.scale-200.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.231</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-400.png">
       <PackagePath>appiconMediumTile.scale-400.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.231</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-100.png">
       <PackagePath>appiconSmallTile.scale-100.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.232</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-125.png">
       <PackagePath>appiconSmallTile.scale-125.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.232</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-150.png">
       <PackagePath>appiconSmallTile.scale-150.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.232</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-200.png">
       <PackagePath>appiconSmallTile.scale-200.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.232</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-400.png">
       <PackagePath>appiconSmallTile.scale-400.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.232</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-100.png">
       <PackagePath>appiconStoreLogo.scale-100.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.233</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-125.png">
       <PackagePath>appiconStoreLogo.scale-125.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.233</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-150.png">
       <PackagePath>appiconStoreLogo.scale-150.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.233</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-200.png">
       <PackagePath>appiconStoreLogo.scale-200.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.233</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-400.png">
       <PackagePath>appiconStoreLogo.scale-400.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.233</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-100.png">
       <PackagePath>appiconWideTile.scale-100.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.230</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-125.png">
       <PackagePath>appiconWideTile.scale-125.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.230</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-150.png">
       <PackagePath>appiconWideTile.scale-150.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.230</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-200.png">
       <PackagePath>appiconWideTile.scale-200.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.230</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-400.png">
       <PackagePath>appiconWideTile.scale-400.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.230</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-100.png">
       <PackagePath>dotnet_bot.scale-100.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.228</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-125.png">
       <PackagePath>dotnet_bot.scale-125.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.228</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-150.png">
       <PackagePath>dotnet_bot.scale-150.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.227</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-200.png">
       <PackagePath>dotnet_bot.scale-200.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.227</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-400.png">
       <PackagePath>dotnet_bot.scale-400.png</PackagePath>
-      <Modified>2026-12-15T05:18:49.645</Modified>
+      <Modified>2026-12-16T00:27:57.227</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\MyHotels.Cliente.MAUI.deps.json">
       <PackagePath>MyHotels.Cliente.MAUI.deps.json</PackagePath>
-      <Modified>2026-12-15T05:24:55.522</Modified>
+      <Modified>2026-12-16T00:51:50.655</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\.nuget\packages\microsoft.windows.sdk.net.ref\10.0.19041.57\lib\net8.0\Microsoft.Windows.SDK.NET.dll">
       <PackagePath>Microsoft.Windows.SDK.NET.dll</PackagePath>
@@ -695,55 +787,55 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.API\bin\Debug\net8.0\MyHotels.RCL.API.dll">
       <PackagePath>MyHotels.RCL.API.dll</PackagePath>
-      <Modified>2026-12-15T05:18:31.991</Modified>
+      <Modified>2026-12-16T00:54:42.861</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\bin\Debug\net8.0\MyHotels.RCL.Comum.dll">
       <PackagePath>MyHotels.RCL.Comum.dll</PackagePath>
-      <Modified>2026-12-15T05:28:37.741</Modified>
+      <Modified>2026-12-16T00:54:44.277</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\bin\Debug\net8.0\RCLAlojamentos.dll">
       <PackagePath>RCLAlojamentos.dll</PackagePath>
-      <Modified>2026-12-15T05:28:38.285</Modified>
+      <Modified>2026-12-16T00:54:44.960</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\bin\Debug\net8.0\RCLReservas.dll">
       <PackagePath>RCLReservas.dll</PackagePath>
-      <Modified>2026-12-15T05:28:38.082</Modified>
+      <Modified>2026-12-16T00:54:45.236</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.API\obj\Debug\net8.0\staticwebassets.development.json">
       <PackagePath>MyHotels.RCL.API.staticwebassets.runtime.json</PackagePath>
-      <Modified>2026-12-15T05:18:32.130</Modified>
+      <Modified>2026-12-16T00:27:45.128</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json">
       <PackagePath>MyHotels.RCL.API.staticwebassets.endpoints.json</PackagePath>
-      <Modified>2026-12-15T05:18:32.105</Modified>
+      <Modified>2026-12-16T00:27:45.127</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\obj\Debug\net8.0\staticwebassets.development.json">
       <PackagePath>MyHotels.RCL.Comum.staticwebassets.runtime.json</PackagePath>
-      <Modified>2026-12-15T05:23:16.053</Modified>
+      <Modified>2026-12-16T00:27:46.568</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\obj\Debug\net8.0\staticwebassets.build.endpoints.json">
       <PackagePath>MyHotels.RCL.Comum.staticwebassets.endpoints.json</PackagePath>
-      <Modified>2026-12-15T05:23:16.037</Modified>
+      <Modified>2026-12-16T00:27:46.566</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\staticwebassets.development.json">
       <PackagePath>RCLAlojamentos.staticwebassets.runtime.json</PackagePath>
-      <Modified>2026-12-15T05:23:16.658</Modified>
+      <Modified>2026-12-16T00:27:47.131</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\staticwebassets.build.endpoints.json">
       <PackagePath>RCLAlojamentos.staticwebassets.endpoints.json</PackagePath>
-      <Modified>2026-12-15T05:23:16.642</Modified>
+      <Modified>2026-12-16T00:27:47.128</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\staticwebassets.development.json">
       <PackagePath>RCLReservas.staticwebassets.runtime.json</PackagePath>
-      <Modified>2026-12-15T05:23:16.435</Modified>
+      <Modified>2026-12-16T00:27:47.132</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\staticwebassets.build.endpoints.json">
       <PackagePath>RCLReservas.staticwebassets.endpoints.json</PackagePath>
-      <Modified>2026-12-15T05:23:16.435</Modified>
+      <Modified>2026-12-16T00:27:47.129</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\staticwebassets.build.endpoints.json">
       <PackagePath>MyHotels.Cliente.MAUI.staticwebassets.endpoints.json</PackagePath>
-      <Modified>2026-12-15T05:24:49.615</Modified>
+      <Modified>2026-12-16T00:27:49.594</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\.nuget\packages\microsoft.maui.controls.compatibility\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Controls.Compatibility.pri">
       <PackagePath>Microsoft.Maui.Controls.Compatibility.pri</PackagePath>
@@ -757,21 +849,21 @@
       <PackagePath>Microsoft.Maui.pri</PackagePath>
       <Modified>2024-11-07T17:07:42.000</Modified>
     </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\obj\Debug\net8.0\scopedcss\projectbundle\MyHotels.RCL.Comum.bundle.scp.css">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css</PackagePath>
+      <Modified>2026-12-16T00:27:46.555</Modified>
+    </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\scopedcss\bundle\MyHotels.Cliente.MAUI.styles.css">
       <PackagePath>wwwroot\MyHotels.Cliente.MAUI.styles.css</PackagePath>
-      <Modified>2026-12-15T05:18:37.941</Modified>
+      <Modified>2026-12-16T00:27:49.571</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\scopedcss\projectbundle\MyHotels.Cliente.MAUI.bundle.scp.css">
-      <PackagePath>wwwroot\MyHotels.Cliente.MAUI.nwqo5goohx.bundle.scp.css</PackagePath>
-      <Modified>2026-12-15T05:18:37.941</Modified>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\projectbundle\RCLAlojamentos.bundle.scp.css">
+      <PackagePath>wwwroot\_content\RCLAlojamentos\RCLAlojamentos.7450ey1psj.bundle.scp.css</PackagePath>
+      <Modified>2026-12-16T00:27:47.112</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\Components\Layout\MainLayout.razor.css">
-      <PackagePath>Components\Layout\MainLayout.razor.css</PackagePath>
-      <Modified>2026-12-04T17:38:27.747</Modified>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\Components\Layout\NavMenu.razor.css">
-      <PackagePath>Components\Layout\NavMenu.razor.css</PackagePath>
-      <Modified>2026-12-04T17:38:27.751</Modified>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\scopedcss\projectbundle\RCLReservas.bundle.scp.css">
+      <PackagePath>wwwroot\_content\RCLReservas\RCLReservas.xhaiqs010i.bundle.scp.css</PackagePath>
+      <Modified>2026-12-16T00:27:47.112</Modified>
     </AppxPackagedFile>
   </ItemGroup>
   <ItemGroup>

@@ -12,6 +12,7 @@ public static class ProdutoMapper
         Detalhe = p.Detalhe,
         PrecoBase = p.PrecoBase,
         Disponibilidade = p.Disponibilidade,
+        TaxaIva = p.TaxaIva,
         Visivel = p.Visivel,
 
         // Converte as classes complexas num DTO simples com Id e Nome
@@ -30,6 +31,7 @@ public static class ProdutoMapper
         PrecoBase = d.PrecoBase,
         Disponibilidade = d.Disponibilidade,
         Visivel = d.Visivel,
+        TaxaIva = d.TaxaIva,
         CategoriaId = d.CategoriaId,
         ModoDisponibilizacaoId = d.ModoDisponibilizacaoId,
         Imagem = d.Imagem
@@ -42,6 +44,7 @@ public static class ProdutoMapper
         p.PrecoBase = d.PrecoBase;
         p.Disponibilidade = d.Disponibilidade;
         p.Visivel = d.Visivel;
+        p.TaxaIva = d.TaxaIva;
         p.CategoriaId = d.CategoriaId;
         p.ModoDisponibilizacaoId = d.ModoDisponibilizacaoId;
         p.Imagem = d.Imagem;

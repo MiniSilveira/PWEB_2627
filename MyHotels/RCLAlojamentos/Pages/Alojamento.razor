@@ -1,0 +1,75 @@
+@page "/alojamento/{Id:int}"
+@* Detalhe: imagem grande, descrição, preço, categoria, localização e capacidade.
+   Os botões de favorito e Reservar entram na A.6. *@
+@inject IAlojamentosApi AlojamentosApi
+
+<PageTitle>@(alojamento?.Nome ?? "Alojamento") · MyHotels</PageTitle>
+
+<Voltar />
+
+@if (erro is not null)
+{
+    <div class="caixa-erro" role="alert"><span>@erro</span></div>
+}
+else if (alojamento is null)
+{
+    <Carregando />
+}
+else
+{
+    <article class="alojamento">
+        <div class="alojamento-imagem">
+            <ImagemAlojamento Imagem="alojamento.Imagem" Alt="@alojamento.Nome" />
+        </div>
+
+        <div class="alojamento-texto">
+            <h1>@alojamento.Nome</h1>
+            <p class="alojamento-preco"><Preco Valor="alojamento.PrecoBase" Unidade="noite" /></p>
+            <p>@alojamento.Detalhe</p>
+
+            <dl class="alojamento-dados">
+                <dt>Categoria</dt>
+                <dd><a href="alojamentos/@alojamento.Categoria.Id">@alojamento.Categoria.Nome</a></dd>
+                @if (alojamento.ModoDisponibilizacao is not null)
+                {
+                    <dt>Regime</dt>
+                    <dd>@alojamento.ModoDisponibilizacao.Nome</dd>
+                }
+                <dt>Disponibilidade</dt>
+                <dd>
+                    @if (alojamento.Disponivel)
+                    {
+                        <span class="disponivel">@alojamento.Disponibilidade disponíveis para reserva</span>
+                    }
+                    else
+                    {
+                        <span class="indisponivel">Esgotado</span>
+                    }
+                </dd>
+            </dl>
+            <div class="alojamento-botoes">
+                <BotaoFavorito Alojamento="alojamento" />
+                <BotaoReservar Alojamento="alojamento" />
+            </div>
+        </div>
+    </article>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private AlojamentoDto? alojamento;
+    private string? erro;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        alojamento = null;
+        erro = null;
+
+        var resultado = await AlojamentosApi.ObterAsync(Id);
+        if (resultado.Sucesso)
+            alojamento = resultado.Dados;
+        else
+            erro = resultado.Mensagem;
+    }
+}

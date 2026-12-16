@@ -1,0 +1,110 @@
+﻿@using System.Globalization
+@* Modal do BotaoReservar: check-in, check-out e quantidade (1 até à disponibilidade).
+   Se já estiver na reserva, começa com o que lá está, o botão diz "Atualizar" e aparece "Remover". *@
+@inject IReservaEstado Reserva
+@inject INotificacoes Notificacoes
+
+<Modal Titulo="@Alojamento.Nome" Aberto="Aberto" AoFechar="AoFechar">
+    <ChildContent>
+        <div class="adicionar">
+            <div class="adicionar-imagem">
+                <ImagemAlojamento Imagem="Alojamento.Imagem" Alt="@Alojamento.Nome" />
+            </div>
+            <div class="adicionar-campos">
+                <p><Preco Valor="Alojamento.PrecoBase" Unidade="noite" /></p>
+
+                <label>
+                    Check-in
+                    <input type="date" @bind="checkIn" min="@Hoje.ToString("yyyy-MM-dd")" />
+                </label>
+                <label>
+                    Check-out
+                    <input type="date" @bind="checkOut" min="@checkIn.AddDays(1).ToString("yyyy-MM-dd")" />
+                </label>
+
+                <SeletorQuantidade @bind-Valor="quantidade" Minimo="1" Maximo="maximo" Rotulo="Unidades" />
+
+                @if (Noites > 0)
+                {
+                    <p class="adicionar-subtotal">
+                        @Noites @(Noites == 1 ? "noite" : "noites") × @quantidade = @Euros(Alojamento.PrecoBase * Noites * quantidade)
+                    </p>
+                }
+                else
+                {
+                    <p class="adicionar-aviso">O check-out tem de ser depois do check-in.</p>
+                }
+                <p class="adicionar-nota">Há @maximo disponíveis.</p>
+            </div>
+        </div>
+    </ChildContent>
+    <Rodape>
+        @if (jaEsta)
+        {
+            <button type="button" class="btn-perigo adicionar-remover" @onclick="RemoverAsync">
+                <Icone Nome="lixo" Tamanho="18" /> Remover
+            </button>
+        }
+        <button type="button" class="btn-secundario" @onclick="AoFechar">Cancelar</button>
+        <button type="button" class="btn-primario" disabled="@(Noites <= 0)" @onclick="ConfirmarAsync">
+            @(jaEsta ? "Atualizar" : "Juntar à reserva")
+        </button>
+    </Rodape>
+</Modal>
+
+@code {
+    [Parameter, EditorRequired] public AlojamentoDto Alojamento { get; set; } = default!;
+    [Parameter] public bool Aberto { get; set; }
+    [Parameter] public EventCallback AoFechar { get; set; }
+
+    private static readonly CultureInfo Portugues = CultureInfo.GetCultureInfo("pt-PT");
+    private static DateOnly Hoje => DateOnly.FromDateTime(DateTime.Today);
+
+    private DateOnly checkIn;
+    private DateOnly checkOut;
+    private int quantidade = 1;
+    private int maximo;
+    private bool jaEsta;
+    private bool estavaAberto;
+
+    private int Noites => checkOut.DayNumber - checkIn.DayNumber;
+
+    // Cada vez que ABRE: começa com o que está na reserva, ou amanhã → depois de amanhã.
+    protected override void OnParametersSet()
+    {
+        if (Aberto && !estavaAberto)
+        {
+            maximo = IReservaEstado.Maximo(Alojamento);
+            var linha = Reserva.LinhaDe(Alojamento.Id);
+            jaEsta = linha is not null;
+            checkIn = linha?.CheckIn ?? Hoje.AddDays(1);
+            checkOut = linha?.CheckOut ?? Hoje.AddDays(2);
+            quantidade = Math.Clamp(linha?.Quantidade ?? 1, 1, Math.Max(1, maximo));
+        }
+        estavaAberto = Aberto;
+    }
+
+    private async Task ConfirmarAsync()
+    {
+        var resultado = await Reserva.DefinirAsync(Alojamento, checkIn, checkOut, quantidade);
+        if (!resultado.Sucesso)
+        {
+            Notificacoes.Erro(resultado.Mensagem!);
+            return;
+        }
+
+        Notificacoes.Sucesso(jaEsta
+            ? $"Reserva atualizada: {Alojamento.Nome}, {Noites} noites."
+            : $"{Alojamento.Nome} juntou-se à reserva ({Noites} noites).");
+        await AoFechar.InvokeAsync();
+    }
+
+    private async Task RemoverAsync()
+    {
+        await Reserva.RemoverAsync(Alojamento.Id);
+        Notificacoes.Info($"{Alojamento.Nome} saiu da reserva.");
+        await AoFechar.InvokeAsync();
+    }
+
+    private static string Euros(decimal v) => v.ToString("N2", Portugues) + " €";
+}

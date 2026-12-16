@@ -43,6 +43,16 @@ else
                     <InputNumber id="precobase" @bind-Value="Produto.PrecoBase" class="form-control" />
                     <ValidationMessage For="() => Produto.PrecoBase" class="text-danger" />
                 </div>
+                <div class="mb-3">
+                    <label for="taxaiva" class="form-label">Taxa de IVA:</label>
+                    <InputSelect id="taxaiva" @bind-Value="Produto.TaxaIva" class="form-select">
+                        @foreach (var taxa in TaxasIva.Todas)
+                        {
+                            <option value="@taxa">@taxa % (@TaxasIva.Nome(taxa))</option>
+                        }
+                    </InputSelect>
+                    <ValidationMessage For="() => Produto.TaxaIva" class="text-danger" />
+                </div>
 
                 <div class="mb-3">
                     <label for="disponibilidade" class="form-label">Disponibilidade (Stock):</label>
@@ -158,15 +168,22 @@ else
         if (ficheiroImagem != null)
         {
             using var stream = ficheiroImagem.OpenReadStream(Imagens.TamanhoMaximo);
-            Produto!.Imagem = await Imagens.LerBytesAsync(stream);
+            Produto.Imagem = await Imagens.LerBytesAsync(stream);
         }
 
-        context.Attach(Produto!).State = EntityState.Modified;
+        context.Attach(Produto).State = EntityState.Modified;
+
+        // Sem imagem nova: mantém a que está na base de dados (não vem no formulário).
+        if (ficheiroImagem == null)
+        {
+            context.Entry(Produto).Property(p => p.Imagem).IsModified = false;
+            context.Entry(Produto).Property(p => p.UrlImagem).IsModified = false;
+        }
 
         try
         {
             await context.SaveChangesAsync();
-            Mensagens.Mostrar("Produto atualizado com sucesso.");
+            Mensagens.Mostrar("Alojamento atualizado com sucesso.");
         }
         catch (Exception ex)
         {

@@ -35,11 +35,3 @@ build_metadata.AdditionalFiles.CssScope =
 [C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/ProdutosBlazor/Components/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/ProdutosBlazor/Components/Layout/MainLayout.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = b-ik6yecw61e
-
-[C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/ProdutosBlazor/Components/Layout/NavMenu.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = b-5m6e1ylno3

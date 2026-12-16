@@ -1,0 +1,68 @@
+.alojamento {
+    display: grid;
+    grid-template-columns: minmax(14rem, 28rem) 1fr;
+    gap: 2rem;
+    padding: 1.5rem;
+    border-radius: var(--raio-cartao);
+    background-color: var(--cor-superficie);
+    box-shadow: var(--sombra-cartao);
+}
+
+@media (max-width: 640px) {
+    .alojamento {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+}
+
+.alojamento-imagem {
+    height: 20rem;
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.alojamento-texto h1 {
+    color: var(--cor-primaria-escura);
+}
+
+.alojamento-preco {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+}
+
+.alojamento-dados {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.4rem 1rem;
+    margin-top: 1rem;
+}
+
+    .alojamento-dados dt {
+        font-weight: 600;
+    }
+
+    .alojamento-dados dd {
+        margin: 0;
+    }
+
+    .alojamento-dados a {
+        color: var(--cor-primaria);
+        text-decoration: underline;
+    }
+
+.disponivel {
+    color: var(--cor-sucesso);
+    font-weight: 600;
+}
+
+.indisponivel {
+    color: var(--cor-erro);
+    font-weight: 600;
+}
+
+/* Para a A.6 */
+.alojamento-botoes {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}

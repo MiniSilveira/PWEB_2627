@@ -1,0 +1,9 @@
+@* Enquanto se espera pela API. Uso: <Carregando Texto="A carregar os alojamentos..." /> *@
+<div class="carregando" role="status">
+    <span class="carregando-roda" aria-hidden="true"></span>
+    <span>@Texto</span>
+</div>
+
+@code {
+    [Parameter] public string Texto { get; set; } = "A carregar...";
+}

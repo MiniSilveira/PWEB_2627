@@ -1,28 +1,30 @@
 @page "/alojamentos"
-@inject ApiLeituraService ApiService
+@page "/alojamentos/{CategoriaId:int}"
+@* Os alojamentos de uma categoria (clique num cartão de categoria). 0 = todos. Com pesquisa. *@
+@inject IAlojamentosApi AlojamentosApi
 
-<h2>Alojamentos</h2>
+<PageTitle>@titulo · MyHotels</PageTitle>
 
-<div style="display: flex; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap;">
-    <select @bind="categoriaSelecionadaId" @bind:after="CarregarAlojamentosAsync">
-        <option value="">Todas as categorias</option>
-        @foreach (var cat in categorias)
-        {
-            <option value="@cat.Id">@cat.Nome</option>
-        }
-    </select>
+<Voltar />
+<h1>@titulo</h1>
 
-    <input type="text" @bind="textoPesquisa" placeholder="Pesquisar alojamento..." />
-    <button type="button" @onclick="CarregarAlojamentosAsync">Pesquisar</button>
-</div>
+<form class="pesquisa" @onsubmit="CarregarAsync">
+    <input type="search" @bind="pesquisa" placeholder="Pesquisar alojamento..." />
+    <button type="submit" class="btn-primario">
+        <Icone Nome="lupa" Tamanho="18" /> Pesquisar
+    </button>
+</form>
 
-@if (aCarregar)
+@if (erro is not null)
 {
-    <p>A carregar dados da API...</p>
+    <div class="caixa-erro" role="alert">
+        <span>@erro</span>
+        <button class="btn-secundario" @onclick="CarregarAsync">Tentar outra vez</button>
+    </div>
 }
-else if (!string.IsNullOrWhiteSpace(mensagemErro))
+else if (alojamentos is null)
 {
-    <p style="color: #b32121;">@mensagemErro</p>
+    <Carregando Texto="A carregar os alojamentos..." />
 }
 else if (alojamentos.Count == 0)
 {
@@ -30,69 +32,44 @@ else if (alojamentos.Count == 0)
 }
 else
 {
-    <ul>
-        @foreach (var item in alojamentos)
+    <div class="grelha">
+        @foreach (var alojamento in alojamentos)
         {
-            <li>
-                <strong>@item.Nome</strong> — @item.PrecoBase.ToString("0.00") €
-                @if (!string.IsNullOrWhiteSpace(item.Descricao))
-                {
-                    <div><small>@item.Descricao</small></div>
-                }
-            </li>
+            <CartaoAlojamento @key="alojamento.Id" Alojamento="alojamento" />
         }
-    </ul>
+    </div>
 }
 
 @code {
-    private List<CategoriaItemDto> categorias = new();
-    private List<AlojamentoItemDto> alojamentos = new();
-    private int? categoriaSelecionadaId;
-    private string? textoPesquisa;
-    private bool aCarregar = true;
-    private string? mensagemErro;
+    [Parameter] public int CategoriaId { get; set; }
 
-    protected override async Task OnInitializedAsync()
+    private List<AlojamentoDto>? alojamentos;
+    private string titulo = "Alojamentos";
+    private string? pesquisa;
+    private string? erro;
+
+    // OnParametersSetAsync: de /alojamentos/1 para /alojamentos/2 o Blazor reutiliza a página.
+    protected override Task OnParametersSetAsync()
     {
-        await CarregarTudoAsync();
+        pesquisa = null;
+        return CarregarAsync();
     }
 
-    private async Task CarregarTudoAsync()
+    private async Task CarregarAsync()
     {
-        aCarregar = true;
-        mensagemErro = null;
+        alojamentos = null;
+        erro = null;
 
-        try
+        var resultado = await AlojamentosApi.ObterTodosAsync(CategoriaId, pesquisa);
+        if (!resultado.Sucesso)
         {
-            categorias = await ApiService.ObterCategoriasAsync();
-            alojamentos = await ApiService.ObterAlojamentosAsync(categoriaSelecionadaId, textoPesquisa);
+            erro = resultado.Mensagem;
+            return;
         }
-        catch (Exception ex)
-        {
-            mensagemErro = $"Não foi possível comunicar com a API: {ex.Message}";
-        }
-        finally
-        {
-            aCarregar = false;
-        }
-    }
 
-    private async Task CarregarAlojamentosAsync()
-    {
-        aCarregar = true;
-        mensagemErro = null;
-
-        try
-        {
-            alojamentos = await ApiService.ObterAlojamentosAsync(categoriaSelecionadaId, textoPesquisa);
-        }
-        catch (Exception ex)
-        {
-            mensagemErro = $"Não foi possível carregar os alojamentos: {ex.Message}";
-        }
-        finally
-        {
-            aCarregar = false;
-        }
+        alojamentos = resultado.Dados!.Where(a => a.Visivel).ToList();
+        titulo = CategoriaId == 0
+            ? "Todos os alojamentos"
+            : alojamentos.FirstOrDefault()?.Categoria.Nome ?? "Alojamentos";
     }
 }

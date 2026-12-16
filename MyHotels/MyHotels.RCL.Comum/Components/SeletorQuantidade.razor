@@ -1,0 +1,29 @@
+﻿@* "− 2 +": número de hóspedes (ou de quartos), entre Minimo e Maximo.
+   Uso: <SeletorQuantidade @bind-Valor="hospedes" Maximo="alojamento.Capacidade" Rotulo="Hóspedes" /> *@
+<div class="seletor" role="group" aria-label="@Rotulo">
+    @if (!string.IsNullOrWhiteSpace(Rotulo))
+    {
+        <span class="seletor-rotulo">@Rotulo</span>
+    }
+    <button type="button" class="botao-redondo" title="Menos" disabled="@(Valor <= Minimo)" @onclick="() => MudarAsync(Valor - 1)">
+        <Icone Nome="menos" Titulo="Menos" />
+    </button>
+    <span class="seletor-valor">@Valor</span>
+    <button type="button" class="botao-redondo" title="Mais" disabled="@(Valor >= Maximo)" @onclick="() => MudarAsync(Valor + 1)">
+        <Icone Nome="mais" Titulo="Mais" />
+    </button>
+</div>
+
+@code {
+    [Parameter] public int Valor { get; set; } = 1;
+    [Parameter] public EventCallback<int> ValorChanged { get; set; }
+    [Parameter] public int Minimo { get; set; } = 1;
+    [Parameter] public int Maximo { get; set; } = 10;
+    [Parameter] public string? Rotulo { get; set; }
+
+    private async Task MudarAsync(int novo)
+    {
+        Valor = Math.Clamp(novo, Minimo, Maximo);
+        await ValorChanged.InvokeAsync(Valor);
+    }
+}

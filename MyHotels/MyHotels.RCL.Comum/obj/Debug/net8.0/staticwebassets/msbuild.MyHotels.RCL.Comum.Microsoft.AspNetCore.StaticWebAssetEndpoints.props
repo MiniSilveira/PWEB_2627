@@ -3,14 +3,302 @@
     <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/app.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\app.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TtYffdjI/L5ZP68QKJovBlQPdpCq60Fm\u002Bue3x1uM0zM="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3051"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022TtYffdjI/L5ZP68QKJovBlQPdpCq60Fm\u002Bue3x1uM0zM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 05:13:42 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ceofa1KlIsjIPvuEi8rS8jl8\u002BwtL2eKqYQX9uBo5NrY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4818"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ceofa1KlIsjIPvuEi8rS8jl8\u002BwtL2eKqYQX9uBo5NrY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 23:10:12 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/app.i3p5oodanr.css">
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/app.nmu6htrtzf.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\app.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"i3p5oodanr"},{"Name":"integrity","Value":"sha256-TtYffdjI/L5ZP68QKJovBlQPdpCq60Fm\u002Bue3x1uM0zM="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/app.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3051"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022TtYffdjI/L5ZP68QKJovBlQPdpCq60Fm\u002Bue3x1uM0zM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 05:13:42 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"nmu6htrtzf"},{"Name":"integrity","Value":"sha256-ceofa1KlIsjIPvuEi8rS8jl8\u002BwtL2eKqYQX9uBo5NrY="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/app.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4818"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ceofa1KlIsjIPvuEi8rS8jl8\u002BwtL2eKqYQX9uBo5NrY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 23:10:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/aviso.0gtqolxlng.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\aviso.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"0gtqolxlng"},{"Name":"integrity","Value":"sha256-kPNMV31a/fMC\u002BVeOEY9fAaDvKA7JIhplnnbRORAoZuA="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/aviso.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"248"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022kPNMV31a/fMC\u002BVeOEY9fAaDvKA7JIhplnnbRORAoZuA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/aviso.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\aviso.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-kPNMV31a/fMC\u002BVeOEY9fAaDvKA7JIhplnnbRORAoZuA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"248"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022kPNMV31a/fMC\u002BVeOEY9fAaDvKA7JIhplnnbRORAoZuA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/coracao-cheio.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\coracao-cheio.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-E9g4OSo6mH4KNpFWhQ6AqYB/8rabQkHNPziY/0Fbw58="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"248"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022E9g4OSo6mH4KNpFWhQ6AqYB/8rabQkHNPziY/0Fbw58=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/coracao-cheio.v5cmth1n6w.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\coracao-cheio.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"v5cmth1n6w"},{"Name":"integrity","Value":"sha256-E9g4OSo6mH4KNpFWhQ6AqYB/8rabQkHNPziY/0Fbw58="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/coracao-cheio.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"248"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022E9g4OSo6mH4KNpFWhQ6AqYB/8rabQkHNPziY/0Fbw58=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/coracao.ac9o3nerqr.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\coracao.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ac9o3nerqr"},{"Name":"integrity","Value":"sha256-tnszzoafe9ulNYnX5RTzh2rBr7cZURVeLE8m5XP6mEY="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/coracao.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"236"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022tnszzoafe9ulNYnX5RTzh2rBr7cZURVeLE8m5XP6mEY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/coracao.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\coracao.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-tnszzoafe9ulNYnX5RTzh2rBr7cZURVeLE8m5XP6mEY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"236"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022tnszzoafe9ulNYnX5RTzh2rBr7cZURVeLE8m5XP6mEY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/entrar.c3y2h3wm1s.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\entrar.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"c3y2h3wm1s"},{"Name":"integrity","Value":"sha256-GDaSSkKY0/8mgiaVJserBTV7gfLziTgZxh7mjoKjVds="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/entrar.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"255"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022GDaSSkKY0/8mgiaVJserBTV7gfLziTgZxh7mjoKjVds=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/entrar.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\entrar.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-GDaSSkKY0/8mgiaVJserBTV7gfLziTgZxh7mjoKjVds="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"255"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022GDaSSkKY0/8mgiaVJserBTV7gfLziTgZxh7mjoKjVds=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/erro.cnvt1b1tt2.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\erro.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"cnvt1b1tt2"},{"Name":"integrity","Value":"sha256-iL1q\u002B6Bl\u002BnqfZKjYZJye/NnM7r5IqY0x7HQGGQuBzQU="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/erro.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"218"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022iL1q\u002B6Bl\u002BnqfZKjYZJye/NnM7r5IqY0x7HQGGQuBzQU=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/erro.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\erro.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-iL1q\u002B6Bl\u002BnqfZKjYZJye/NnM7r5IqY0x7HQGGQuBzQU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"218"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022iL1q\u002B6Bl\u002BnqfZKjYZJye/NnM7r5IqY0x7HQGGQuBzQU=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/fechar.2j43iwzb8s.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\fechar.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2j43iwzb8s"},{"Name":"integrity","Value":"sha256-UgTYf3FP4SyWTT\u002BPcQd5vjqbEP9HfYwT3kFyxiQr2dY="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/fechar.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"189"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022UgTYf3FP4SyWTT\u002BPcQd5vjqbEP9HfYwT3kFyxiQr2dY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/fechar.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\fechar.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-UgTYf3FP4SyWTT\u002BPcQd5vjqbEP9HfYwT3kFyxiQr2dY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"189"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022UgTYf3FP4SyWTT\u002BPcQd5vjqbEP9HfYwT3kFyxiQr2dY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/info.1mbd4whuly.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\info.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1mbd4whuly"},{"Name":"integrity","Value":"sha256-CRDNCcEbr30cqFDEPQ0FCOOqQp6BROqY32GBJmacq8o="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/info.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"252"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022CRDNCcEbr30cqFDEPQ0FCOOqQp6BROqY32GBJmacq8o=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/info.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\info.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-CRDNCcEbr30cqFDEPQ0FCOOqQp6BROqY32GBJmacq8o="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"252"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022CRDNCcEbr30cqFDEPQ0FCOOqQp6BROqY32GBJmacq8o=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/lixo.i2rdvvssa8.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\lixo.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"i2rdvvssa8"},{"Name":"integrity","Value":"sha256-thpj2N6Qmar3bMjc7jYHnWL04/u8XFSC888whG5mtWM="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/lixo.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"227"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022thpj2N6Qmar3bMjc7jYHnWL04/u8XFSC888whG5mtWM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/lixo.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\lixo.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-thpj2N6Qmar3bMjc7jYHnWL04/u8XFSC888whG5mtWM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"227"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022thpj2N6Qmar3bMjc7jYHnWL04/u8XFSC888whG5mtWM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/localizacao.dmj78rdxxi.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\localizacao.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"dmj78rdxxi"},{"Name":"integrity","Value":"sha256-FcN0Ixnu1Q0PxKH52wMbF39mrrflyxI3nYNMJfoCwBg="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/localizacao.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"252"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022FcN0Ixnu1Q0PxKH52wMbF39mrrflyxI3nYNMJfoCwBg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/localizacao.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\localizacao.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-FcN0Ixnu1Q0PxKH52wMbF39mrrflyxI3nYNMJfoCwBg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"252"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022FcN0Ixnu1Q0PxKH52wMbF39mrrflyxI3nYNMJfoCwBg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/lupa.rx40n436lj.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\lupa.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rx40n436lj"},{"Name":"integrity","Value":"sha256-ATDU83ECVzmi94fuM5x\u002B6VM2KondgTO/Fm1EBGDW0r8="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/lupa.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"215"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022ATDU83ECVzmi94fuM5x\u002B6VM2KondgTO/Fm1EBGDW0r8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/lupa.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\lupa.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ATDU83ECVzmi94fuM5x\u002B6VM2KondgTO/Fm1EBGDW0r8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"215"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022ATDU83ECVzmi94fuM5x\u002B6VM2KondgTO/Fm1EBGDW0r8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/mais.e32lr18jbf.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\mais.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"e32lr18jbf"},{"Name":"integrity","Value":"sha256-2twr/nwj8y04cXWdMpfdt3HSAdUZv/wBQ1EXLAi\u002BvfA="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/mais.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"185"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00222twr/nwj8y04cXWdMpfdt3HSAdUZv/wBQ1EXLAi\u002BvfA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/mais.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\mais.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-2twr/nwj8y04cXWdMpfdt3HSAdUZv/wBQ1EXLAi\u002BvfA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"185"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00222twr/nwj8y04cXWdMpfdt3HSAdUZv/wBQ1EXLAi\u002BvfA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/menos.felnj5ug7c.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\menos.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"felnj5ug7c"},{"Name":"integrity","Value":"sha256-6SykQr4kqMTCT31/qKnsex0/3f8dkG/asZmZYZRHkwo="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/menos.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"177"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00226SykQr4kqMTCT31/qKnsex0/3f8dkG/asZmZYZRHkwo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/menos.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\menos.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-6SykQr4kqMTCT31/qKnsex0/3f8dkG/asZmZYZRHkwo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"177"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00226SykQr4kqMTCT31/qKnsex0/3f8dkG/asZmZYZRHkwo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/registar.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\registar.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-bWQseno9\u002BB2\u002BwG1Q/7dertYlcWYDVHnaH9sihimX5UQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"247"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022bWQseno9\u002BB2\u002BwG1Q/7dertYlcWYDVHnaH9sihimX5UQ=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/registar.z8hdv5dm52.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\registar.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"z8hdv5dm52"},{"Name":"integrity","Value":"sha256-bWQseno9\u002BB2\u002BwG1Q/7dertYlcWYDVHnaH9sihimX5UQ="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/registar.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"247"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022bWQseno9\u002BB2\u002BwG1Q/7dertYlcWYDVHnaH9sihimX5UQ=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/reserva.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\reserva.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5MxggaW9d9IPLJjbsKK89lOXkhnz0zvEMHHXU7vmDoM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"292"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00225MxggaW9d9IPLJjbsKK89lOXkhnz0zvEMHHXU7vmDoM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/reserva.w1iihkmfyu.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\reserva.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"w1iihkmfyu"},{"Name":"integrity","Value":"sha256-5MxggaW9d9IPLJjbsKK89lOXkhnz0zvEMHHXU7vmDoM="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/reserva.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"292"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00225MxggaW9d9IPLJjbsKK89lOXkhnz0zvEMHHXU7vmDoM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/sair.2w2ldf43lx.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\sair.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2w2ldf43lx"},{"Name":"integrity","Value":"sha256-4sqLuu\u002BKwMkeels1a3UT38tTQzCmfYiIz55SQkaHEXc="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/sair.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"255"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00224sqLuu\u002BKwMkeels1a3UT38tTQzCmfYiIz55SQkaHEXc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/sair.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\sair.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4sqLuu\u002BKwMkeels1a3UT38tTQzCmfYiIz55SQkaHEXc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"255"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00224sqLuu\u002BKwMkeels1a3UT38tTQzCmfYiIz55SQkaHEXc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/seta-direita.720wdk3esl.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\seta-direita.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"720wdk3esl"},{"Name":"integrity","Value":"sha256-T3WtGDTkPbQdzaoSDm\u002BVaOKmMq99tmN8nfZ3qLegsAo="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/seta-direita.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"181"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022T3WtGDTkPbQdzaoSDm\u002BVaOKmMq99tmN8nfZ3qLegsAo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/seta-direita.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\seta-direita.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-T3WtGDTkPbQdzaoSDm\u002BVaOKmMq99tmN8nfZ3qLegsAo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"181"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022T3WtGDTkPbQdzaoSDm\u002BVaOKmMq99tmN8nfZ3qLegsAo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/seta-esquerda.kmhy256j91.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\seta-esquerda.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kmhy256j91"},{"Name":"integrity","Value":"sha256-RNz42\u002BPN3cWV/BYcbudqxmo9QOVUmJzo3HOzuQpxP8s="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/seta-esquerda.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"183"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022RNz42\u002BPN3cWV/BYcbudqxmo9QOVUmJzo3HOzuQpxP8s=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/seta-esquerda.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\seta-esquerda.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-RNz42\u002BPN3cWV/BYcbudqxmo9QOVUmJzo3HOzuQpxP8s="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"183"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022RNz42\u002BPN3cWV/BYcbudqxmo9QOVUmJzo3HOzuQpxP8s=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/sucesso.foj2vmfs3r.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\sucesso.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"foj2vmfs3r"},{"Name":"integrity","Value":"sha256-H1fmmLLGilEM2qkrgjCThGkjeBNOxKcGivJFRi\u002BSaLY="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/sucesso.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"222"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022H1fmmLLGilEM2qkrgjCThGkjeBNOxKcGivJFRi\u002BSaLY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/sucesso.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\sucesso.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-H1fmmLLGilEM2qkrgjCThGkjeBNOxKcGivJFRi\u002BSaLY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"222"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022H1fmmLLGilEM2qkrgjCThGkjeBNOxKcGivJFRi\u002BSaLY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/utilizador.119d0nny7s.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\utilizador.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"119d0nny7s"},{"Name":"integrity","Value":"sha256-C\u002BU7tr5L5urRq0i/Sr2RXOsNp2Lky5QTGgwcWH9VbKg="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/icons/utilizador.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"219"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022C\u002BU7tr5L5urRq0i/Sr2RXOsNp2Lky5QTGgwcWH9VbKg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/icons/utilizador.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\icons\utilizador.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-C\u002BU7tr5L5urRq0i/Sr2RXOsNp2Lky5QTGgwcWH9VbKg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"219"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022C\u002BU7tr5L5urRq0i/Sr2RXOsNp2Lky5QTGgwcWH9VbKg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/marca/frutilandia.5dgye7f7mo.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\marca\frutilandia.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5dgye7f7mo"},{"Name":"integrity","Value":"sha256-p35qLNu0ufHnEFGWkvhxhBOIzCZthQxp5CxXVOdq2Ls="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/marca/frutilandia.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"109717"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022p35qLNu0ufHnEFGWkvhxhBOIzCZthQxp5CxXVOdq2Ls=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/marca/frutilandia.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\marca\frutilandia.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-p35qLNu0ufHnEFGWkvhxhBOIzCZthQxp5CxXVOdq2Ls="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"109717"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022p35qLNu0ufHnEFGWkvhxhBOIzCZthQxp5CxXVOdq2Ls=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/marca/logotipo.lzc9k14w63.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\marca\logotipo.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"lzc9k14w63"},{"Name":"integrity","Value":"sha256-ASIYqvB26wUlOCShTioGGxARdJPcw1T5ObIxQx1fvGo="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/marca/logotipo.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"385"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022ASIYqvB26wUlOCShTioGGxARdJPcw1T5ObIxQx1fvGo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/marca/logotipo.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\marca\logotipo.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ASIYqvB26wUlOCShTioGGxARdJPcw1T5ObIxQx1fvGo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"385"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u0022ASIYqvB26wUlOCShTioGGxARdJPcw1T5ObIxQx1fvGo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/marca/myhotels.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\marca\myhotels.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-SQSC\u002B2YDHQvbMYfL0IAAXYVOkawcRYNremfVt5hr8GE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"63895"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022SQSC\u002B2YDHQvbMYfL0IAAXYVOkawcRYNremfVt5hr8GE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 11 Nov 2026 04:47:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/marca/myhotels.jpi487w52e.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\marca\myhotels.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"jpi487w52e"},{"Name":"integrity","Value":"sha256-SQSC\u002B2YDHQvbMYfL0IAAXYVOkawcRYNremfVt5hr8GE="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/marca/myhotels.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"63895"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022SQSC\u002B2YDHQvbMYfL0IAAXYVOkawcRYNremfVt5hr8GE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 11 Nov 2026 04:47:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/sem-imagem.ozukmfbe3j.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\sem-imagem.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ozukmfbe3j"},{"Name":"integrity","Value":"sha256-5HvOVj6Q9CAkq4TwwfA/WxhjDNdqKD1p07EJU/7iyH4="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/images/sem-imagem.svg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"443"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00225HvOVj6Q9CAkq4TwwfA/WxhjDNdqKD1p07EJU/7iyH4=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/images/sem-imagem.svg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\sem-imagem.svg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5HvOVj6Q9CAkq4TwwfA/WxhjDNdqKD1p07EJU/7iyH4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"443"},{"Name":"Content-Type","Value":"image/svg\u002Bxml"},{"Name":"ETag","Value":"\u00225HvOVj6Q9CAkq4TwwfA/WxhjDNdqKD1p07EJU/7iyH4=\u0022"},{"Name":"Last-Modified","Value":"Tue, 01 Dec 2026 17:49:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4qc5zxa3qo"},{"Name":"integrity","Value":"sha256-rFZ/FvZgmzFNPaHresT2967wPWoySU3Qs2c4z4Gdu5c="},{"Name":"label","Value":"_content/MyHotels.RCL.Comum/MyHotels.RCL.Comum.bundle.scp.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"17565"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022rFZ/FvZgmzFNPaHresT2967wPWoySU3Qs2c4z4Gdu5c=\u0022"},{"Name":"Last-Modified","Value":"Wed, 16 Dec 2026 00:27:46 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MyHotels.RCL.Comum/MyHotels.RCL.Comum.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-rFZ/FvZgmzFNPaHresT2967wPWoySU3Qs2c4z4Gdu5c="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"17565"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022rFZ/FvZgmzFNPaHresT2967wPWoySU3Qs2c4z4Gdu5c=\u0022"},{"Name":"Last-Modified","Value":"Wed, 16 Dec 2026 00:27:46 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

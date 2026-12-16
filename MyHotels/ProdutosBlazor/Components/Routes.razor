@@ -4,7 +4,7 @@
 <Router AppAssembly="@typeof(Program).Assembly"
         AdditionalAssemblies="@(new Assembly[] { typeof(MyHotels.RCL.Comum._Imports).Assembly, typeof(RCLAlojamentos._Imports).Assembly, typeof(RCLReservas._Imports).Assembly })">
     <Found Context="routeData">
-        <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)" />
+        <RouteView RouteData="routeData" DefaultLayout="typeof(MyHotels.RCL.Comum.Layout.MainLayout)" />
         <FocusOnNavigate RouteData="@routeData" Selector="h1" />
     </Found>
 </Router>

@@ -1,0 +1,51 @@
+.cartao-categoria[b-7u6c03misa] {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+    height: 100%;
+    padding: 0.75rem;
+    border-top: 5px solid var(--cor-primaria);
+    border-radius: var(--raio-cartao);
+    background-color: var(--cor-superficie);
+    color: var(--cor-primaria-escura);
+    text-decoration: none;
+    box-shadow: var(--sombra-cartao);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+    .cartao-categoria:hover[b-7u6c03misa] {
+        color: var(--cor-primaria-escura);
+        transform: translateY(-3px);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    }
+
+/* Lupa no canto superior direito */
+.cartao-categoria-lupa[b-7u6c03misa] {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background-color: var(--cor-fundo-imagem);
+    color: var(--cor-primaria);
+}
+
+.cartao-categoria-nome[b-7u6c03misa] {
+    padding: 0 2.25rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.cartao-categoria-imagem[b-7u6c03misa] {
+    width: 100%;
+    height: 7rem;
+    border-radius: 0.6rem;
+    overflow: hidden;
+    background-color: var(--cor-fundo-imagem);
+}

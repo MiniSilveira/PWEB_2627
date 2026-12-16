@@ -1,0 +1,124 @@
+﻿@page "/reserva"
+@* "A minha reserva": cada linha com imagem, datas, noites, unidades (− n +), subtotal e remover.
+   Preços e disponibilidade sempre atualizados: o IReservaEstado corrige e explica (avisos). *@
+@using System.Globalization
+@* "Estado" e não "Reserva": a página já se chama Reserva (senão: CS0542). *@
+@inject IReservaEstado Estado
+@inject INotificacoes Notificacoes
+
+<PageTitle>A minha reserva · MyHotels</PageTitle>
+
+<Voltar Texto="Continuar a procurar" />
+<h1>A minha reserva</h1>
+
+@if (erro is not null)
+{
+    <div class="caixa-erro" role="alert"><span>@erro</span></div>
+}
+else if (detalhe is null)
+{
+    <Carregando Texto="A carregar a reserva..." />
+}
+else if (detalhe.Itens.Count == 0)
+{
+    <p>A tua reserva está vazia. <a href="" class="ligacao">Ver os alojamentos</a></p>
+}
+else
+{
+    <div class="reserva">
+        @foreach (var item in detalhe.Itens)
+        {
+            <div class="reserva-linha" @key="item.Alojamento.Id">
+                <a class="reserva-imagem" href="alojamento/@item.Alojamento.Id">
+                    <ImagemAlojamento Imagem="item.Alojamento.Imagem" Alt="@item.Alojamento.Nome" />
+                </a>
+                <div class="reserva-nome">
+                    <strong>@item.Alojamento.Nome</strong>
+                    <span class="reserva-datas">
+                        <Icone Nome="calendario" Tamanho="14" />
+                        @item.CheckIn.ToString("dd/MM/yyyy") → @item.CheckOut.ToString("dd/MM/yyyy")
+                        · @item.Noites @(item.Noites == 1 ? "noite" : "noites")
+                    </span>
+                    <Preco Valor="item.Alojamento.PrecoBase" Unidade="noite" />
+                </div>
+                <SeletorQuantidade Valor="item.Quantidade" Maximo="IReservaEstado.Maximo(item.Alojamento)"
+                                   ValorChanged="q => MudarQuantidadeAsync(item, q)" />
+                <span class="reserva-subtotal">@Euros(item.Subtotal)</span>
+                <button type="button" class="botao-redondo" title="Remover" @onclick="() => aRemover = item.Alojamento">
+                    <Icone Nome="lixo" Titulo="Remover" />
+                </button>
+            </div>
+        }
+
+        <div class="reserva-total">
+            <span>Total</span>
+            <strong>@Euros(detalhe.Total)</strong>
+        </div>
+
+        <div class="reserva-acoes">
+            <button type="button" class="btn-secundario" @onclick="() => aLimpar = true">Limpar reserva</button>
+            @* Confirmar e pagar exige conta (aula B) e chega na aula C. *@
+            <a class="btn-primario" href="conta/entrar">Entrar para confirmar a reserva</a>
+        </div>
+    </div>
+}
+
+<ModalConfirmacao Aberto="aRemover is not null" Titulo="Remover da reserva"
+                  Mensagem="@($"Tirar {aRemover?.Nome} da reserva?")" TextoConfirmar="Remover"
+                  AoConfirmar="RemoverAsync" AoCancelar="() => aRemover = null" />
+
+<ModalConfirmacao Aberto="aLimpar" Titulo="Limpar a reserva"
+                  Mensagem="Tirar todos os alojamentos da reserva?" TextoConfirmar="Limpar"
+                  AoConfirmar="LimparAsync" AoCancelar="() => aLimpar = false" />
+
+@code {
+    private static readonly CultureInfo Portugues = CultureInfo.GetCultureInfo("pt-PT");
+
+    private ReservaDetalhe? detalhe;
+    private string? erro;
+    private AlojamentoDto? aRemover;
+    private bool aLimpar;
+
+    protected override Task OnInitializedAsync() => CarregarAsync();
+
+    private async Task CarregarAsync()
+    {
+        var resultado = await Estado.ObterDetalheAsync();
+        if (!resultado.Sucesso)
+        {
+            erro = resultado.Mensagem;
+            return;
+        }
+
+        detalhe = resultado.Dados;
+        foreach (var aviso in detalhe!.Avisos)
+            Notificacoes.Aviso(aviso);
+    }
+
+    private async Task MudarQuantidadeAsync(ItemReserva item, int quantidade)
+    {
+        var resultado = await Estado.DefinirAsync(item.Alojamento, item.CheckIn, item.CheckOut, quantidade);
+        if (!resultado.Sucesso)
+            Notificacoes.Erro(resultado.Mensagem!);
+        await CarregarAsync();
+    }
+
+    private async Task RemoverAsync()
+    {
+        var alojamento = aRemover!;
+        aRemover = null;
+        await Estado.RemoverAsync(alojamento.Id);
+        Notificacoes.Info($"{alojamento.Nome} saiu da reserva.");
+        await CarregarAsync();
+    }
+
+    private async Task LimparAsync()
+    {
+        aLimpar = false;
+        await Estado.LimparAsync();
+        Notificacoes.Info("A reserva foi limpa.");
+        await CarregarAsync();
+    }
+
+    private static string Euros(decimal v) => v.ToString("N2", Portugues) + " €";
+}

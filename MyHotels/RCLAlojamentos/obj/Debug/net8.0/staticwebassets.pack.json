@@ -1,6 +1,10 @@
 {
   "Files": [
     {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLAlojamentos\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\RCLAlojamentos.bundle.scp.css",
+      "PackagePath": "staticwebassets\\RCLAlojamentos.7450ey1psj.bundle.scp.css"
+    },
+    {
       "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLAlojamentos\\wwwroot\\background.png",
       "PackagePath": "staticwebassets\\background.png"
     },

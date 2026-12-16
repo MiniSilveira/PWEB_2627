@@ -22,7 +22,7 @@
     <PropertyColumn Property="produto => produto.Nome" Title="Alojamento" />
     <PropertyColumn Property="produto => produto.PrecoBase" Title="Preço" Format="C" />
     <PropertyColumn Property="produto => produto.Disponibilidade" Title="Stock" />
-
+    <PropertyColumn Property="produto => produto.TaxaIva" Title="IVA %" />
     <!-- Sem o Include no ObterProdutos(), estas propriedades viriam a null -->
     <PropertyColumn Property="produto => produto.Categoria!.Nome" Title="Categoria" />
     <PropertyColumn Property="produto => produto.ModoDisponibilizacao != null ? produto.ModoDisponibilizacao.Nome : string.Empty" Title="Modo Disp." />

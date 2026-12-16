@@ -49,6 +49,75 @@
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\app.css">
       <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\app.css</PackagePath>
     </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\aviso.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\aviso.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\coracao.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\coracao.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\coracao-cheio.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\coracao-cheio.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\entrar.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\entrar.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\erro.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\erro.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\fechar.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\fechar.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\info.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\info.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\lixo.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\lixo.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\localizacao.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\localizacao.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\lupa.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\lupa.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\mais.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\mais.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\menos.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\menos.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\registar.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\registar.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\reserva.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\reserva.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\sair.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\sair.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\seta-direita.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\seta-direita.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\seta-esquerda.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\seta-esquerda.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\sucesso.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\sucesso.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\icons\utilizador.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\icons\utilizador.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\marca\frutilandia.jpg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\marca\frutilandia.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\marca\logotipo.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\marca\logotipo.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\marca\myhotels.jpg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\marca\myhotels.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\wwwroot\images\sem-imagem.svg">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\images\sem-imagem.svg</PackagePath>
+    </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\wwwroot\css\app.css">
       <PackagePath>wwwroot\css\app.css</PackagePath>
     </AppxPackagedFile>
@@ -568,17 +637,17 @@
     <AppxPackagedFile Include="C:\Users\minis\.nuget\packages\microsoft.maui.core\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.pri">
       <PackagePath>Microsoft.Maui.pri</PackagePath>
     </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\MyHotels.RCL.Comum\obj\Debug\net8.0\scopedcss\projectbundle\MyHotels.RCL.Comum.bundle.scp.css">
+      <PackagePath>wwwroot\_content\MyHotels.RCL.Comum\MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css</PackagePath>
+    </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\scopedcss\bundle\MyHotels.Cliente.MAUI.styles.css">
       <PackagePath>wwwroot\MyHotels.Cliente.MAUI.styles.css</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\scopedcss\projectbundle\MyHotels.Cliente.MAUI.bundle.scp.css">
-      <PackagePath>wwwroot\MyHotels.Cliente.MAUI.nwqo5goohx.bundle.scp.css</PackagePath>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\projectbundle\RCLAlojamentos.bundle.scp.css">
+      <PackagePath>wwwroot\_content\RCLAlojamentos\RCLAlojamentos.7450ey1psj.bundle.scp.css</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\Components\Layout\MainLayout.razor.css">
-      <PackagePath>Components\Layout\MainLayout.razor.css</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\Components\Layout\NavMenu.razor.css">
-      <PackagePath>Components\Layout\NavMenu.razor.css</PackagePath>
+    <AppxPackagedFile Include="C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\scopedcss\projectbundle\RCLReservas.bundle.scp.css">
+      <PackagePath>wwwroot\_content\RCLReservas\RCLReservas.xhaiqs010i.bundle.scp.css</PackagePath>
     </AppxPackagedFile>
   </ItemGroup>
   <ItemGroup>

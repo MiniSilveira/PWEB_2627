@@ -12,25 +12,41 @@ public static class Inicializacao
         foreach (var role in roles)
         {
             if (!await roleManager.RoleExistsAsync(role))
-            {
                 await roleManager.CreateAsync(new IdentityRole(role));
-            }
         }
 
-        var adminEmail = "admin@localhost.com";
-        if (await userManager.FindByEmailAsync(adminEmail) == null)
+        const string adminEmail = "admin@localhost.com";
+        const string adminPassword = "Is3C..00";
+
+        var admin = await userManager.FindByEmailAsync(adminEmail);
+        if (admin is null)
         {
-            var adminUser = new ApplicationUser
+            admin = new ApplicationUser
             {
                 UserName = adminEmail,
                 Email = adminEmail,
                 EmailConfirmed = true,
                 Nome = "Administrador Principal",
-                Estado = "Activo" // Alterado para Activo conforme a Ficha 5
+                Estado = EstadoUtilizador.Activo
             };
-            var result = await userManager.CreateAsync(adminUser, "Is3C..00");
-            if (result.Succeeded) await userManager.AddToRoleAsync(adminUser, "Administrador");
+            await userManager.CreateAsync(admin, adminPassword);
         }
+        else
+        {
+            // Já existia (de uma ficha anterior?): garante que está ativo, confirmado e com a palavra-passe certa.
+            admin.Estado = EstadoUtilizador.Activo;
+            admin.EmailConfirmed = true;
+            await userManager.UpdateAsync(admin);
+
+            if (!await userManager.CheckPasswordAsync(admin, adminPassword))
+            {
+                var token = await userManager.GeneratePasswordResetTokenAsync(admin);
+                await userManager.ResetPasswordAsync(admin, token, adminPassword);
+            }
+        }
+
+        if (!await userManager.IsInRoleAsync(admin, "Administrador"))
+            await userManager.AddToRoleAsync(admin, "Administrador");
     }
 
     // Novo método para criar dados de exemplo para os Hotéis
@@ -48,8 +64,8 @@ public static class Inicializacao
         context.ModosDisponibilizacao.AddRange(modoTI, modoAPA);
 
         context.Produtos.AddRange(
-            new Produto { Nome = "Quarto Duplo Vista Mar", Detalhe = "Quarto espaçoso com vista mar", PrecoBase = 120.50m, Disponibilidade = 10, Visivel = true, Categoria = catHoteis, ModoDisponibilizacao = modoAPA },
-            new Produto { Nome = "T0 Centro da Cidade", Detalhe = "Estúdio moderno no centro", PrecoBase = 75.00m, Disponibilidade = 5, Visivel = true, Categoria = catApart, ModoDisponibilizacao = null }
+                       new Produto { Nome = "Quarto Duplo Vista Mar", Detalhe = "Quarto espaçoso com vista mar", PrecoBase = 120.50m, Disponibilidade = 10, Visivel = true, TaxaIva = TaxasIva.Reduzida, Categoria = catHoteis, ModoDisponibilizacao = modoAPA },
+            new Produto { Nome = "T0 Centro da Cidade", Detalhe = "Estúdio moderno no centro", PrecoBase = 75.00m, Disponibilidade = 5, Visivel = true, TaxaIva = TaxasIva.Reduzida, Categoria = catApart, ModoDisponibilizacao = null }
         );
 
         await context.SaveChangesAsync();

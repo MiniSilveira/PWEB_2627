@@ -1,0 +1,56 @@
+.modal-fundo[b-s6t76jwdcv] {
+    position: fixed;
+    inset: 0;
+    z-index: 900;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-caixa[b-s6t76jwdcv] {
+    position: fixed;
+    z-index: 901;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    width: min(34rem, calc(100vw - 2rem));
+    max-height: calc(100vh - 2rem);
+    border-radius: var(--raio-cartao);
+    background-color: var(--cor-superficie);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    outline: none;
+}
+
+.modal-topo[b-s6t76jwdcv] {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.modal-titulo[b-s6t76jwdcv] {
+    flex: 1;
+    margin: 0;
+    font-size: 1.25rem;
+    color: var(--cor-primaria-escura);
+}
+
+.modal-fechar[b-s6t76jwdcv] {
+    border: none;
+    background: none;
+    color: #666;
+    cursor: pointer;
+}
+
+.modal-corpo[b-s6t76jwdcv] {
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.modal-rodape[b-s6t76jwdcv] {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-top: 1px solid var(--cor-borda);
+}

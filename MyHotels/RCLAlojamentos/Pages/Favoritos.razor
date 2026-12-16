@@ -1,0 +1,54 @@
+﻿@page "/favoritos"
+@* Os favoritos. A página não sabe onde estão guardados: pede-os ao IFavoritosEstado. *@
+@implements IDisposable
+@* "Estado" e não "Favoritos": a página já se chama Favoritos (senão: CS0542). *@
+@inject IFavoritosEstado Estado
+
+<PageTitle>Favoritos · MyHotels</PageTitle>
+
+<Voltar />
+<h1>Favoritos</h1>
+
+@if (erro is not null)
+{
+    <div class="caixa-erro" role="alert"><span>@erro</span></div>
+}
+else if (alojamentos is null)
+{
+    <Carregando Texto="A carregar os favoritos..." />
+}
+else if (visiveis.Count == 0)
+{
+    <p>Ainda não tens favoritos. Toca no ♡ de um alojamento para o guardares aqui.</p>
+}
+else
+{
+    <div class="grelha">
+        @foreach (var alojamento in visiveis)
+        {
+            <CartaoAlojamento @key="alojamento.Id" Alojamento="alojamento" />
+        }
+    </div>
+}
+
+@code {
+    private List<AlojamentoDto>? alojamentos;
+    private string? erro;
+
+    // Só os que ainda são favoritos: tirar o ♡ aqui faz o cartão desaparecer logo.
+    private List<AlojamentoDto> visiveis => alojamentos?.Where(a => Estado.EFavorito(a.Id)).ToList() ?? [];
+
+    protected override async Task OnInitializedAsync()
+    {
+        Estado.Mudou += Atualizar;
+
+        var resultado = await Estado.ObterAlojamentosAsync();
+        if (resultado.Sucesso)
+            alojamentos = resultado.Dados;
+        else
+            erro = resultado.Mensagem;
+    }
+
+    private void Atualizar() => _ = InvokeAsync(StateHasChanged);
+    public void Dispose() => Estado.Mudou -= Atualizar;
+}

@@ -1,0 +1,11 @@
+﻿@* Botão ⓘ: abre o detalhe rápido do alojamento. Cada botão guarda o seu "aberto". *@
+<button type="button" class="botao-redondo" title="Ver detalhes" @onclick="() => aberto = true">
+    <Icone Nome="info" Titulo="Ver detalhes" />
+</button>
+
+<ModalDetalheAlojamento Alojamento="Alojamento" Aberto="aberto" AoFechar="() => aberto = false" />
+
+@code {
+    [Parameter, EditorRequired] public AlojamentoDto Alojamento { get; set; } = default!;
+    private bool aberto;
+}

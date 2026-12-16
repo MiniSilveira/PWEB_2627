@@ -27,6 +27,9 @@
             <dt class="col-sm-3">Preço Base:</dt>
             <dd class="col-sm-9">@Produto.PrecoBase.ToString("C")</dd>
 
+            <dt class="col-sm-3">IVA:</dt>
+            <dd class="col-sm-9">@Produto.TaxaIva % (@TaxasIva.Nome(Produto.TaxaIva))</dd>
+
             <dt class="col-sm-3">Stock:</dt>
             <dd class="col-sm-9">@Produto.Disponibilidade</dd>
 

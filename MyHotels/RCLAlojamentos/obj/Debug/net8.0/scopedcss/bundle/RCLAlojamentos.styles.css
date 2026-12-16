@@ -1,0 +1,91 @@
+@import '_content/MyHotels.RCL.Comum/MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css';
+
+/* _content/RCLAlojamentos/Pages/Alojamento.razor.rz.scp.css */
+.alojamento[b-dxedv5zxnr] {
+    display: grid;
+    grid-template-columns: minmax(14rem, 28rem) 1fr;
+    gap: 2rem;
+    padding: 1.5rem;
+    border-radius: var(--raio-cartao);
+    background-color: var(--cor-superficie);
+    box-shadow: var(--sombra-cartao);
+}
+
+@media (max-width: 640px) {
+    .alojamento[b-dxedv5zxnr] {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+}
+
+.alojamento-imagem[b-dxedv5zxnr] {
+    height: 20rem;
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.alojamento-texto h1[b-dxedv5zxnr] {
+    color: var(--cor-primaria-escura);
+}
+
+.alojamento-preco[b-dxedv5zxnr] {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+}
+
+.alojamento-dados[b-dxedv5zxnr] {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.4rem 1rem;
+    margin-top: 1rem;
+}
+
+    .alojamento-dados dt[b-dxedv5zxnr] {
+        font-weight: 600;
+    }
+
+    .alojamento-dados dd[b-dxedv5zxnr] {
+        margin: 0;
+    }
+
+    .alojamento-dados a[b-dxedv5zxnr] {
+        color: var(--cor-primaria);
+        text-decoration: underline;
+    }
+
+.disponivel[b-dxedv5zxnr] {
+    color: var(--cor-sucesso);
+    font-weight: 600;
+}
+
+.indisponivel[b-dxedv5zxnr] {
+    color: var(--cor-erro);
+    font-weight: 600;
+}
+
+/* Para a A.6 */
+.alojamento-botoes[b-dxedv5zxnr] {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+/* _content/RCLAlojamentos/Pages/Alojamentos.razor.rz.scp.css */
+.pesquisa[b-amnlao9kah] {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1.25rem;
+}
+
+    .pesquisa input[b-amnlao9kah] {
+        flex: 1;
+        max-width: 24rem;
+        padding: 0.5rem 0.75rem;
+        border: 1px solid var(--cor-borda);
+        border-radius: 8px;
+    }
+
+    .pesquisa button[b-amnlao9kah] {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+    }

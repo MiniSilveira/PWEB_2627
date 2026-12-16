@@ -57,7 +57,7 @@
             },
             "Microsoft.Extensions.Http": {
               "target": "Package",
-              "version": "[11.0.0, )"
+              "version": "[8.0.1, )"
             }
           },
           "imports": [

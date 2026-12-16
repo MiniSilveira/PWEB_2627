@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using MyHotels.API.Entities;
 
 namespace MyHotels.API.DTOs;
 
@@ -19,6 +20,12 @@ public class AtualizarProdutoDto : IValidatableObject
     public int Disponibilidade { get; set; }
 
     public bool Visivel { get; set; } = true;
+
+    /// <summary>A taxa de IVA (%): 6, 13 ou 23.</summary>
+    /// <example>6</example>
+    [AllowedValues(TaxasIva.Reduzida, TaxasIva.Intermedia, TaxasIva.Normal,
+        ErrorMessage = "A taxa de IVA tem de ser 6, 13 ou 23.")]
+    public int TaxaIva { get; set; } = TaxasIva.Reduzida;
 
     [Required]
     [Range(1, int.MaxValue, ErrorMessage = "A categoria é obrigatória.")]

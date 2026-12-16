@@ -298,10 +298,7 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\rjimswa.dswa.cache.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\rjsmrazor.dswa.cache.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\rjsmcshtml.dswa.cache.json
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\scopedcss\bundle\MyHotels.Cliente.MAUI.styles.css
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\scopedcss\projectbundle\MyHotels.Cliente.MAUI.bundle.scp.css
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\staticwebassets.build.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\staticwebassets.build.json.cache
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\staticwebassets.development.json
@@ -368,4 +365,3 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\MyHotels.Cliente.MAUI.pdb
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\MyHotels.Cliente.MAUI.genruntimeconfig.cache
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\ref\MyHotels.Cliente.MAUI.dll
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\build-signature\signature

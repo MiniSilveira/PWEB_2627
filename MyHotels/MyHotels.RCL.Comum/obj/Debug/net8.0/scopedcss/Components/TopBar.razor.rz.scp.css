@@ -1,0 +1,160 @@
+/* O fundo azul e o sticky j� v�m do .app-header do layout. */
+.topbar[b-xkxekh32fg] {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    height: var(--altura-topbar);
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+/* 1. Marca */
+.topbar-marca[b-xkxekh32fg] {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--cor-marca);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+    .topbar-marca:hover[b-xkxekh32fg] {
+        color: var(--cor-marca);
+    }
+
+.topbar-logo[b-xkxekh32fg] {
+    width: 2.4rem;
+    height: 2.4rem;
+}
+
+.topbar-local[b-xkxekh32fg] {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+/* 2. e 3. Grupos � direita */
+.topbar-grupo[b-xkxekh32fg] {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.topbar-local + .topbar-grupo[b-xkxekh32fg] {
+    margin-left: auto;
+}
+
+.topbar-conta[b-xkxekh32fg] {
+    margin-left: 0.75rem;
+    padding-left: 1.25rem;
+    border-left: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.topbar-acao[b-xkxekh32fg] {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.4rem;
+    color: #fff;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+    .topbar-acao:hover[b-xkxekh32fg] {
+        background-color: rgba(255, 255, 255, 0.15);
+        color: #fff;
+    }
+
+.topbar-botao[b-xkxekh32fg] {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.topbar-entrar[b-xkxekh32fg] {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+    .topbar-entrar:hover[b-xkxekh32fg] {
+        background-color: #fff;
+        color: var(--cor-primaria);
+    }
+
+.topbar-registar[b-xkxekh32fg] {
+    border: 2px solid var(--cor-marca);
+    background-color: var(--cor-marca);
+    color: var(--cor-texto);
+}
+
+    .topbar-registar:hover[b-xkxekh32fg] {
+        filter: brightness(1.08);
+        color: var(--cor-texto);
+    }
+
+/* Para a A.6 */
+.topbar-contador[b-xkxekh32fg] {
+    min-width: 1.3rem;
+    height: 1.3rem;
+    padding: 0 0.35rem;
+    border-radius: 1rem;
+    background-color: var(--cor-marca);
+    color: var(--cor-texto);
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1.3rem;
+    text-align: center;
+}
+
+.topbar-valor[b-xkxekh32fg] {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* Ecr�s m�dios: sai a localidade */
+@media (max-width: 900px) {
+    .topbar-local[b-xkxekh32fg] {
+        display: none;
+    }
+
+    .topbar-grupo:first-of-type[b-xkxekh32fg] {
+        margin-left: auto;
+    }
+}
+
+/* Telem�vel: s� �cones */
+@media (max-width: 640px) {
+    .topbar[b-xkxekh32fg] {
+        gap: 0.5rem;
+        padding: 0 0.75rem;
+    }
+
+    .topbar-texto[b-xkxekh32fg] {
+        display: none;
+    }
+
+    .topbar-marca[b-xkxekh32fg] {
+        font-size: 1.25rem;
+    }
+
+    .topbar-conta[b-xkxekh32fg] {
+        margin-left: 0.25rem;
+        padding-left: 0.5rem;
+    }
+
+    .topbar-botao[b-xkxekh32fg] {
+        padding: 0.35rem;
+    }
+}

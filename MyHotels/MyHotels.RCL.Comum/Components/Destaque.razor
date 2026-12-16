@@ -1,0 +1,24 @@
+@* "Em destaque": um alojamento escolhido pela Home. Reutiliza Preco, ImagemAlojamento e BotaoInfo. *@
+<section class="destaque">
+    <h2 class="destaque-titulo">Em destaque</h2>
+    <div class="destaque-cartao">
+        <a class="destaque-imagem" href="alojamento/@Alojamento.Id">
+            <ImagemAlojamento Imagem="Alojamento.Imagem" Alt="@Alojamento.Nome" />
+        </a>
+        <div class="destaque-texto">
+            <h3>@Alojamento.Nome</h3>
+            <p class="destaque-local">@Alojamento.Categoria.Nome · @Alojamento.ModoDisponibilizacao?.Nome</p>
+            <p>@Alojamento.Detalhe</p>
+            <Preco Valor="Alojamento.PrecoBase" Unidade="noite" />
+        </div>
+        <div class="destaque-botoes">
+            <BotaoFavorito Alojamento="Alojamento" />
+            <BotaoInfo Alojamento="Alojamento" />
+            <BotaoReservar Alojamento="Alojamento" />
+        </div>
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public AlojamentoDto Alojamento { get; set; } = default!;
+}

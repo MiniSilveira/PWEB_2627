@@ -21,8 +21,8 @@
 
   <ItemGroup>
     <Folder Include="Layout\" />
+    <Folder Include="Pages\" />
     <Folder Include="wwwroot\css\" />
-    <Folder Include="wwwroot\images\" />
   </ItemGroup>
 
 </Project>

@@ -9,6 +9,10 @@
       {
         "Path": "ProdutosBlazor\\MyHotels.Cliente.Blazor.csproj",
         "Action": "Start"
+      },
+      {
+        "Path": "ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj",
+        "Action": "Start"
       }
     ]
   }

@@ -1,58 +1,17 @@
-body {
-    margin: 0;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    background-color: #f8f9fa;
-    color: #1f2937;
-}
-
-.page {
-    display: flex;
-    min-height: 100vh;
-}
-
-.sidebar {
-    width: 220px;
-    background-color: #0f4c5c;
-    color: #ffffff;
-    padding: 1rem;
-}
-
-.nav-menu {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
-.nav-link {
-    color: #e5f3f7;
-    text-decoration: none;
-    padding: 0.5rem 0.75rem;
-    border-radius: 6px;
-}
-
-    .nav-link:hover,
-    .nav-link.active {
-        background-color: #1c6e82;
-        color: #ffffff;
-    }
-
-main {
-    flex: 1;
-}
-
-.content {
-    padding: 1.5rem 2rem;
-}
-
+﻿
 :root {
     --cor-primaria: #0f4c5c;
     --cor-primaria-clara: #1c6e82;
+    --cor-primaria-escura: #0a3540;
+    --cor-marca: #f2c14e; /* dourado: nome "MyHotels" e botão Registar */
     --cor-fundo: #f8f9fa;
+    --cor-fundo-imagem: #eef4f6; /* fundo atrás das imagens nos cartões */
     --cor-superficie: #ffffff;
     --cor-texto: #1f2937;
     --cor-borda: #e5e7eb;
     --cor-sucesso: #15803d;
     --cor-erro: #b91c1c;
+    --cor-aviso: #d97706;
     --raio-cartao: 12px;
     --sombra-cartao: 0 4px 12px rgba(15, 76, 92, 0.08);
     --altura-topbar: 64px;
@@ -154,4 +113,111 @@ a {
         position: absolute;
         right: 1rem;
         top: 0.75rem;
+    }
+
+
+/* Imagens e fallback */
+.mh-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    background-color: #e5e7eb;
+    border-radius: var(--raio-cartao);
+}
+
+.mh-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.mh-img-fallback {
+    width: 100%;
+    height: 100%;
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.75rem;
+    background: linear-gradient(135deg, #e5f3f7 0%, #f1f5f9 100%);
+    color: var(--cor-primaria);
+    text-align: center;
+}
+
+.mh-img-fallback-icone {
+    font-size: 1.75rem;
+}
+
+.mh-img-fallback-texto {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--cor-texto);
+}
+
+/* Botão redondo com ícone (ⓘ, ♡, −, +) */
+.botao-redondo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    padding: 0;
+    border: 1px solid var(--cor-borda);
+    border-radius: 50%;
+    background-color: var(--cor-superficie);
+    color: var(--cor-texto);
+    cursor: pointer;
+}
+
+    .botao-redondo:hover:not(:disabled) {
+        background-color: #f3f4f6;
+    }
+
+    .botao-redondo:disabled {
+        opacity: 0.35;
+        cursor: default;
+    }
+
+/* Botão de ação destrutiva (Remover, Cancelar reserva) */
+.btn-perigo {
+    background-color: var(--cor-erro);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.55rem 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Grelha de cartões (página de uma categoria) */
+.grelha {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    gap: 1rem;
+}
+
+@media (max-width: 640px) {
+    .grelha {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+    }
+}
+
+/* Caixa de erro com "Tentar outra vez" */
+.caixa-erro {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 0.9rem 1rem;
+    border-left: 5px solid var(--cor-erro);
+    border-radius: 8px;
+    background-color: #fef2f2;
+    color: var(--cor-erro);
+}
+
+    .caixa-erro span {
+        flex: 1;
     }

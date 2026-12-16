@@ -1,0 +1,55 @@
+.destaque-titulo {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.destaque-cartao {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border: 3px solid var(--cor-marca);
+    border-radius: var(--raio-cartao);
+    background-color: var(--cor-superficie);
+}
+
+.destaque-imagem {
+    flex: 0 0 12rem;
+    height: 9rem;
+    border-radius: 0.6rem;
+    overflow: hidden;
+}
+
+.destaque-texto {
+    flex: 1;
+}
+
+    .destaque-texto h3 {
+        font-size: 1.2rem;
+        color: var(--cor-primaria-escura);
+    }
+
+.destaque-local {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.destaque-botoes {
+    display: flex;
+    gap: 0.25rem;
+}
+
+@media (max-width: 640px) {
+    .destaque-cartao {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .destaque-imagem {
+        flex-basis: auto;
+        width: 100%;
+    }
+}

@@ -1,0 +1,31 @@
+@* Botão "Reservar" de um alojamento: abre o modal das datas e quantidade.
+   Desativado se esgotado; marcado se já está na reserva. *@
+@implements IDisposable
+@inject IReservaEstado Reserva
+
+<button type="button" class="botao-redondo botao-reservar @(naReserva ? "ativo" : "")"
+        title="@titulo" disabled="@(!Alojamento.Disponivel)" @onclick="() => aberto = true">
+    <Icone Nome="reserva" Titulo="Reservar" />
+</button>
+
+<ModalAdicionarReserva Alojamento="Alojamento" Aberto="aberto" AoFechar="() => aberto = false" />
+
+@code {
+    [Parameter, EditorRequired] public AlojamentoDto Alojamento { get; set; } = default!;
+
+    private bool aberto;
+    private bool naReserva => Reserva.LinhaDe(Alojamento.Id) is not null;
+
+    private string titulo => !Alojamento.Disponivel ? "Esgotado"
+                           : naReserva ? "Já está na reserva: alterar"
+                           : "Juntar à reserva";
+
+    protected override async Task OnInitializedAsync()
+    {
+        Reserva.Mudou += Atualizar;
+        await Reserva.CarregarAsync();
+    }
+
+    private void Atualizar() => _ = InvokeAsync(StateHasChanged);
+    public void Dispose() => Reserva.Mudou -= Atualizar;
+}

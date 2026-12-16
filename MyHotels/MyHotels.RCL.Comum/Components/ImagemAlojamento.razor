@@ -1,0 +1,33 @@
+﻿@* Imagem de um alojamento ou de uma categoria.
+   Prioridade: bytes (Imagem) → Url → PorOmissao.
+   Uso: <ImagemAlojamento Imagem="a.Imagem" Alt="@a.Nome" /> *@
+<img class="imagem-alojamento @Classe" src="@fonte" alt="@Alt" loading="lazy" />
+
+@code {
+    [Parameter] public byte[]? Imagem { get; set; }
+    [Parameter] public string? Url { get; set; }
+    [Parameter] public string Alt { get; set; } = "";
+    [Parameter] public string? Classe { get; set; }
+    [Parameter] public string PorOmissao { get; set; } = Recursos.SemImagem;
+
+    private string fonte = Recursos.SemImagem;
+
+    protected override void OnParametersSet()
+    {
+        if (Imagem is { Length: > 0 })
+            fonte = $"data:{TipoDaImagem(Imagem)};base64,{Convert.ToBase64String(Imagem)}";
+        else if (!string.IsNullOrWhiteSpace(Url))
+            fonte = Url;
+        else
+            fonte = PorOmissao;
+    }
+
+    // Os primeiros bytes dizem o formato.
+    private static string TipoDaImagem(byte[] b) => b switch
+    {
+        [0x89, 0x50, ..] => "image/png",
+        [0xFF, 0xD8, ..] => "image/jpeg",
+        [0x47, 0x49, 0x46, ..] => "image/gif",
+        _ => "image/webp"
+    };
+}

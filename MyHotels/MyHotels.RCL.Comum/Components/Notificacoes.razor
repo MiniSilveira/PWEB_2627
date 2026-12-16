@@ -1,0 +1,31 @@
+@* Fica no MainLayout, uma vez só. Desenha o que está no INotificacoes. *@
+@implements IDisposable
+@inject INotificacoes Servico
+
+<div class="notificacoes" aria-live="polite">
+    @foreach (var n in Servico.Ativas.ToList())
+    {
+        <div @key="n.Id" class="notificacao notificacao-@n.Tipo.ToString().ToLower()"
+             role="@(n.Tipo == TipoNotificacao.Erro ? "alert" : "status")">
+            <Icone Nome="@IconeDe(n.Tipo)" Tamanho="20" />
+            <span class="notificacao-texto">@n.Texto</span>
+            <button type="button" class="notificacao-fechar" title="Fechar" @onclick="() => Servico.Fechar(n.Id)">
+                <Icone Nome="fechar" Tamanho="16" Titulo="Fechar" />
+            </button>
+        </div>
+    }
+</div>
+
+@code {
+    protected override void OnInitialized() => Servico.Mudou += Atualizar;
+    private void Atualizar() => _ = InvokeAsync(StateHasChanged);
+    public void Dispose() => Servico.Mudou -= Atualizar;
+
+    private static string IconeDe(TipoNotificacao tipo) => tipo switch
+    {
+        TipoNotificacao.Sucesso => "sucesso",
+        TipoNotificacao.Erro => "erro",
+        TipoNotificacao.Aviso => "aviso",
+        _ => "info"
+    };
+}

@@ -1,0 +1,28 @@
+﻿@using System.Globalization
+@* O preço à portuguesa, com a unidade: "85,00 €/noite".
+   Uso: <Preco Valor="alojamento.PrecoNoite" Unidade="noite" />
+        <Preco Valor="total" />                      → "340,00 €"
+        <Preco Valor="h.PrecoMinimo" Prefixo="desde" Unidade="noite" /> → "desde 59,00 €/noite" *@
+<span class="preco">
+    @if (!string.IsNullOrWhiteSpace(Prefixo))
+    {
+        <span class="preco-prefixo">@Prefixo </span>
+    }
+    @texto
+</span>
+
+@code {
+    [Parameter] public decimal Valor { get; set; }
+
+    // "noite", "pessoa", "estadia"... Se for null, sai só "85,00 €".
+    [Parameter] public string? Unidade { get; set; }
+
+    // Texto opcional antes do valor ("desde"), útil no cartão de um hotel.
+    [Parameter] public string? Prefixo { get; set; }
+
+    // pt-PT: vírgula nas casas decimais, seja qual for a língua do PC ou do telemóvel.
+    private static readonly CultureInfo Portugues = CultureInfo.GetCultureInfo("pt-PT");
+
+    private string texto => Valor.ToString("N2", Portugues) + " €"
+                            + (string.IsNullOrWhiteSpace(Unidade) ? "" : "/" + Unidade);
+}

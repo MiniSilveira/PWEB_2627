@@ -1,22 +1,20 @@
-@inherits LayoutComponentBase
+ï»¿@inherits LayoutComponentBase
+@using MyHotels.RCL.Comum.Components
 
 <div class="app-shell">
     <header class="app-header">
-        @* Na alínea A.2 colocaremos aqui o componente <TopBar /> *@
-        <div class="topbar-placeholder">
-            <a href="/" class="brand-link">MyHotels</a>
-        </div>
+        <TopBar />
     </header>
 
     <main class="app-main">
         @Body
     </main>
 
-    @* Na alínea A.2 colocaremos aqui o componente <Notificacoes /> *@
+    <Notificacoes />
 </div>
 
 <div id="blazor-error-ui" data-nosnippet>
-    Ocorreu um erro inesperado na aplicação.
+    Ocorreu um erro inesperado na aplicaÃ§Ã£o.
     <a href="" class="reload">Recarregar</a>
-    <a class="dismiss">?</a>
+    <a class="dismiss">âœ•</a>
 </div>

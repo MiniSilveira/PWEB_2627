@@ -1,0 +1,21 @@
+@* Pergunta de sim ou não.
+   Uso: <ModalConfirmacao Aberto="confirmar" Mensagem="Remover a Suite Deluxe da reserva?"
+                          AoConfirmar="RemoverAsync" AoCancelar="() => confirmar = false" /> *@
+<Modal Titulo="@Titulo" Aberto="Aberto" AoFechar="AoCancelar">
+    <ChildContent>
+        <p>@Mensagem</p>
+    </ChildContent>
+    <Rodape>
+        <button type="button" class="btn-secundario" @onclick="AoCancelar">Cancelar</button>
+        <button type="button" class="btn-perigo" @onclick="AoConfirmar">@TextoConfirmar</button>
+    </Rodape>
+</Modal>
+
+@code {
+    [Parameter] public bool Aberto { get; set; }
+    [Parameter] public string Titulo { get; set; } = "Confirmar";
+    [Parameter] public string Mensagem { get; set; } = "";
+    [Parameter] public string TextoConfirmar { get; set; } = "Confirmar";
+    [Parameter] public EventCallback AoConfirmar { get; set; }
+    [Parameter] public EventCallback AoCancelar { get; set; }
+}

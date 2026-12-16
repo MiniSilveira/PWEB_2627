@@ -1,29 +1,18 @@
 using MyHotels.Cliente.Blazor.Components;
 using MyHotels.RCL.API;
+using MyHotels.RCL.API.Services;
+using MyHotels.RCL.Comum.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
 builder.Services.AddRazorComponents()
-    .AddInteractiveServerComponents();
+    .AddInteractiveServerComponents(o => o.DetailedErrors = builder.Environment.IsDevelopment());
 
-// Registo do HttpClient apontando para a API (via AppConfig)
-builder.Services.AddHttpClient("MyHotelsAPI", client =>
-{
-    client.BaseAddress = new Uri(AppConfig.ApiBaseUrl);
-});
-
-builder.Services.AddScoped<ApiLeituraService>();
-
-builder.Services.AddScoped(sp =>
-{
-    var factory = sp.GetRequiredService<IHttpClientFactory>();
-    return factory.CreateClient("MyHotelsAPI");
-});
+builder.Services.AdicionarServicosApiMyHotels(ApiConfig.UsarTunel ? ApiConfig.UrlTunel : ApiConfig.UrlLocal);
+builder.Services.AddScoped<INotificacoes, ServicoNotificacoes>();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Error", createScopeForErrors: true);
@@ -36,6 +25,10 @@ app.UseStaticFiles();
 app.UseAntiforgery();
 
 app.MapRazorComponents<App>()
-    .AddInteractiveServerRenderMode();
+    .AddInteractiveServerRenderMode()
+    .AddAdditionalAssemblies(
+        typeof(MyHotels.RCL.Comum._Imports).Assembly,
+        typeof(RCLAlojamentos._Imports).Assembly,
+        typeof(RCLReservas._Imports).Assembly);
 
 app.Run();

@@ -1,0 +1,13 @@
+﻿@* Ícone SVG pintado com a cor do texto à volta (máscara CSS).
+   Uso: <Icone Nome="reserva" />  ou  <Icone Nome="lupa" Tamanho="18" /> *@
+<span class="icone @CssClass" role="img" aria-label="@(Titulo ?? Nome)"
+      style="width:@(Tamanho)px; height:@(Tamanho)px; -webkit-mask-image:url('@caminho'); mask-image:url('@caminho');"></span>
+
+@code {
+    [Parameter, EditorRequired] public string Nome { get; set; } = "";
+    [Parameter] public int Tamanho { get; set; } = 24;
+    [Parameter] public string? CssClass { get; set; }
+    [Parameter] public string? Titulo { get; set; }
+
+    private string caminho => Recursos.Icones.Caminho(Nome);
+}

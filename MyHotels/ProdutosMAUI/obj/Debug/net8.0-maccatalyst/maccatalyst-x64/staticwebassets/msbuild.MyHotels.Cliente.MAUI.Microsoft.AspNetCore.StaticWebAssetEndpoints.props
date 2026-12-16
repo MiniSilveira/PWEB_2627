@@ -52,25 +52,25 @@
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1jaenqc9w1"},{"Name":"integrity","Value":"sha256-zUsV8DUdg6dexnL\u002BlPrzmk0\u002BEIUyJsznVpIS7TLzwoA="},{"Name":"label","Value":"index.html"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"796"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022zUsV8DUdg6dexnL\u002BlPrzmk0\u002BEIUyJsznVpIS7TLzwoA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 05:16:33 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"796"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022zUsV8DUdg6dexnL\u002BlPrzmk0\u002BEIUyJsznVpIS7TLzwoA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 05:23:08 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="index.html">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-zUsV8DUdg6dexnL\u002BlPrzmk0\u002BEIUyJsznVpIS7TLzwoA="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"796"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022zUsV8DUdg6dexnL\u002BlPrzmk0\u002BEIUyJsznVpIS7TLzwoA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 05:16:33 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"796"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022zUsV8DUdg6dexnL\u002BlPrzmk0\u002BEIUyJsznVpIS7TLzwoA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 05:23:08 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="MyHotels.Cliente.MAUI.nwqo5goohx.styles.css">
+    <StaticWebAssetEndpoint Include="MyHotels.Cliente.MAUI.hje3y21git.styles.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.Cliente.MAUI.styles.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"nwqo5goohx"},{"Name":"integrity","Value":"sha256-yXwvBQzXJ0KIHaXTpjClmJHKd0zjJaHakpf\u002BmX5hYtE="},{"Name":"label","Value":"MyHotels.Cliente.MAUI.styles.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5481"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022yXwvBQzXJ0KIHaXTpjClmJHKd0zjJaHakpf\u002BmX5hYtE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 05:18:37 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"hje3y21git"},{"Name":"integrity","Value":"sha256-XSYo9Y3qoAISFnDpSMfJwJcqHZit5zwND01ag4ZS8CY="},{"Name":"label","Value":"MyHotels.Cliente.MAUI.styles.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"235"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022XSYo9Y3qoAISFnDpSMfJwJcqHZit5zwND01ag4ZS8CY=\u0022"},{"Name":"Last-Modified","Value":"Wed, 16 Dec 2026 00:27:49 GMT"},{"Name":"Link","Value":"\u003C_content/MyHotels.RCL.Comum/MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css\u003E; rel=\u0022preload\u0022; as=\u0022style\u0022, \u003C_content/RCLAlojamentos/RCLAlojamentos.7450ey1psj.bundle.scp.css\u003E; rel=\u0022preload\u0022; as=\u0022style\u0022, \u003C_content/RCLReservas/RCLReservas.xhaiqs010i.bundle.scp.css\u003E; rel=\u0022preload\u0022; as=\u0022style\u0022"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="MyHotels.Cliente.MAUI.styles.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.Cliente.MAUI.styles.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-yXwvBQzXJ0KIHaXTpjClmJHKd0zjJaHakpf\u002BmX5hYtE="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5481"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022yXwvBQzXJ0KIHaXTpjClmJHKd0zjJaHakpf\u002BmX5hYtE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 15 Dec 2026 05:18:37 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-XSYo9Y3qoAISFnDpSMfJwJcqHZit5zwND01ag4ZS8CY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"235"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022XSYo9Y3qoAISFnDpSMfJwJcqHZit5zwND01ag4ZS8CY=\u0022"},{"Name":"Last-Modified","Value":"Wed, 16 Dec 2026 00:27:49 GMT"},{"Name":"Link","Value":"\u003C_content/MyHotels.RCL.Comum/MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css\u003E; rel=\u0022preload\u0022; as=\u0022style\u0022, \u003C_content/RCLAlojamentos/RCLAlojamentos.7450ey1psj.bundle.scp.css\u003E; rel=\u0022preload\u0022; as=\u0022style\u0022, \u003C_content/RCLReservas/RCLReservas.xhaiqs010i.bundle.scp.css\u003E; rel=\u0022preload\u0022; as=\u0022style\u0022"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

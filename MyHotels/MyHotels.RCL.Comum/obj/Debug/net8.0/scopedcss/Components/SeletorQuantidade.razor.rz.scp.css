@@ -1,0 +1,17 @@
+.seletor[b-okdaut500p] {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.seletor-rotulo[b-okdaut500p] {
+    font-weight: 600;
+    margin-right: 0.25rem;
+}
+
+.seletor-valor[b-okdaut500p] {
+    min-width: 2rem;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+}

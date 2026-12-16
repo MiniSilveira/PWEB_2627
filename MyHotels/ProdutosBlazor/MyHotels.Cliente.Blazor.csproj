@@ -13,4 +13,8 @@
     <ProjectReference Include="..\RCLReservas\RCLReservas.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Components\Layout\" />
+  </ItemGroup>
+
 </Project>

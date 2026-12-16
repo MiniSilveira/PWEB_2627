@@ -64,10 +64,19 @@
     private async Task DeleteProduto()
     {
         using var context = DbFactory.CreateDbContext();
+
+        // Regra do enunciado: só se apaga um alojamento que não tenha reservas.
+        if (await context.LinhasReserva.AnyAsync(l => l.ProdutoId == Produto!.Id))
+        {
+            Mensagens.Mostrar("Este alojamento tem reservas e não pode ser apagado. Pode torná-lo invisível em Editar.", false);
+            NavigationManager.NavigateTo("/produtos");
+            return;
+        }
+
         context.Produtos.Remove(Produto!);
         await context.SaveChangesAsync();
 
-        Mensagens.Mostrar("Produto apagado com sucesso.");
+        Mensagens.Mostrar("Alojamento apagado com sucesso.");
         NavigationManager.NavigateTo("/produtos");
     }
 }

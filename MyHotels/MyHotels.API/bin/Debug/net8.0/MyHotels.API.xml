@@ -25,6 +25,10 @@
         <member name="T:MyHotels.API.DTOs.AtualizarCategoriaDto">
             <summary>Os dados necessários para alterar uma categoria existente. O id viaja no URL.</summary>
         </member>
+        <member name="P:MyHotels.API.DTOs.AtualizarProdutoDto.TaxaIva">
+            <summary>A taxa de IVA (%): 6, 13 ou 23.</summary>
+            <example>6</example>
+        </member>
         <member name="T:MyHotels.API.DTOs.CriarCategoriaDto">
             <summary>Os dados necessários para criar uma nova categoria.</summary>
         </member>
@@ -52,6 +56,10 @@
         <member name="P:MyHotels.API.DTOs.CriarProdutoDto.PrecoBase">
             <summary>O preço base, maior do que zero, com duas casas decimais no máximo.</summary>
             <example>150.00</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.CriarProdutoDto.TaxaIva">
+            <summary>A taxa de IVA (%): 6, 13 ou 23.</summary>
+            <example>6</example>
         </member>
         <member name="P:MyHotels.API.DTOs.CriarProdutoDto.CategoriaId">
             <summary>A categoria do alojamento.</summary>

@@ -97,7 +97,7 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <FileLength>796</FileLength>
-      <LastWriteTime>Tue, 15 Dec 2026 05:16:33 GMT</LastWriteTime>
+      <LastWriteTime>Tue, 15 Dec 2026 05:23:08 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.Cliente.MAUI.styles.css'))">
@@ -112,12 +112,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName>ScopedCss</AssetTraitName>
       <AssetTraitValue>ApplicationBundle</AssetTraitValue>
-      <Fingerprint>nwqo5goohx</Fingerprint>
-      <Integrity>yXwvBQzXJ0KIHaXTpjClmJHKd0zjJaHakpf+mX5hYtE=</Integrity>
+      <Fingerprint>hje3y21git</Fingerprint>
+      <Integrity>XSYo9Y3qoAISFnDpSMfJwJcqHZit5zwND01ag4ZS8CY=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <FileLength>5481</FileLength>
-      <LastWriteTime>Tue, 15 Dec 2026 05:18:36 GMT</LastWriteTime>
+      <FileLength>235</FileLength>
+      <LastWriteTime>Wed, 16 Dec 2026 00:27:49 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.Cliente.MAUI.styles.css'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>

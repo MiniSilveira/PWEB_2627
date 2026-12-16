@@ -1,0 +1,15 @@
+Ficha 8, parte A: as imagens e os ícones da FrutiLândia
+=======================================================
+
+images/                      -> copiar a pasta inteira para  RCLComum/wwwroot/   (alínea A.2)
+   icons/                       19 ícones .svg (traço simples, 24 x 24, a preto: a cor vem do CSS)
+   marca/logotipo.svg           a laranja (ícone do separador, barra de topo)
+   marca/frutilandia.jpg        a imagem da loja (cartão "Todos")
+   sem-imagem.svg               a imagem de um produto sem imagem
+
+ProdutosMAUI/Resources/      -> copiar por cima dos ficheiros com o mesmo nome em ProdutosMAUI/Resources/   (alínea A.1)
+   AppIcon/appicon.svg          o fundo do ícone da app (azul)
+   AppIcon/appiconfg.svg        o primeiro plano do ícone (a laranja)
+   Splash/splash.svg            o ecrã de arranque
+
+O passo a passo está no Ficha8_Guia.html.

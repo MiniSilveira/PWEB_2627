@@ -1,0 +1,19 @@
+.pesquisa[b-amnlao9kah] {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1.25rem;
+}
+
+    .pesquisa input[b-amnlao9kah] {
+        flex: 1;
+        max-width: 24rem;
+        padding: 0.5rem 0.75rem;
+        border: 1px solid var(--cor-borda);
+        border-radius: 8px;
+    }
+
+    .pesquisa button[b-amnlao9kah] {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+    }

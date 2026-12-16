@@ -1,0 +1,203 @@
+﻿@page "/utilizadores"
+@* Gestão de contas (regras do enunciado):
+   - Funcionários: só o Administrador aprova (Pendente → Activo) ou suspende (Activo → Pendente).
+   - Clientes: Administrador e Funcionário ativam ou desativam.
+   - Ninguém se pode desativar a si próprio.
+   Fica em /utilizadores e não em /Account/... porque essas páginas não são interativas. *@
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Identity
+@using MyHotels.Gestao.Data
+@attribute [Authorize(Roles = "Administrador,Funcionario")]
+@inject UserManager<ApplicationUser> UserManager
+@inject AuthenticationStateProvider AuthState
+
+<PageTitle>Utilizadores</PageTitle>
+
+<h1>Utilizadores</h1>
+
+@if (sucesso is not null)
+{
+    <div class="alert alert-success alert-dismissible" role="status">
+        @sucesso
+        <button type="button" class="btn-close" aria-label="Fechar" @onclick="() => sucesso = null"></button>
+    </div>
+}
+@if (erro is not null)
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        @erro
+        <button type="button" class="btn-close" aria-label="Fechar" @onclick="() => erro = null"></button>
+    </div>
+}
+
+@* Confirmação de suspensão (sem JavaScript) *@
+@if (aDesativar is not null)
+{
+    <div class="alert alert-warning d-flex align-items-center gap-2 flex-wrap" role="alert">
+        <span class="flex-grow-1">
+            <strong>@aDesativar.Nome</strong> deixa de poder entrar. Pode voltar a ativá-lo mais tarde. Confirmar?
+        </span>
+        <button class="btn btn-sm btn-secondary" @onclick="() => aDesativar = null">Cancelar</button>
+        <button class="btn btn-sm btn-danger" @onclick="DesativarAsync">Desativar</button>
+    </div>
+}
+
+<div class="d-flex gap-3 flex-wrap align-items-end mb-3">
+    <div>
+        <label for="tipo" class="form-label">Tipo:</label>
+        <select id="tipo" class="form-select" @bind="tipo" @bind:after="CarregarAsync">
+            <option value="Cliente">Clientes</option>
+            @if (eAdministrador)
+            {
+                <option value="Funcionario">Funcionários</option>
+            }
+        </select>
+    </div>
+    <div>
+        <label for="filtro" class="form-label">Estado:</label>
+        <select id="filtro" class="form-select" @bind="filtro" @bind:after="CarregarAsync">
+            <option value="">Todos</option>
+            <option value="@EstadoUtilizador.Pendente">Pendentes</option>
+            <option value="@EstadoUtilizador.Activo">Ativos</option>
+        </select>
+    </div>
+</div>
+
+@if (utilizadores is null)
+{
+    <p><em>A carregar...</em></p>
+}
+else if (utilizadores.Count == 0)
+{
+    <p>Não há @(tipo == "Cliente" ? "clientes" : "funcionários") com este estado.</p>
+}
+else
+{
+    <table class="table align-middle">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>NIF</th>
+                <th>Estado</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var u in utilizadores)
+            {
+                <tr>
+                    <td>@u.Nome</td>
+                    <td>@u.Email</td>
+                    <td>@u.NIF</td>
+                    <td>
+                        @if (u.Estado == EstadoUtilizador.Activo)
+                        {
+                            <span class="badge text-bg-success">Ativo</span>
+                        }
+                        else
+                        {
+                            <span class="badge text-bg-warning">Pendente</span>
+                        }
+                    </td>
+                    <td class="text-end">
+                        @if (u.Id == meuId)
+                        {
+                            <span class="text-muted small">(a sua conta)</span>
+                        }
+                        else if (u.Estado == EstadoUtilizador.Activo)
+                        {
+                            <button class="btn btn-sm btn-outline-danger" @onclick="() => aDesativar = u">Desativar</button>
+                        }
+                        else
+                        {
+                            <button class="btn btn-sm btn-success" @onclick="() => AtivarAsync(u)">Ativar</button>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<ApplicationUser>? utilizadores;
+    private string tipo = "Cliente";       // "Cliente" ou "Funcionario" (o nome do role)
+    private string filtro = "";             // "" = todos
+    private string? sucesso;
+    private string? erro;
+    private ApplicationUser? aDesativar;
+
+    private string? meuId;
+    private bool eAdministrador;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var estado = await AuthState.GetAuthenticationStateAsync();
+        meuId = UserManager.GetUserId(estado.User);
+        eAdministrador = estado.User.IsInRole("Administrador");
+
+        // O Administrador começa pelos funcionários (os pedidos de acesso).
+        if (eAdministrador) tipo = "Funcionario";
+
+        await CarregarAsync();
+    }
+
+    private async Task CarregarAsync()
+    {
+        // Regra do enunciado: só o Administrador gere funcionários.
+        if (tipo == "Funcionario" && !eAdministrador)
+            tipo = "Cliente";
+
+        var doRole = await UserManager.GetUsersInRoleAsync(tipo);
+
+        utilizadores = doRole
+            .Where(u => filtro == "" || u.Estado == filtro)
+            .OrderBy(u => u.Estado == EstadoUtilizador.Activo)   // pendentes primeiro
+            .ThenBy(u => u.Nome)
+            .ToList();
+    }
+
+    private async Task AtivarAsync(ApplicationUser u)
+    {
+        erro = null;
+        u.Estado = EstadoUtilizador.Activo;
+        var r = await UserManager.UpdateAsync(u);
+
+        if (r.Succeeded)
+            sucesso = $"{u.Nome} foi ativado e já pode entrar.";
+        else
+            erro = "Não foi possível ativar: " + string.Join(" ", r.Errors.Select(e => e.Description));
+
+        await CarregarAsync();
+    }
+
+    private async Task DesativarAsync()
+    {
+        var u = aDesativar!;
+        aDesativar = null;
+        erro = null;
+
+        if (u.Id == meuId)
+        {
+            erro = "Não pode desativar a sua própria conta.";
+            return;
+        }
+
+        u.Estado = EstadoUtilizador.Pendente;
+        var r = await UserManager.UpdateAsync(u);
+
+        if (r.Succeeded)
+        {
+            // Invalida a sessão aberta na próxima verificação; o login seguinte é recusado.
+            await UserManager.UpdateSecurityStampAsync(u);
+            sucesso = $"{u.Nome} foi desativado.";
+        }
+        else
+        {
+            erro = "Não foi possível desativar: " + string.Join(" ", r.Errors.Select(e => e.Description));
+        }
+
+        await CarregarAsync();
+    }
+}

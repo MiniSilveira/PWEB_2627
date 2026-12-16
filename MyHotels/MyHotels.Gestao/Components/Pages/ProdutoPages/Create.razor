@@ -36,6 +36,16 @@
                 <InputNumber id="precobase" @bind-Value="Produto.PrecoBase" class="form-control" />
                 <ValidationMessage For="() => Produto.PrecoBase" class="text-danger" />
             </div>
+            <div class="mb-3">
+                <label for="taxaiva" class="form-label">Taxa de IVA:</label>
+                <InputSelect id="taxaiva" @bind-Value="Produto.TaxaIva" class="form-select">
+                    @foreach (var taxa in TaxasIva.Todas)
+                    {
+                        <option value="@taxa">@taxa % (@TaxasIva.Nome(taxa))</option>
+                    }
+                </InputSelect>
+                <ValidationMessage For="() => Produto.TaxaIva" class="text-danger" />
+            </div>
 
             <div class="mb-3">
                 <label for="disponibilidade" class="form-label">Disponibilidade (Stock):</label>

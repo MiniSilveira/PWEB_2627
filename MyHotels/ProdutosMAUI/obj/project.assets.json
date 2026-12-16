@@ -2634,7 +2634,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -5321,7 +5321,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -8008,7 +8008,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -10695,7 +10695,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -13382,7 +13382,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -16069,7 +16069,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -18756,7 +18756,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -21443,7 +21443,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -22348,7 +22348,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -23253,7 +23253,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -24158,7 +24158,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -25063,7 +25063,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -25968,7 +25968,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -26873,7 +26873,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -27778,7 +27778,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -28683,7 +28683,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -29588,7 +29588,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -30493,7 +30493,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -31398,7 +31398,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -32303,7 +32303,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -33208,7 +33208,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -34113,7 +34113,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -35018,7 +35018,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -35923,7 +35923,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -36997,7 +36997,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -38031,7 +38031,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -39065,7 +39065,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -40099,7 +40099,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -41133,7 +41133,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -42167,7 +42167,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -43201,7 +43201,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}
@@ -44241,7 +44241,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "11.0.0"
+          "Microsoft.Extensions.Http": "8.0.1"
         },
         "compile": {
           "bin/placeholder/MyHotels.RCL.API.dll": {}

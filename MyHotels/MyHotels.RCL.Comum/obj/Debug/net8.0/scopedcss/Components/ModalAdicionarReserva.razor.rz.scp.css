@@ -1,0 +1,61 @@
+.adicionar[b-cqhcgpmen9] {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 1rem;
+    align-items: start;
+}
+
+@media (max-width: 480px) {
+    .adicionar[b-cqhcgpmen9] {
+        grid-template-columns: 1fr;
+    }
+}
+
+.adicionar-imagem[b-cqhcgpmen9] {
+    height: 9rem;
+    border-radius: 0.6rem;
+    overflow: hidden;
+}
+
+.adicionar-campos[b-cqhcgpmen9] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+    .adicionar-campos label[b-cqhcgpmen9] {
+        display: flex;
+        flex-direction: column;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    .adicionar-campos input[b-cqhcgpmen9] {
+        margin-top: 0.2rem;
+        padding: 0.4rem 0.6rem;
+        border: 1px solid var(--cor-borda);
+        border-radius: 8px;
+        font: inherit;
+    }
+
+.adicionar-subtotal[b-cqhcgpmen9] {
+    font-weight: 700;
+}
+
+.adicionar-aviso[b-cqhcgpmen9] {
+    color: var(--cor-erro);
+    font-weight: 600;
+}
+
+.adicionar-nota[b-cqhcgpmen9] {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+/* O "Remover" fica � esquerda, longe dos outros */
+.adicionar-remover[b-cqhcgpmen9] {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-right: auto;
+}

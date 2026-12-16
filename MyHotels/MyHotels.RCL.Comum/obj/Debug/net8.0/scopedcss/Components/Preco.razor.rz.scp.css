@@ -1,0 +1,11 @@
+.preco[b-baban84m79] {
+    font-style: italic;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.preco-prefixo[b-baban84m79] {
+    font-weight: 400;
+    font-size: 0.85em;
+    opacity: 0.8;
+}

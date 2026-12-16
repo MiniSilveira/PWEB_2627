@@ -1,0 +1,10 @@
+@* "‹ Voltar aos hotéis". Uso: <Voltar />  ou  <Voltar Href="alojamentos" Texto="Todos os alojamentos" /> *@
+<a class="voltar" href="@Href">
+    <Icone Nome="seta-esquerda" Tamanho="18" Titulo="Voltar" />
+    <span>@Texto</span>
+</a>
+
+@code {
+    [Parameter] public string Href { get; set; } = "";
+    [Parameter] public string Texto { get; set; } = "Voltar ao início";
+}

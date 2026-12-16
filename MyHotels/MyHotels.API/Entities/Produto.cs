@@ -29,6 +29,8 @@ public class Produto : IValidatableObject
 
     public bool Visivel { get; set; } = true;
 
+    public int TaxaIva { get; set; } = TaxasIva.Reduzida;
+
     public int CategoriaId { get; set; }
     public Categoria? Categoria { get; set; }
 
@@ -40,6 +42,13 @@ public class Produto : IValidatableObject
         if (Visivel && Disponibilidade <= 0)
         {
             yield return new ValidationResult("Um alojamento sem disponibilidade não pode estar visível para reserva.", new[] { nameof(Visivel) });
+        }
+
+        if (!TaxasIva.Todas.Contains(TaxaIva))
+        {
+            yield return new ValidationResult(
+                $"A taxa de IVA tem de ser uma destas: {string.Join(", ", TaxasIva.Todas)} %.",
+                new[] { nameof(TaxaIva) });
         }
     }
 }

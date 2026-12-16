@@ -1,8 +1,104 @@
 {
   "Files": [
     {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MyHotels.RCL.Comum.bundle.scp.css",
+      "PackagePath": "staticwebassets\\MyHotels.RCL.Comum.4qc5zxa3qo.bundle.scp.css"
+    },
+    {
       "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\app.css",
       "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\aviso.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\aviso.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\coracao-cheio.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\coracao-cheio.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\coracao.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\coracao.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\entrar.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\entrar.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\erro.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\erro.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\fechar.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\fechar.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\info.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\info.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\lixo.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\lixo.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\localizacao.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\localizacao.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\lupa.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\lupa.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\mais.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\mais.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\menos.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\menos.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\registar.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\registar.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\reserva.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\reserva.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\sair.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\sair.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\seta-direita.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\seta-direita.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\seta-esquerda.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\seta-esquerda.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\sucesso.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\sucesso.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\icons\\utilizador.svg",
+      "PackagePath": "staticwebassets\\images\\icons\\utilizador.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\marca\\frutilandia.jpg",
+      "PackagePath": "staticwebassets\\images\\marca\\frutilandia.jpg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\marca\\logotipo.svg",
+      "PackagePath": "staticwebassets\\images\\marca\\logotipo.svg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\marca\\myhotels.jpg",
+      "PackagePath": "staticwebassets\\images\\marca\\myhotels.jpg"
+    },
+    {
+      "Id": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\MyHotels.RCL.Comum\\wwwroot\\images\\sem-imagem.svg",
+      "PackagePath": "staticwebassets\\images\\sem-imagem.svg"
     },
     {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MyHotels.RCL.Comum.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
