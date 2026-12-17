@@ -1,12 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "wAH8P+05rOs=",
+  "dgSpecHash": "8n0RGj77jUU=",
   "success": true,
   "projectFilePath": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\RCLReservas\\RCLReservas.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.authorization\\8.0.22\\microsoft.aspnetcore.authorization.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components\\8.0.22\\microsoft.aspnetcore.components.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.analyzers\\8.0.22\\microsoft.aspnetcore.components.analyzers.8.0.22.nupkg.sha512",
+    "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.authorization\\8.0.22\\microsoft.aspnetcore.components.authorization.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.forms\\8.0.22\\microsoft.aspnetcore.components.forms.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.web\\8.0.22\\microsoft.aspnetcore.components.web.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.metadata\\8.0.22\\microsoft.aspnetcore.metadata.8.0.22.nupkg.sha512",

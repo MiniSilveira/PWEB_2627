@@ -2,9 +2,278 @@
   "openapi": "3.0.1",
   "info": {
     "title": "MyHotels API",
+    "description": "Categorias, alojamentos, modos de disponibilização, contas (token JWT), favoritos e reservas.",
     "version": "v1"
   },
   "paths": {
+    "/api/auth/registar": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Cria uma conta de cliente (role Cliente, estado Activo).",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistarDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistarDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistarDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContaDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContaDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContaDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/entrar": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Entra: troca email e palavra-passe por um token de acesso e um refresh token.",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntrarDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntrarDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntrarDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/renovar": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Renova: troca o refresh token por um par novo (o enviado deixa de valer).",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessaoDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/sair": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Sai: o refresh token deixa de valer.",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/auth/me": {
+      "get": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "A minha conta (o id vem do token, nunca do endereço).",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContaDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContaDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContaDto"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      },
+      "put": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Altera a minha conta: nome, telemóvel, NIF e morada.",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AtualizarContaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AtualizarContaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AtualizarContaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/auth/chave-publica": {
+      "get": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "A chave pública que verifica as assinaturas (para o jwt.io).",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/categorias": {
       "get": {
         "tags": [
@@ -47,7 +316,7 @@
         "tags": [
           "Categorias"
         ],
-        "summary": "Cria uma nova categoria.",
+        "summary": "Cria uma nova categoria (Administrador ou Funcionário).",
         "requestBody": {
           "content": {
             "application/json": {
@@ -87,8 +356,19 @@
                 }
               }
             }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       }
     },
     "/api/categorias/{id}": {
@@ -135,7 +415,7 @@
         "tags": [
           "Categorias"
         ],
-        "summary": "Altera uma categoria existente.",
+        "summary": "Altera uma categoria existente (Administrador ou Funcionário).",
         "parameters": [
           {
             "name": "id",
@@ -169,14 +449,25 @@
         "responses": {
           "200": {
             "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       },
       "delete": {
         "tags": [
           "Categorias"
         ],
-        "summary": "Apaga uma categoria se não tiver alojamentos associados.",
+        "summary": "Apaga uma categoria sem alojamentos (Administrador ou Funcionário).",
         "parameters": [
           {
             "name": "id",
@@ -191,8 +482,415 @@
         "responses": {
           "200": {
             "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/favoritos": {
+      "get": {
+        "tags": [
+          "Favoritos"
+        ],
+        "summary": "Os meus favoritos, os mais recentes primeiro.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProdutoDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProdutoDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProdutoDto"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/favoritos/{produtoId}": {
+      "put": {
+        "tags": [
+          "Favoritos"
+        ],
+        "summary": "Marca um alojamento como favorito (PUT: repetir dá o mesmo resultado).",
+        "parameters": [
+          {
+            "name": "produtoId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      },
+      "delete": {
+        "tags": [
+          "Favoritos"
+        ],
+        "summary": "Tira um alojamento dos favoritos.",
+        "parameters": [
+          {
+            "name": "produtoId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/favoritos/sincronizar": {
+      "post": {
+        "tags": [
+          "Favoritos"
+        ],
+        "summary": "Junta aos meus favoritos os do dispositivo (por exemplo [1, 3]).",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "format": "int32"
+                }
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "format": "int32"
+                }
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "format": "int32"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProdutoDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProdutoDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProdutoDto"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/reserva": {
+      "get": {
+        "tags": [
+          "MinhaReserva"
+        ],
+        "summary": "A minha reserva, com preços e disponibilidade atuais (ajustes em \"avisos\").",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/MinhaReservaDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MinhaReservaDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MinhaReservaDto"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/reserva/{produtoId}": {
+      "put": {
+        "tags": [
+          "MinhaReserva"
+        ],
+        "summary": "Põe (ou muda) um alojamento: datas e unidades.",
+        "parameters": [
+          {
+            "name": "produtoId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DefinirItemReservaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DefinirItemReservaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DefinirItemReservaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      },
+      "delete": {
+        "tags": [
+          "MinhaReserva"
+        ],
+        "summary": "Tira um alojamento da reserva.",
+        "parameters": [
+          {
+            "name": "produtoId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/reserva/sincronizar": {
+      "post": {
+        "tags": [
+          "MinhaReserva"
+        ],
+        "summary": "Junta a reserva do dispositivo à da conta (mesmas datas: soma; datas diferentes: fica a do dispositivo).",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/LinhaReservaDispositivoDto"
+                }
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/LinhaReservaDispositivoDto"
+                }
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/LinhaReservaDispositivoDto"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/MinhaReservaDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MinhaReservaDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MinhaReservaDto"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       }
     },
     "/api/modos-disponibilizacao": {
@@ -200,6 +898,7 @@
         "tags": [
           "ModosDisponibilizacao"
         ],
+        "summary": "Lista dos modos de disponibilização (regimes).",
         "responses": {
           "200": {
             "description": "OK",
@@ -236,6 +935,7 @@
         "tags": [
           "ModosDisponibilizacao"
         ],
+        "summary": "Cria um modo de disponibilização (Administrador ou Funcionário).",
         "requestBody": {
           "content": {
             "application/json": {
@@ -275,8 +975,19 @@
                 }
               }
             }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       }
     },
     "/api/modos-disponibilizacao/{id}": {
@@ -284,6 +995,7 @@
         "tags": [
           "ModosDisponibilizacao"
         ],
+        "summary": "Devolve um modo de disponibilização pelo seu Id.",
         "parameters": [
           {
             "name": "id",
@@ -322,6 +1034,7 @@
         "tags": [
           "ModosDisponibilizacao"
         ],
+        "summary": "Altera um modo de disponibilização (Administrador ou Funcionário).",
         "parameters": [
           {
             "name": "id",
@@ -355,13 +1068,25 @@
         "responses": {
           "200": {
             "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       },
       "delete": {
         "tags": [
           "ModosDisponibilizacao"
         ],
+        "summary": "Apaga um modo de disponibilização (Administrador ou Funcionário).",
         "parameters": [
           {
             "name": "id",
@@ -376,8 +1101,19 @@
         "responses": {
           "200": {
             "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       }
     },
     "/api/produtos": {
@@ -439,6 +1175,7 @@
         "tags": [
           "Produtos"
         ],
+        "summary": "Cria um alojamento (Administrador ou Funcionário).",
         "requestBody": {
           "content": {
             "application/json": {
@@ -478,8 +1215,19 @@
                 }
               }
             }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       }
     },
     "/api/produtos/{id}": {
@@ -487,6 +1235,7 @@
         "tags": [
           "Produtos"
         ],
+        "summary": "Devolve um alojamento pelo seu Id.",
         "parameters": [
           {
             "name": "id",
@@ -525,6 +1274,7 @@
         "tags": [
           "Produtos"
         ],
+        "summary": "Altera um alojamento (Administrador ou Funcionário).",
         "parameters": [
           {
             "name": "id",
@@ -558,13 +1308,25 @@
         "responses": {
           "200": {
             "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       },
       "delete": {
         "tags": [
           "Produtos"
         ],
+        "summary": "Apaga um alojamento (Administrador ou Funcionário).",
         "parameters": [
           {
             "name": "id",
@@ -579,13 +1341,462 @@
         "responses": {
           "200": {
             "description": "OK"
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
           }
-        }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/reservas": {
+      "post": {
+        "tags": [
+          "Reservas"
+        ],
+        "summary": "Cria a reserva com \"A minha reserva\" inteira.",
+        "description": "Alojamentos, datas, unidades e preços vêm da API, não do pedido.\r\n            Se faltar disponibilidade, a linha fica com o que havia (quantidadeConfirmada).",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CriarReservaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CriarReservaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CriarReservaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReservaDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReservaDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReservaDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      },
+      "get": {
+        "tags": [
+          "Reservas"
+        ],
+        "summary": "As minhas reservas: filtros, ordenação e páginas no endereço.",
+        "description": "Exemplo: /api/reservas?estado=Paga&ordem=antigas&pagina=2&porPagina=5",
+        "parameters": [
+          {
+            "name": "Estado",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "De",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "Ate",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "Ordem",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Pagina",
+            "in": "query",
+            "schema": {
+              "maximum": 2147483647,
+              "minimum": 1,
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "PorPagina",
+            "in": "query",
+            "schema": {
+              "maximum": 50,
+              "minimum": 1,
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReservaResumoDtoPaginaDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReservaResumoDtoPaginaDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReservaResumoDtoPaginaDto"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/reservas/{id}": {
+      "get": {
+        "tags": [
+          "Reservas"
+        ],
+        "summary": "Uma reserva, com as linhas, a morada de faturação e o histórico.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/reservas/{id}/pagar": {
+      "post": {
+        "tags": [
+          "Reservas"
+        ],
+        "summary": "Pagamento simulado (2 segundos): a reserva fica à espera da confirmação do hotel.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
+    },
+    "/api/reservas/{id}/cancelar": {
+      "post": {
+        "tags": [
+          "Reservas"
+        ],
+        "summary": "Cancela a reserva (só até estar paga) e devolve a disponibilidade.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancelarReservaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancelarReservaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancelarReservaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "NAO_AUTENTICADO, TOKEN_EXPIRADO ou TOKEN_INVALIDO."
+          },
+          "403": {
+            "description": "SEM_PERMISSAO: o utilizador não tem o role pedido."
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
       }
     }
   },
   "components": {
     "schemas": {
+      "AcaoReservaDto": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "estadoAnterior": {
+            "type": "string",
+            "nullable": true
+          },
+          "estadoNovo": {
+            "type": "string",
+            "nullable": true
+          },
+          "descricao": {
+            "type": "string",
+            "nullable": true
+          },
+          "nomeUtilizador": {
+            "type": "string",
+            "nullable": true
+          },
+          "perfil": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
       "AtualizarCategoriaDto": {
         "required": [
           "nome"
@@ -611,6 +1822,39 @@
         },
         "additionalProperties": false,
         "description": "Os dados necessários para alterar uma categoria existente. O id viaja no URL."
+      },
+      "AtualizarContaDto": {
+        "required": [
+          "morada",
+          "nome",
+          "telemovel"
+        ],
+        "type": "object",
+        "properties": {
+          "nome": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "example": "Ana Silva"
+          },
+          "telemovel": {
+            "minLength": 1,
+            "pattern": "^9\\d{8}$",
+            "type": "string",
+            "example": "912345678"
+          },
+          "nif": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true,
+            "example": 123456789
+          },
+          "morada": {
+            "$ref": "#/components/schemas/MoradaDto"
+          }
+        },
+        "additionalProperties": false,
+        "description": "O que se envia no PUT /api/auth/me."
       },
       "AtualizarModoDisponibilizacaoDto": {
         "required": [
@@ -685,6 +1929,18 @@
         },
         "additionalProperties": false
       },
+      "CancelarReservaDto": {
+        "type": "object",
+        "properties": {
+          "motivo": {
+            "maxLength": 200,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
       "CategoriaDto": {
         "type": "object",
         "properties": {
@@ -707,6 +1963,44 @@
           }
         },
         "additionalProperties": false
+      },
+      "ContaDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "nome": {
+            "type": "string",
+            "nullable": true
+          },
+          "telemovel": {
+            "type": "string",
+            "nullable": true
+          },
+          "nif": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "morada": {
+            "$ref": "#/components/schemas/MoradaDto"
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "A conta de quem tem a sessão iniciada (GET /api/auth/me)."
       },
       "CriarCategoriaDto": {
         "required": [
@@ -820,6 +2114,220 @@
         "additionalProperties": false,
         "description": "Os dados para criar um novo alojamento."
       },
+      "CriarReservaDto": {
+        "type": "object",
+        "properties": {
+          "moradaFaturacao": {
+            "$ref": "#/components/schemas/MoradaDto"
+          },
+          "nif": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "telemovel": {
+            "pattern": "^9\\d{8}$",
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DefinirItemReservaDto": {
+        "type": "object",
+        "properties": {
+          "checkIn": {
+            "type": "string",
+            "format": "date",
+            "example": "2026-12-20"
+          },
+          "checkOut": {
+            "type": "string",
+            "format": "date",
+            "example": "2026-12-23"
+          },
+          "quantidade": {
+            "maximum": 999,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "example": 1
+          }
+        },
+        "additionalProperties": false,
+        "description": "O que entra no PUT /api/reserva/{produtoId}."
+      },
+      "EntrarDto": {
+        "required": [
+          "aplicacao",
+          "email",
+          "password"
+        ],
+        "type": "object",
+        "properties": {
+          "email": {
+            "minLength": 1,
+            "type": "string",
+            "format": "email",
+            "example": "admin@localhost.com"
+          },
+          "password": {
+            "minLength": 1,
+            "type": "string",
+            "example": "Is3C..00"
+          },
+          "aplicacao": {
+            "minLength": 1,
+            "type": "string",
+            "example": "Web"
+          }
+        },
+        "additionalProperties": false,
+        "description": "O que se envia no POST /api/auth/entrar."
+      },
+      "ItemReservaDto": {
+        "type": "object",
+        "properties": {
+          "alojamento": {
+            "$ref": "#/components/schemas/ProdutoDto"
+          },
+          "checkIn": {
+            "type": "string",
+            "format": "date"
+          },
+          "checkOut": {
+            "type": "string",
+            "format": "date"
+          },
+          "quantidade": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "noites": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "subtotal": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Uma linha: o alojamento com os dados ATUAIS, as datas, as unidades e o subtotal."
+      },
+      "LinhaReservaDispositivoDto": {
+        "type": "object",
+        "properties": {
+          "checkIn": {
+            "type": "string",
+            "format": "date",
+            "example": "2026-12-20"
+          },
+          "checkOut": {
+            "type": "string",
+            "format": "date",
+            "example": "2026-12-23"
+          },
+          "quantidade": {
+            "maximum": 999,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "example": 1
+          },
+          "produtoId": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "example": 1
+          }
+        },
+        "additionalProperties": false,
+        "description": "Uma linha da reserva que estava no dispositivo (POST /api/reserva/sincronizar)."
+      },
+      "LinhaReservaDto": {
+        "type": "object",
+        "properties": {
+          "produtoId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nome": {
+            "type": "string",
+            "nullable": true
+          },
+          "detalhe": {
+            "type": "string",
+            "nullable": true
+          },
+          "regime": {
+            "type": "string",
+            "nullable": true
+          },
+          "checkIn": {
+            "type": "string",
+            "format": "date"
+          },
+          "checkOut": {
+            "type": "string",
+            "format": "date"
+          },
+          "noites": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "precoNoite": {
+            "type": "number",
+            "format": "double"
+          },
+          "taxaIva": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "quantidadePedida": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "quantidadeConfirmada": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalLinha": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "MinhaReservaDto": {
+        "type": "object",
+        "properties": {
+          "itens": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ItemReservaDto"
+            },
+            "nullable": true
+          },
+          "avisos": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          },
+          "total": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "A reserva em preparação: as linhas, o total e os avisos de ajustes."
+      },
       "ModoDisponibilizacaoDto": {
         "type": "object",
         "properties": {
@@ -833,6 +2341,77 @@
           }
         },
         "additionalProperties": false
+      },
+      "MoradaDto": {
+        "required": [
+          "cidade",
+          "codigoPostal",
+          "rua"
+        ],
+        "type": "object",
+        "properties": {
+          "rua": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "example": "Rua da Sofia, 12"
+          },
+          "localidade": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true,
+            "example": "Santa Cruz"
+          },
+          "cidade": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "example": "Coimbra"
+          },
+          "codigoPostal": {
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{3}$",
+            "type": "string",
+            "example": "3000-123"
+          },
+          "pais": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true,
+            "example": "Portugal"
+          }
+        },
+        "additionalProperties": false,
+        "description": "Uma morada."
+      },
+      "ProblemDetails": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detail": {
+            "type": "string",
+            "nullable": true
+          },
+          "instance": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": { }
       },
       "ProdutoDto": {
         "type": "object",
@@ -891,6 +2470,300 @@
           }
         },
         "additionalProperties": false
+      },
+      "RefreshTokenDto": {
+        "required": [
+          "refreshToken"
+        ],
+        "type": "object",
+        "properties": {
+          "refreshToken": {
+            "minLength": 1,
+            "type": "string",
+            "example": "cole aqui o refreshToken"
+          }
+        },
+        "additionalProperties": false,
+        "description": "O refresh token recebido no entrar (ou na última renovação)."
+      },
+      "RegistarDto": {
+        "required": [
+          "email",
+          "morada",
+          "nome",
+          "password",
+          "telemovel"
+        ],
+        "type": "object",
+        "properties": {
+          "nome": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "example": "Ana Silva"
+          },
+          "email": {
+            "minLength": 1,
+            "type": "string",
+            "format": "email",
+            "example": "ana@exemplo.pt"
+          },
+          "password": {
+            "minLength": 1,
+            "type": "string",
+            "example": "Hotel.2026"
+          },
+          "telemovel": {
+            "minLength": 1,
+            "pattern": "^9\\d{8}$",
+            "type": "string",
+            "example": "912345678"
+          },
+          "nif": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true,
+            "example": 123456789
+          },
+          "morada": {
+            "$ref": "#/components/schemas/MoradaDto"
+          }
+        },
+        "additionalProperties": false,
+        "description": "O que se envia no POST /api/auth/registar."
+      },
+      "ReservaDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "numero": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "estado": {
+            "type": "string",
+            "nullable": true
+          },
+          "estadoNome": {
+            "type": "string",
+            "nullable": true
+          },
+          "nomeCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "emailCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "telemovelCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "nif": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "moradaFaturacao": {
+            "$ref": "#/components/schemas/MoradaDto"
+          },
+          "linhas": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LinhaReservaDto"
+            },
+            "nullable": true
+          },
+          "totalSemIva": {
+            "type": "number",
+            "format": "double"
+          },
+          "totalIva": {
+            "type": "number",
+            "format": "double"
+          },
+          "total": {
+            "type": "number",
+            "format": "double"
+          },
+          "dataPagamento": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "referenciaPagamento": {
+            "type": "string",
+            "nullable": true
+          },
+          "dataDecisao": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "motivoRejeicao": {
+            "type": "string",
+            "nullable": true
+          },
+          "dataEnvioDocumentos": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "referenciaDocumentos": {
+            "type": "string",
+            "nullable": true
+          },
+          "acoes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AcaoReservaDto"
+            },
+            "nullable": true
+          },
+          "podePagar": {
+            "type": "boolean"
+          },
+          "podeCancelar": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ReservaResumoDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "numero": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "estado": {
+            "type": "string",
+            "nullable": true
+          },
+          "estadoNome": {
+            "type": "string",
+            "nullable": true
+          },
+          "alojamentos": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "primeiroCheckIn": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "incompleta": {
+            "type": "boolean"
+          },
+          "total": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ReservaResumoDtoPaginaDto": {
+        "type": "object",
+        "properties": {
+          "itens": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ReservaResumoDto"
+            },
+            "nullable": true
+          },
+          "total": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pagina": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "porPagina": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "paginas": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SessaoDto": {
+        "type": "object",
+        "properties": {
+          "tokenAcesso": {
+            "type": "string",
+            "nullable": true
+          },
+          "expiraEm": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "refreshToken": {
+            "type": "string",
+            "nullable": true
+          },
+          "utilizador": {
+            "$ref": "#/components/schemas/UtilizadorDto"
+          }
+        },
+        "additionalProperties": false,
+        "description": "A sessão: os tokens e o utilizador."
+      },
+      "UtilizadorDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "nome": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Quem tem a sessão iniciada."
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Cole aqui o tokenAcesso (só o token, sem a palavra Bearer).",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
       }
     }
   }

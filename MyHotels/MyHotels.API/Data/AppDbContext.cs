@@ -19,6 +19,9 @@ public class AppDbContext(DbContextOptions<AppDbContext> options)
     public DbSet<Reserva> Reservas { get; set; }
     public DbSet<LinhaReserva> LinhasReserva { get; set; }
 
+    // Aula C: o histórico das reservas.
+    public DbSet<AcaoReserva> AcoesReserva { get; set; }
+
     protected override void OnModelCreating(ModelBuilder builder)
     {
         base.OnModelCreating(builder);
@@ -66,8 +69,14 @@ public class AppDbContext(DbContextOptions<AppDbContext> options)
             .HasForeignKey(l => l.ProdutoId).OnDelete(DeleteBehavior.Restrict);
         builder.Entity<LinhaReserva>().ToTable(t =>
         {
-            t.HasCheckConstraint("CK_LinhasReserva_Quantidade", "[Quantidade] > 0");
+            t.HasCheckConstraint("CK_LinhasReserva_QuantidadePedida", "[QuantidadePedida] > 0");
+            t.HasCheckConstraint("CK_LinhasReserva_QuantidadeConfirmada",
+                "[QuantidadeConfirmada] >= 0 AND [QuantidadeConfirmada] <= [QuantidadePedida]");
             t.HasCheckConstraint("CK_LinhasReserva_Datas", "[CheckOut] > [CheckIn]");
         });
+
+        // Aula C: o histórico
+        builder.Entity<AcaoReserva>().HasOne(a => a.Reserva).WithMany(r => r.Acoes)
+            .HasForeignKey(a => a.ReservaId).OnDelete(DeleteBehavior.Cascade);
     }
 }

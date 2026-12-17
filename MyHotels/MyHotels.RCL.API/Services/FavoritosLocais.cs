@@ -30,7 +30,7 @@ public class FavoritosLocais(IArmazenamentoLocal armazenamento, IAlojamentosApi 
 
     public bool EFavorito(int alojamentoId) => ids.Contains(alojamentoId);
 
-    public async Task<bool> AlternarAsync(int alojamentoId)
+    public async Task<ResultadoApi<bool>> AlternarAsync(int alojamentoId)
     {
         await CarregarAsync();
 
@@ -40,7 +40,22 @@ public class FavoritosLocais(IArmazenamentoLocal armazenamento, IAlojamentosApi 
 
         await armazenamento.GuardarAsync(Chave, ids);
         Mudou?.Invoke();
-        return ficouFavorito;
+        return ResultadoApi<bool>.Ok(ficouFavorito);
+    }
+
+    // Aula B (reconciliação): os ids do dispositivo, para os juntar aos da conta...
+    public async Task<List<int>> LerIdsAsync()
+    {
+        await CarregarAsync();
+        return ids.ToList();
+    }
+
+    // ...e, depois de juntos, o dispositivo fica limpo: a conta passa a ser a única verdade.
+    public async Task LimparAsync()
+    {
+        ids = [];
+        await armazenamento.GuardarAsync(Chave, ids);
+        Mudou?.Invoke();
     }
 
     public async Task<ResultadoApi<List<AlojamentoDto>>> ObterAlojamentosAsync()

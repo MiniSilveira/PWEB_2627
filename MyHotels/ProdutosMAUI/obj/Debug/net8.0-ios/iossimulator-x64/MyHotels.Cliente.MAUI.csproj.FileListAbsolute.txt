@@ -12,6 +12,7 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\MyHotels.Cliente.MAUI.pdb
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\Microsoft.AspNetCore.Authorization.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\Microsoft.AspNetCore.Components.dll
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\Microsoft.AspNetCore.Components.Authorization.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\Microsoft.AspNetCore.Components.Forms.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\Microsoft.AspNetCore.Components.Web.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\Microsoft.AspNetCore.Components.WebView.dll
@@ -294,6 +295,7 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\MyHotels.RCL.Comum.pdb
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\RCLAlojamentos.pdb
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\bin\Debug\net8.0-ios\iossimulator-x64\RCLReservas.pdb
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\build-signature\signature
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\rpswa.dswa.cache.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\rjimswa.dswa.cache.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosMAUI\obj\Debug\net8.0-ios\iossimulator-x64\rjsmrazor.dswa.cache.json

@@ -218,6 +218,15 @@ a {
     color: var(--cor-erro);
 }
 
+.caixa-sucesso {
+    padding: 0.9rem 1rem;
+    border-left: 5px solid var(--cor-sucesso);
+    border-radius: 8px;
+    background-color: #f0fdf4;
+    color: var(--cor-sucesso);
+    margin-bottom: 1rem;
+}
+
     .caixa-erro span {
         flex: 1;
     }

@@ -1,0 +1,106 @@
+.cartao-conta {
+    max-width: 30rem;
+    margin: 2rem auto;
+    padding: 1.75rem 2rem;
+    border-top: 6px solid var(--cor-primaria);
+    border-radius: var(--raio-cartao);
+    background-color: var(--cor-superficie);
+    box-shadow: var(--sombra-cartao);
+}
+
+    .cartao-conta.largo {
+        max-width: 42rem;
+    }
+
+    .cartao-conta h1 {
+        margin-bottom: 0.25rem;
+        font-size: 1.6rem;
+        color: var(--cor-primaria-escura);
+    }
+
+.cartao-conta-subtitulo {
+    margin-bottom: 1.25rem;
+    color: #6b7280;
+}
+
+/* ::deep: os campos estão no formulário da página (outro componente). */
+.cartao-conta ::deep .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+    .cartao-conta ::deep .campo label {
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    .cartao-conta ::deep .campo input {
+        padding: 0.55rem 0.75rem;
+        border: 1px solid var(--cor-borda);
+        border-radius: 8px;
+        font: inherit;
+    }
+
+        .cartao-conta ::deep .campo input:focus {
+            outline: 2px solid var(--cor-primaria-clara);
+            border-color: transparent;
+        }
+
+.cartao-conta ::deep .validation-message {
+    color: var(--cor-erro);
+    font-size: 0.85rem;
+}
+
+.cartao-conta ::deep .btn-primario {
+    width: 100%;
+    padding: 0.7rem;
+}
+
+.cartao-conta ::deep .cartao-conta-rodape {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+    .cartao-conta ::deep .cartao-conta-rodape a {
+        color: var(--cor-primaria);
+        text-decoration: underline;
+    }
+
+/* Duas colunas nos formulários largos (Registar, Perfil); uma no telemóvel. */
+.cartao-conta ::deep .linha-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 0.75rem;
+}
+
+.cartao-conta ::deep .largura-total {
+    grid-column: 1 / -1;
+}
+
+.cartao-conta ::deep .titulo-secao {
+    font-size: 1rem;
+    margin: 0.75rem 0 0.5rem;
+    color: var(--cor-primaria-escura);
+}
+
+.cartao-conta ::deep .ajuda {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin: -0.5rem 0 1rem;
+}
+
+@media (max-width: 640px) {
+    .cartao-conta ::deep .linha-2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 640px) {
+    .cartao-conta {
+        margin: 1rem 0;
+        padding: 1.25rem;
+    }
+}

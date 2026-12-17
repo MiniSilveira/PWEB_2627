@@ -1,50 +1,54 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using MyHotels.API.Autenticacao;
 using MyHotels.API.DTOs;
 using MyHotels.API.Services;
 
 namespace MyHotels.API.Controllers;
 
-[Route("api/categorias")] // O endereço base para este recurso[cite: 46]
+[Route("api/categorias")]
+// Ficha 8: fechado por omissão. Criar, alterar e apagar só para Administrador ou Funcionario.
+[Authorize(Roles = Perfis.Funcionarios)]
 public class CategoriasController(ICategoriaService service) : ApiControllerBase
 {
     /// <summary>Devolve a lista de todas as categorias, ordenadas pela Ordem.</summary>
     [HttpGet]
+    [AllowAnonymous]   // o catálogo é público
     public async Task<ActionResult<List<CategoriaDto>>> GetAll()
     {
         var lista = await service.GetAllAsync();
-        return Ok(lista); // 200 OK[cite: 48]
+        return Ok(lista);
     }
 
     /// <summary>Devolve uma categoria pelo seu Id.</summary>
-    [HttpGet("{id:int}")] // O int garante que rotas inválidas como /api/categorias/abc dão logo 404[cite: 58]
+    [HttpGet("{id:int}")]
+    [AllowAnonymous]
     public async Task<ActionResult<CategoriaDto>> GetById(int id)
     {
         var r = await service.GetByIdAsync(id);
-        if (!r.Sucesso) return Erro(r); // 404[cite: 46]
+        if (!r.Sucesso) return Erro(r);
         return Ok(r.Valor);
     }
 
-    /// <summary>Cria uma nova categoria.</summary>
+    /// <summary>Cria uma nova categoria (Administrador ou Funcionário).</summary>
     [HttpPost]
     public async Task<ActionResult<CategoriaDto>> Create(CriarCategoriaDto dto)
     {
         var r = await service.CreateAsync(dto);
-        if (!r.Sucesso) return Erro(r); // 400 ou 409[cite: 48]
-
-        // 201 Created: diz onde ficou o novo recurso (Header Location)[cite: 29, 48]
+        if (!r.Sucesso) return Erro(r);
         return CreatedAtAction(nameof(GetById), new { id = r.Valor!.Id }, r.Valor);
     }
 
-    /// <summary>Altera uma categoria existente.</summary>
+    /// <summary>Altera uma categoria existente (Administrador ou Funcionário).</summary>
     [HttpPut("{id:int}")]
     public async Task<IActionResult> Update(int id, AtualizarCategoriaDto dto)
     {
         var r = await service.UpdateAsync(id, dto);
         if (!r.Sucesso) return Erro(r);
-        return NoContent(); // 204 No Content: Correu bem, mas não há body para devolver[cite: 29, 48]
+        return NoContent();
     }
 
-    /// <summary>Apaga uma categoria se não tiver alojamentos associados.</summary>
+    /// <summary>Apaga uma categoria sem alojamentos (Administrador ou Funcionário).</summary>
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> Delete(int id)
     {

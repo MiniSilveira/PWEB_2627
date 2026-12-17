@@ -7,13 +7,26 @@
     <base href="/" />
     <link rel="stylesheet" href="_content/MyHotels.RCL.Comum/app.css" />
     <link rel="stylesheet" href="MyHotels.Cliente.Blazor.styles.css" />
-    <HeadOutlet @rendermode="new InteractiveServerRenderMode(prerender: false)" />
+    <link rel="icon" type="image/svg+xml" href="_content/MyHotels.RCL.Comum/images/marca/logotipo.svg" />
+    <HeadOutlet @rendermode="ModoDaPagina" />
     <title>MyHotels</title>
 </head>
 
 <body>
-    <Routes @rendermode="new InteractiveServerRenderMode(prerender: false)" />
+    <Routes @rendermode="ModoDaPagina" />
     <script src="_framework/blazor.web.js"></script>
 </body>
 
 </html>
+
+@code {
+    // Interativo no servidor, sem prerender (o localStorage precisa do browser já ligado).
+    private static readonly IComponentRenderMode semPrerender = new InteractiveServerRenderMode(prerender: false);
+
+    // Aula B: o App.razor nunca é interativo, por isso aqui há sempre HttpContext.
+    [CascadingParameter] private HttpContext HttpContext { get; set; } = default!;
+
+    // Todas as páginas são interativas, menos a Entrar (tem de responder a um POST normal para criar o cookie).
+    private IComponentRenderMode? ModoDaPagina =>
+        HttpContext.Request.Path.StartsWithSegments("/conta/entrar") ? null : semPrerender;
+}

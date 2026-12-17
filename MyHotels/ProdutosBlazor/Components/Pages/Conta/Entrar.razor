@@ -1,0 +1,98 @@
+﻿@page "/conta/entrar"
+@* Entrar na Web. Esta página NÃO é interativa (o App.razor não lhe dá @rendermode):
+   o cookie só se cria na RESPOSTA a um pedido HTTP, e um clique numa página interativa
+   viaja pelo SignalR, sem resposta HTTP. Aqui o formulário faz um POST normal. *@
+@using Microsoft.AspNetCore.Authentication
+@using Microsoft.AspNetCore.Authentication.Cookies
+@using MyHotels.Cliente.Blazor.Sessao
+@inject IAutenticacaoApi Autenticacao
+@inject ArmazemSessoes Armazem
+@inject NavigationManager Navegacao
+
+<PageTitle>Entrar · MyHotels</PageTitle>
+
+<CartaoConta Titulo="Entrar" Subtitulo="Com a tua conta, os favoritos e a reserva acompanham-te em todos os dispositivos.">
+    <EditForm Model="Dados" FormName="entrar" OnValidSubmit="EntrarAsync" method="post">
+        <DataAnnotationsValidator />
+
+        @if (erro is not null)
+        {
+            <div class="caixa-erro" role="alert" style="margin-bottom:1rem"><span>@erro</span></div>
+        }
+        else if (Conta == "criada")
+        {
+            <div class="caixa-sucesso" role="status">Conta criada. Já podes entrar.</div>
+        }
+
+        <div class="campo">
+            <label for="email">Email</label>
+            <InputText id="email" @bind-Value="Dados.Email" autocomplete="username" />
+            <ValidationMessage For="() => Dados.Email" />
+        </div>
+        <div class="campo">
+            <label for="password">Palavra-passe</label>
+            <InputText id="password" type="password" @bind-Value="Dados.Password" autocomplete="current-password" />
+            <ValidationMessage For="() => Dados.Password" />
+        </div>
+
+        <button type="submit" class="btn-primario">Entrar</button>
+    </EditForm>
+
+    <p class="cartao-conta-rodape">Ainda não tens conta? <a href="conta/registar">Regista-te</a></p>
+</CartaoConta>
+
+@code {
+    // O pedido HTTP. Só existe porque a página não é interativa.
+    [CascadingParameter] private HttpContext? HttpContext { get; set; }
+
+    [SupplyParameterFromForm] private EntrarDto Dados { get; set; } = new();
+    [SupplyParameterFromQuery(Name = "voltar")] private string? Voltar { get; set; }
+    [SupplyParameterFromQuery(Name = "conta")] private string? Conta { get; set; }
+
+    private string? erro;
+
+    protected override void OnInitialized()
+    {
+        // Chegou-se por um link numa página interativa: recarrega como página normal (pedido HTTP).
+        if (HttpContext is null)
+            Navegacao.Refresh(forceReload: true);
+    }
+
+    private async Task EntrarAsync()
+    {
+        // Proteção: se o formulário foi enviado pela versão interativa (antes de a página recarregar),
+        // não há HttpContext e o cookie não se pode criar. Recarrega e o cliente volta a carregar em Entrar.
+        if (HttpContext is null)
+        {
+            Navegacao.Refresh(forceReload: true);
+            return;
+        }
+
+        // 1. A API confirma as credenciais e devolve os tokens.
+        Dados.Aplicacao = "Web";
+        var resultado = await Autenticacao.EntrarAsync(Dados);
+        if (!resultado.Sucesso)
+        {
+            erro = resultado.Mensagem;
+            return;
+        }
+        var sessao = resultado.Dados!;
+
+        // 2. Os tokens ficam no cofre. O browser nunca os recebe.
+        var numero = Armazem.Criar(sessao);
+
+        // 3. O cookie: só o número da gaveta e os dados para o "Olá, Ana" (cifrado e HttpOnly).
+        var utilizador = Identidade.De(sessao.Utilizador, CookieAuthenticationDefaults.AuthenticationScheme, numero);
+        await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, utilizador,
+            new AuthenticationProperties { IsPersistent = true });
+
+        // 4. Volta para onde estava (aqui o NavigateTo vira um redirect HTTP, já com o cookie).
+        Navegacao.NavigateTo(DestinoSeguro());
+    }
+
+    // Só endereços desta loja: um "?voltar=https://site-falso.com" não leva o cliente para fora.
+    private string DestinoSeguro() =>
+        string.IsNullOrEmpty(Voltar) || Voltar.Contains(':') || Voltar.StartsWith("//")
+            ? ""
+            : Voltar.TrimStart('/');
+}

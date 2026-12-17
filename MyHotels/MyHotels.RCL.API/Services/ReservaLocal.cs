@@ -161,4 +161,11 @@ public class ReservaLocal(IArmazenamentoLocal armazenamento, IAlojamentosApi alo
         await armazenamento.GuardarAsync(Chave, linhas);
         Mudou?.Invoke();
     }
+
+    // Aula B (reconciliação): as linhas do dispositivo, para as juntar às da conta.
+    public async Task<List<LinhaReserva>> LerLinhasAsync()
+    {
+        await CarregarAsync();
+        return linhas.ToList();
+    }
 }

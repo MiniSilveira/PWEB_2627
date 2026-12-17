@@ -134,6 +134,31 @@
     }
 }
 
+/* O Sair é um <button>: tira-se o aspeto de botão do browser. */
+button.topbar-botao {
+    background: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* "Olá, Ana": leva à página A minha conta (B.9). */
+.topbar-ola {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.4rem;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+    .topbar-ola:hover {
+        background-color: rgba(255, 255, 255, 0.15);
+        color: #fff;
+    }
+
 /* Telemóvel: só ícones */
 @media (max-width: 640px) {
     .topbar {

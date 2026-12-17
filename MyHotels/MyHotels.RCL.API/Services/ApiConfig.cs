@@ -12,7 +12,7 @@ public class ApiConfig
 
     // ---- Endereços da API (num só sítio, para as duas apps) ----
     // true: Web, Windows e Android usam o Dev Tunnel (obrigatório no emulador Android).
-    public const bool UsarTunel = true;
+    public const bool UsarTunel = false;
 
     // O endereço do teu Dev Tunnel (persistente: não muda).
     public const string UrlTunel = "https://7jlvwtv8-7294.eun1.devtunnels.ms/";

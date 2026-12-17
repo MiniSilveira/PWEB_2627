@@ -1,0 +1,87 @@
+@* Os campos de uma morada, para pôr dentro de um <EditForm> (Registar, Perfil e, na aula C, a faturação).
+   O <DataAnnotationsValidator> só valida o modelo principal, não os objetos lá dentro (a Morada):
+   por isso este componente junta as mensagens da morada ao formulário (ValidationMessageStore). *@
+@using System.ComponentModel.DataAnnotations
+@implements IDisposable
+
+<div class="linha-2">
+    <div class="campo largura-total">
+        <label for="@($"{Prefixo}-rua")">Rua e número</label>
+        <InputText id="@($"{Prefixo}-rua")" @bind-Value="Morada.Rua" autocomplete="street-address" />
+        <ValidationMessage For="() => Morada.Rua" />
+    </div>
+    <div class="campo">
+        <label for="@($"{Prefixo}-localidade")">Localidade (opcional)</label>
+        <InputText id="@($"{Prefixo}-localidade")" @bind-Value="Morada.Localidade" />
+        <ValidationMessage For="() => Morada.Localidade" />
+    </div>
+    <div class="campo">
+        <label for="@($"{Prefixo}-cidade")">Cidade</label>
+        <InputText id="@($"{Prefixo}-cidade")" @bind-Value="Morada.Cidade" autocomplete="address-level2" />
+        <ValidationMessage For="() => Morada.Cidade" />
+    </div>
+    <div class="campo">
+        <label for="@($"{Prefixo}-codigo")">Código postal</label>
+        <InputText id="@($"{Prefixo}-codigo")" @bind-Value="Morada.CodigoPostal" placeholder="3000-123" autocomplete="postal-code" />
+        <ValidationMessage For="() => Morada.CodigoPostal" />
+    </div>
+    <div class="campo">
+        <label for="@($"{Prefixo}-pais")">País</label>
+        <InputText id="@($"{Prefixo}-pais")" @bind-Value="Morada.Pais" autocomplete="country-name" />
+        <ValidationMessage For="() => Morada.Pais" />
+    </div>
+</div>
+
+@code {
+    // O formulário onde este componente está (passa em cascata).
+    [CascadingParameter] private EditContext Formulario { get; set; } = default!;
+
+    [Parameter, EditorRequired] public MoradaDto Morada { get; set; } = default!;
+
+    // Início dos ids ("faturacao-rua"), para haver duas moradas na mesma página.
+    [Parameter] public string Prefixo { get; set; } = "morada";
+
+    private ValidationMessageStore? mensagens;
+    private EditContext? formularioLigado;
+
+    protected override void OnParametersSet()
+    {
+        if (formularioLigado != Formulario)
+        {
+            Desligar();
+            formularioLigado = Formulario;
+            mensagens = new ValidationMessageStore(Formulario);
+            Formulario.OnValidationRequested += AoValidar;
+            Formulario.OnFieldChanged += AoMudarCampo;
+        }
+    }
+
+    // Ao submeter: valida a morada inteira e junta os erros (se houver, o OnValidSubmit não corre).
+    private void AoValidar(object? origem, ValidationRequestedEventArgs e)
+    {
+        mensagens!.Clear();
+        var resultados = new List<ValidationResult>();
+        Validator.TryValidateObject(Morada, new ValidationContext(Morada), resultados, validateAllProperties: true);
+        foreach (var resultado in resultados)
+            foreach (var campo in resultado.MemberNames)
+                mensagens.Add(new FieldIdentifier(Morada, campo), resultado.ErrorMessage ?? "");
+    }
+
+    // O cliente corrigiu um campo da morada: tira a mensagem antiga desse campo.
+    private void AoMudarCampo(object? origem, FieldChangedEventArgs e)
+    {
+        if (e.FieldIdentifier.Model == Morada)
+            mensagens?.Clear(e.FieldIdentifier);
+    }
+
+    private void Desligar()
+    {
+        if (formularioLigado is not null)
+        {
+            formularioLigado.OnValidationRequested -= AoValidar;
+            formularioLigado.OnFieldChanged -= AoMudarCampo;
+        }
+    }
+
+    public void Dispose() => Desligar();
+}

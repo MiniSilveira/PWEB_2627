@@ -1,0 +1,74 @@
+@page "/conta/entrar"
+@* Entrar no MAUI. Ao contrário da Web, esta página É interativa: não há cookies nem servidor do frontend.
+   O clique chama a SessaoMaui, que pede os tokens à API e os guarda no SecureStorage. *@
+@using MyHotels.Cliente.MAUI.Sessao
+@inject SessaoMaui Sessao
+@inject NavigationManager Navegacao
+@inject INotificacoes Notificacoes
+
+<PageTitle>Entrar · MyHotels</PageTitle>
+
+<CartaoConta Titulo="Entrar" Subtitulo="Com a tua conta, os favoritos e a reserva acompanham-te em todos os dispositivos.">
+    <EditForm Model="dados" OnValidSubmit="EntrarAsync">
+        <DataAnnotationsValidator />
+
+        @if (erro is not null)
+        {
+            <div class="caixa-erro" role="alert" style="margin-bottom:1rem"><span>@erro</span></div>
+        }
+        else if (Conta == "criada")
+        {
+            <div class="caixa-sucesso" role="status">Conta criada. Já podes entrar.</div>
+        }
+
+        <div class="campo">
+            <label for="email">Email</label>
+            <InputText id="email" @bind-Value="dados.Email" autocomplete="username" />
+            <ValidationMessage For="() => dados.Email" />
+        </div>
+        <div class="campo">
+            <label for="password">Palavra-passe</label>
+            <InputText id="password" type="password" @bind-Value="dados.Password" autocomplete="current-password" />
+            <ValidationMessage For="() => dados.Password" />
+        </div>
+
+        @* Desligado enquanto espera: dois toques seguidos não fazem dois pedidos. *@
+        <button type="submit" class="btn-primario" disabled="@aEnviar">
+            @(aEnviar ? "A entrar..." : "Entrar")
+        </button>
+    </EditForm>
+
+    <p class="cartao-conta-rodape">Ainda não tens conta? <a href="conta/registar">Regista-te</a></p>
+</CartaoConta>
+
+@code {
+    [SupplyParameterFromQuery(Name = "voltar")] public string? Voltar { get; set; }
+    [SupplyParameterFromQuery(Name = "conta")] public string? Conta { get; set; }
+
+    private readonly EntrarDto dados = new();
+    private string? erro;
+    private bool aEnviar;
+
+    private async Task EntrarAsync()
+    {
+        aEnviar = true;
+        erro = null;
+
+        var resultado = await Sessao.EntrarAsync(dados);
+        aEnviar = false;
+
+        if (!resultado.Sucesso)
+        {
+            erro = resultado.Mensagem;
+            return;
+        }
+
+        Notificacoes.Sucesso("Sessão iniciada.");
+        Navegacao.NavigateTo(DestinoSeguro());
+    }
+
+    private string DestinoSeguro() =>
+        string.IsNullOrEmpty(Voltar) || Voltar.Contains(':') || Voltar.StartsWith("//")
+            ? ""
+            : Voltar.TrimStart('/');
+}

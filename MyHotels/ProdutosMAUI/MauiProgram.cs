@@ -1,8 +1,9 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using Microsoft.AspNetCore.Components.Authorization;
+using Microsoft.Extensions.Logging;
+using MyHotels.Cliente.MAUI.Sessao;
 using MyHotels.RCL.API;
 using MyHotels.RCL.API.Services;
 using MyHotels.RCL.Comum.Services;
-using ProdutosMAUI;
 
 namespace MyHotels.Cliente.MAUI;
 
@@ -30,6 +31,17 @@ public static class MauiProgram
 
         builder.Services.AdicionarServicosApiMyHotels(apiBaseUrl);
         builder.Services.AddScoped<INotificacoes, ServicoNotificacoes>();
+
+        // ---------- Aula B: a sessão no MAUI ----------
+        // Um só objeto, pedido por dois nomes: a página Entrar pede SessaoMaui (para o EntrarAsync);
+        // o ApiClienteBase e o TopBar pedem ISessaoUtilizador. As duas linhas dão o MESMO objeto.
+        builder.Services.AddScoped<SessaoMaui>();
+        builder.Services.AddScoped<ISessaoUtilizador>(sp => sp.GetRequiredService<SessaoMaui>());
+
+        // Quem é o utilizador, para o <AuthorizeView> (na Web o ASP.NET Core já traz um; aqui é o nosso).
+        builder.Services.AddScoped<AuthenticationStateProvider, EstadoAutenticacaoMaui>();
+        builder.Services.AddAuthorizationCore();
+        builder.Services.AddCascadingAuthenticationState();
 
         return builder.Build();
     }

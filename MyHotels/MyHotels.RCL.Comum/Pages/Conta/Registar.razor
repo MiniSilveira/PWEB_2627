@@ -1,0 +1,88 @@
+@page "/conta/registar"
+@* Criar conta: uma página só, para a Web e o MAUI. Não cria sessão: é só um POST à API.
+   No fim, vai para a página Entrar da app (com "Conta criada"). *@
+@inject IAutenticacaoApi Autenticacao
+@inject NavigationManager Navegacao
+
+<PageTitle>Criar conta · MyHotels</PageTitle>
+
+<CartaoConta Titulo="Criar conta" Subtitulo="Para guardares os favoritos e a reserva na tua conta, e confirmares reservas." Largo="true">
+    <EditForm Model="dados" OnValidSubmit="RegistarAsync">
+        <DataAnnotationsValidator />
+
+        @if (erro is not null)
+        {
+            <div class="caixa-erro" role="alert" style="margin-bottom:1rem"><span>@erro</span></div>
+        }
+
+        <div class="linha-2">
+            <div class="campo largura-total">
+                <label for="nome">Nome completo</label>
+                <InputText id="nome" @bind-Value="dados.Nome" autocomplete="name" />
+                <ValidationMessage For="() => dados.Nome" />
+            </div>
+            <div class="campo largura-total">
+                <label for="email">Email</label>
+                <InputText id="email" @bind-Value="dados.Email" autocomplete="email" />
+                <ValidationMessage For="() => dados.Email" />
+            </div>
+            <div class="campo">
+                <label for="password">Palavra-passe</label>
+                <InputText id="password" type="password" @bind-Value="dados.Password" autocomplete="new-password" />
+                <ValidationMessage For="() => dados.Password" />
+            </div>
+            <div class="campo">
+                <label for="confirmar">Repete a palavra-passe</label>
+                <InputText id="confirmar" type="password" @bind-Value="dados.ConfirmarPassword" autocomplete="new-password" />
+                <ValidationMessage For="() => dados.ConfirmarPassword" />
+            </div>
+        </div>
+        <p class="ajuda">Pelo menos 6 carateres, com maiúscula, minúscula, algarismo e um símbolo (por exemplo, Hotel.2026).</p>
+
+        <div class="linha-2">
+            <div class="campo">
+                <label for="telemovel">Telemóvel</label>
+                <InputText id="telemovel" type="tel" @bind-Value="dados.Telemovel" autocomplete="tel" />
+                <ValidationMessage For="() => dados.Telemovel" />
+            </div>
+            <div class="campo">
+                <label for="nif">NIF</label>
+                <InputNumber id="nif" @bind-Value="dados.NIF" />
+                <ValidationMessage For="() => dados.NIF" />
+            </div>
+        </div>
+
+        <h2 class="titulo-secao">Morada</h2>
+        <FormMorada Morada="dados.Morada" />
+
+        <button type="submit" class="btn-primario" disabled="@aEnviar">
+            @(aEnviar ? "A criar a conta..." : "Criar conta")
+        </button>
+    </EditForm>
+
+    <p class="cartao-conta-rodape">Já tens conta? <a href="conta/entrar">Entra</a></p>
+</CartaoConta>
+
+@code {
+    private readonly RegistarDto dados = new();
+    private string? erro;
+    private bool aEnviar;
+
+    private async Task RegistarAsync()
+    {
+        aEnviar = true;
+        erro = null;
+
+        var resultado = await Autenticacao.RegistarAsync(dados);
+        aEnviar = false;
+
+        if (!resultado.Sucesso)
+        {
+            erro = resultado.Mensagem;   // "Já existe uma conta com o email…", "O NIF é inválido."
+            return;
+        }
+
+        // A mensagem vai no endereço (e não numa notificação): na Web, a página Entrar recarrega por inteiro.
+        Navegacao.NavigateTo("conta/entrar?conta=criada");
+    }
+}

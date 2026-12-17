@@ -35,9 +35,13 @@ public class LinhaReserva
 
     public int TaxaIva { get; set; }
 
-    public int Quantidade { get; set; }
+    // Aula C: o que o cliente pediu e o que havia disponível no momento.
+    // Pediu 3 quartos e só havia 1: QuantidadePedida = 3, QuantidadeConfirmada = 1.
+    // Sem nenhum: QuantidadeConfirmada = 0. A linha fica, para o cliente ver o que faltou.
+    public int QuantidadePedida { get; set; }
+    public int QuantidadeConfirmada { get; set; }
 
-    // PrecoNoite × Noites × Quantidade (com IVA).
+    // PrecoNoite × Noites × QuantidadeConfirmada (com IVA): só se paga o que foi confirmado.
     [Column(TypeName = "decimal(10,2)")]
     public decimal TotalLinha { get; set; }
 }

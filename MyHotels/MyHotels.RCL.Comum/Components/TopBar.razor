@@ -1,9 +1,12 @@
-@* Barra de topo, igual na Web e no MAUI. Os contadores atualizam-se sozinhos (evento Mudou).
-   O nome do cliente e o Sair chegam na aula B. *@
+@* Barra de topo, igual na Web e no MAUI.
+   Aula B: com sessão, mostra "Olá, Ana" e Sair. O TopBar não sabe onde cada app guarda a sessão:
+   o <AuthorizeView> pergunta "há alguém?", e o Sair é pedido à ISessaoUtilizador. *@
 @using System.Globalization
 @implements IDisposable
 @inject IReservaEstado Reserva
 @inject IFavoritosEstado Favoritos
+@inject ISessaoUtilizador Sessao
+@inject INotificacoes Notificacoes
 
 <div class="topbar">
     <a class="topbar-marca" href="">
@@ -39,29 +42,57 @@
     </nav>
 
     <nav class="topbar-grupo topbar-conta">
-        <a class="topbar-botao topbar-entrar" href="conta/entrar">
-            <Icone Nome="entrar" Tamanho="20" />
-            <span class="topbar-texto">Entrar</span>
-        </a>
-        <a class="topbar-botao topbar-registar" href="conta/registar">
-            <Icone Nome="registar" Tamanho="20" />
-            <span class="topbar-texto">Registar</span>
-        </a>
+        <AuthorizeView>
+            <Authorized>
+                <a class="topbar-ola" href="conta/perfil" title="A minha conta">
+                    <Icone Nome="utilizador" Tamanho="20" />
+                    <span class="topbar-texto">Olá, @Identidade.PrimeiroNome(context.User)</span>
+                </a>
+                <button type="button" class="topbar-botao topbar-entrar" @onclick="SairAsync">
+                    <Icone Nome="sair" Tamanho="20" />
+                    <span class="topbar-texto">Sair</span>
+                </button>
+            </Authorized>
+            <NotAuthorized>
+                <a class="topbar-botao topbar-entrar" href="conta/entrar">
+                    <Icone Nome="entrar" Tamanho="20" />
+                    <span class="topbar-texto">Entrar</span>
+                </a>
+                <a class="topbar-botao topbar-registar" href="conta/registar">
+                    <Icone Nome="registar" Tamanho="20" />
+                    <span class="topbar-texto">Registar</span>
+                </a>
+            </NotAuthorized>
+        </AuthorizeView>
     </nav>
 </div>
 
 @code {
     private static readonly CultureInfo Portugues = CultureInfo.GetCultureInfo("pt-PT");
 
-    // No arranque: começa a ouvir e lê o que estava guardado no dispositivo.
     protected override async Task OnInitializedAsync()
     {
         Reserva.Mudou += Atualizar;
         Favoritos.Mudou += Atualizar;
         await Task.WhenAll(Reserva.CarregarAsync(), Favoritos.CarregarAsync());
+        MostrarAvisos();
     }
 
-    private void Atualizar() => _ = InvokeAsync(StateHasChanged);
+    private void Atualizar() => _ = InvokeAsync(() =>
+    {
+        MostrarAvisos();
+        StateHasChanged();
+    });
+
+    // O TopBar está em todas as páginas: é o sítio certo para mostrar os avisos da reserva, uma só vez.
+    private void MostrarAvisos()
+    {
+        foreach (var aviso in Reserva.RetirarAvisos())
+            Notificacoes.Aviso(aviso);
+    }
+
+    // Web: vai a /conta/sair (apaga o cookie). MAUI: apaga o SecureStorage. O TopBar não precisa de saber.
+    private Task SairAsync() => Sessao.SairAsync();
 
     public void Dispose()
     {

@@ -1,0 +1,11 @@
+@* Mostrado pelo Routes (AuthorizeRouteView) quando alguém sem sessão abre uma página com [Authorize].
+   Manda para Entrar e guarda onde estava (?voltar=conta/perfil). *@
+@inject NavigationManager Navegacao
+
+@code {
+    protected override void OnInitialized()
+    {
+        var aqui = Navegacao.ToBaseRelativePath(Navegacao.Uri);
+        Navegacao.NavigateTo($"conta/entrar?voltar={Uri.EscapeDataString(aqui)}");
+    }
+}

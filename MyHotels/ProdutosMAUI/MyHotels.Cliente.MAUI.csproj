@@ -63,7 +63,8 @@
         <PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="$(MauiVersion)" />
         <PackageReference Include="Microsoft.AspNetCore.Components.WebView.Maui" Version="$(MauiVersion)" />
         <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="8.0.1" />
-    </ItemGroup>
+		<PackageReference Include="Microsoft.AspNetCore.Components.Authorization" Version="8.0.22" />
+	</ItemGroup>
 
     <ItemGroup>
       <ProjectReference Include="..\MyHotels.RCL.API\MyHotels.RCL.API.csproj" />
@@ -74,7 +75,7 @@
 
     <ItemGroup>
       <Folder Include="Components\Layout\" />
-      <Folder Include="Components\Pages\" />
+      <Folder Include="Components\Pages\Conta\" />
     </ItemGroup>
 
 </Project>

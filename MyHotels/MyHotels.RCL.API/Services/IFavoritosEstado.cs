@@ -19,7 +19,7 @@ public interface IFavoritosEstado
     bool EFavorito(int alojamentoId);
 
     // Marca ou desmarca. Devolve true se ficou favorito.
-    Task<bool> AlternarAsync(int alojamentoId);
+    Task<ResultadoApi<bool>> AlternarAsync(int alojamentoId);
 
     // Os alojamentos favoritos, com os dados atuais da API.
     Task<ResultadoApi<List<AlojamentoDto>>> ObterAlojamentosAsync();

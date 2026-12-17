@@ -1,0 +1,106 @@
+.cartao-conta[b-mwyo5he247] {
+    max-width: 30rem;
+    margin: 2rem auto;
+    padding: 1.75rem 2rem;
+    border-top: 6px solid var(--cor-primaria);
+    border-radius: var(--raio-cartao);
+    background-color: var(--cor-superficie);
+    box-shadow: var(--sombra-cartao);
+}
+
+    .cartao-conta.largo[b-mwyo5he247] {
+        max-width: 42rem;
+    }
+
+    .cartao-conta h1[b-mwyo5he247] {
+        margin-bottom: 0.25rem;
+        font-size: 1.6rem;
+        color: var(--cor-primaria-escura);
+    }
+
+.cartao-conta-subtitulo[b-mwyo5he247] {
+    margin-bottom: 1.25rem;
+    color: #6b7280;
+}
+
+/* ::deep: os campos est�o no formul�rio da p�gina (outro componente). */
+.cartao-conta[b-mwyo5he247]  .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+    .cartao-conta[b-mwyo5he247]  .campo label {
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    .cartao-conta[b-mwyo5he247]  .campo input {
+        padding: 0.55rem 0.75rem;
+        border: 1px solid var(--cor-borda);
+        border-radius: 8px;
+        font: inherit;
+    }
+
+        .cartao-conta[b-mwyo5he247]  .campo input:focus {
+            outline: 2px solid var(--cor-primaria-clara);
+            border-color: transparent;
+        }
+
+.cartao-conta[b-mwyo5he247]  .validation-message {
+    color: var(--cor-erro);
+    font-size: 0.85rem;
+}
+
+.cartao-conta[b-mwyo5he247]  .btn-primario {
+    width: 100%;
+    padding: 0.7rem;
+}
+
+.cartao-conta[b-mwyo5he247]  .cartao-conta-rodape {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+    .cartao-conta[b-mwyo5he247]  .cartao-conta-rodape a {
+        color: var(--cor-primaria);
+        text-decoration: underline;
+    }
+
+/* Duas colunas nos formul�rios largos (Registar, Perfil); uma no telem�vel. */
+.cartao-conta[b-mwyo5he247]  .linha-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 0.75rem;
+}
+
+.cartao-conta[b-mwyo5he247]  .largura-total {
+    grid-column: 1 / -1;
+}
+
+.cartao-conta[b-mwyo5he247]  .titulo-secao {
+    font-size: 1rem;
+    margin: 0.75rem 0 0.5rem;
+    color: var(--cor-primaria-escura);
+}
+
+.cartao-conta[b-mwyo5he247]  .ajuda {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin: -0.5rem 0 1rem;
+}
+
+@media (max-width: 640px) {
+    .cartao-conta[b-mwyo5he247]  .linha-2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 640px) {
+    .cartao-conta[b-mwyo5he247] {
+        margin: 1rem 0;
+        padding: 1.25rem;
+    }
+}

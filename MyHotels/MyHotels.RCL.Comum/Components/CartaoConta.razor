@@ -1,0 +1,17 @@
+@* Cartão branco ao centro, para as páginas da conta (Entrar, Registar, Perfil).
+   Só desenha a moldura; o formulário é de cada página. *@
+<section class="cartao-conta @(Largo ? "largo" : "")">
+    <h1>@Titulo</h1>
+    @if (Subtitulo is not null)
+    {
+        <p class="cartao-conta-subtitulo">@Subtitulo</p>
+    }
+    @ChildContent
+</section>
+
+@code {
+    [Parameter, EditorRequired] public string Titulo { get; set; } = "";
+    [Parameter] public string? Subtitulo { get; set; }
+    [Parameter] public bool Largo { get; set; }   // formulários com mais campos (Registar, Perfil)
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+}

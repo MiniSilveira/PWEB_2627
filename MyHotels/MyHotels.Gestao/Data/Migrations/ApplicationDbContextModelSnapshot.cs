@@ -237,6 +237,56 @@ namespace MyHotels.Gestao.Migrations
                     b.ToTable("AspNetUsers", (string)null);
                 });
 
+            modelBuilder.Entity("MyHotels.Gestao.Entities.AcaoReserva", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("Data")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Descricao")
+                        .IsRequired()
+                        .HasMaxLength(300)
+                        .HasColumnType("nvarchar(300)");
+
+                    b.Property<string>("EstadoAnterior")
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("EstadoNovo")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("NomeUtilizador")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
+                    b.Property<string>("Perfil")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<int>("ReservaId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UtilizadorId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ReservaId");
+
+                    b.ToTable("AcoesReserva");
+                });
+
             modelBuilder.Entity("MyHotels.Gestao.Entities.Categoria", b =>
                 {
                     b.Property<int>("Id")
@@ -319,7 +369,10 @@ namespace MyHotels.Gestao.Migrations
                     b.Property<int>("ProdutoId")
                         .HasColumnType("int");
 
-                    b.Property<int>("Quantidade")
+                    b.Property<int>("QuantidadeConfirmada")
+                        .HasColumnType("int");
+
+                    b.Property<int>("QuantidadePedida")
                         .HasColumnType("int");
 
                     b.Property<string>("RegimeNome")
@@ -345,7 +398,9 @@ namespace MyHotels.Gestao.Migrations
                         {
                             t.HasCheckConstraint("CK_LinhasReserva_Datas", "[CheckOut] > [CheckIn]");
 
-                            t.HasCheckConstraint("CK_LinhasReserva_Quantidade", "[Quantidade] > 0");
+                            t.HasCheckConstraint("CK_LinhasReserva_QuantidadeConfirmada", "[QuantidadeConfirmada] >= 0 AND [QuantidadeConfirmada] <= [QuantidadePedida]");
+
+                            t.HasCheckConstraint("CK_LinhasReserva_QuantidadePedida", "[QuantidadePedida] > 0");
                         });
                 });
 
@@ -478,6 +533,11 @@ namespace MyHotels.Gestao.Migrations
                     b.Property<DateTime?>("DataPagamento")
                         .HasColumnType("datetime2");
 
+                    b.Property<string>("EmailCliente")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
                     b.Property<string>("Estado")
                         .IsRequired()
                         .HasMaxLength(20)
@@ -503,9 +563,17 @@ namespace MyHotels.Gestao.Migrations
                         .HasMaxLength(20)
                         .HasColumnType("nvarchar(20)");
 
+                    b.Property<string>("ReferenciaDocumentos")
+                        .HasMaxLength(30)
+                        .HasColumnType("nvarchar(30)");
+
                     b.Property<string>("ReferenciaPagamento")
                         .HasMaxLength(50)
                         .HasColumnType("nvarchar(50)");
+
+                    b.Property<string>("TelemovelCliente")
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
 
                     b.Property<decimal>("Total")
                         .HasColumnType("decimal(10,2)");
@@ -639,6 +707,17 @@ namespace MyHotels.Gestao.Migrations
                     b.Navigation("morada");
                 });
 
+            modelBuilder.Entity("MyHotels.Gestao.Entities.AcaoReserva", b =>
+                {
+                    b.HasOne("MyHotels.Gestao.Entities.Reserva", "Reserva")
+                        .WithMany("Acoes")
+                        .HasForeignKey("ReservaId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Reserva");
+                });
+
             modelBuilder.Entity("MyHotels.Gestao.Entities.Favorito", b =>
                 {
                     b.HasOne("MyHotels.Gestao.Entities.Produto", "Produto")
@@ -737,6 +816,8 @@ namespace MyHotels.Gestao.Migrations
 
             modelBuilder.Entity("MyHotels.Gestao.Entities.Reserva", b =>
                 {
+                    b.Navigation("Acoes");
+
                     b.Navigation("Linhas");
                 });
 #pragma warning restore 612, 618

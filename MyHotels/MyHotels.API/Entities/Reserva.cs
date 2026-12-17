@@ -26,6 +26,13 @@ public class Reserva
     [StringLength(200)]
     public string NomeCliente { get; set; } = "";
 
+    // Aula C: os contactos do cliente no momento da reserva (cópias).
+    [StringLength(256)]
+    public string EmailCliente { get; set; } = "";
+
+    [StringLength(20)]
+    public string? TelemovelCliente { get; set; }
+
     public long? NifFaturacao { get; set; }
 
     // Morada de faturação: uma linha NOVA em Moradas (cópia), não a da conta.
@@ -56,5 +63,12 @@ public class Reserva
 
     public DateTime? DataEnvioDocumentos { get; set; }
 
+    // Aula C: a referência (fictícia) dos documentos enviados: DOC-…
+    [StringLength(30)]
+    public string? ReferenciaDocumentos { get; set; }
+
     public ICollection<LinhaReserva> Linhas { get; set; } = [];
+
+    // Aula C: o histórico (quem fez o quê, e quando).
+    public ICollection<AcaoReserva> Acoes { get; set; } = [];
 }

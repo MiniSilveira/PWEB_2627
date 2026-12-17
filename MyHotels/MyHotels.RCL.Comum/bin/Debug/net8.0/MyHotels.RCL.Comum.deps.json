@@ -8,6 +8,7 @@
     ".NETCoreApp,Version=v8.0": {
       "MyHotels.RCL.Comum/1.0.0": {
         "dependencies": {
+          "Microsoft.AspNetCore.Components.Authorization": "8.0.22",
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
           "MyHotels.RCL.API": "1.0.0"
         },
@@ -41,6 +42,18 @@
         }
       },
       "Microsoft.AspNetCore.Components.Analyzers/8.0.22": {},
+      "Microsoft.AspNetCore.Components.Authorization/8.0.22": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Authorization": "8.0.22",
+          "Microsoft.AspNetCore.Components": "8.0.22"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.Authorization.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2225.52808"
+          }
+        }
+      },
       "Microsoft.AspNetCore.Components.Forms/8.0.22": {
         "dependencies": {
           "Microsoft.AspNetCore.Components": "8.0.22"
@@ -285,6 +298,13 @@
       "sha512": "sha512-Xf/+WuHI1obDwkxUb8w5P+JnaQJEau6r/fDkTvikUvTsMJOwsMAlaG67mJBx31z21jv2SGSPiOWLysBcLagcIQ==",
       "path": "microsoft.aspnetcore.components.analyzers/8.0.22",
       "hashPath": "microsoft.aspnetcore.components.analyzers.8.0.22.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Authorization/8.0.22": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-un1vzBjHVorr5DNLXxGFkeH2KReYeKSBEQR+c8y0AEMWB1WaUsg5i3COpwwMZV6Jb4eOVjE6WY38HTs2+Z+XXA==",
+      "path": "microsoft.aspnetcore.components.authorization/8.0.22",
+      "hashPath": "microsoft.aspnetcore.components.authorization.8.0.22.nupkg.sha512"
     },
     "Microsoft.AspNetCore.Components.Forms/8.0.22": {
       "type": "package",

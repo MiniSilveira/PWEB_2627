@@ -52,4 +52,6 @@ public interface IReservaEstado
 
     // As linhas com os dados atuais. Corrige o que deixou de ser possível e explica (Avisos).
     Task<ResultadoApi<ReservaDetalhe>> ObterDetalheAsync();
+
+    List<string> RetirarAvisos() => [];
 }

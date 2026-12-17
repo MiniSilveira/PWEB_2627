@@ -4,6 +4,33 @@
         <name>MyHotels.API</name>
     </assembly>
     <members>
+        <member name="T:MyHotels.API.Controllers.AuthController">
+            <summary>Contas e sessões: registar, entrar, renovar, sair e a minha conta.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.AuthController.#ctor(MyHotels.API.Services.IAuthService,MyHotels.API.Autenticacao.ChavesJwt)">
+            <summary>Contas e sessões: registar, entrar, renovar, sair e a minha conta.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.AuthController.Registar(MyHotels.API.DTOs.RegistarDto)">
+            <summary>Cria uma conta de cliente (role Cliente, estado Activo).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.AuthController.Entrar(MyHotels.API.DTOs.EntrarDto)">
+            <summary>Entra: troca email e palavra-passe por um token de acesso e um refresh token.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.AuthController.Renovar(MyHotels.API.DTOs.RefreshTokenDto)">
+            <summary>Renova: troca o refresh token por um par novo (o enviado deixa de valer).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.AuthController.Sair(MyHotels.API.DTOs.RefreshTokenDto)">
+            <summary>Sai: o refresh token deixa de valer.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.AuthController.ObterConta">
+            <summary>A minha conta (o id vem do token, nunca do endereço).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.AuthController.AtualizarConta(MyHotels.API.DTOs.AtualizarContaDto)">
+            <summary>Altera a minha conta: nome, telemóvel, NIF e morada.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.AuthController.ChavePublica">
+            <summary>A chave pública que verifica as assinaturas (para o jwt.io).</summary>
+        </member>
         <member name="M:MyHotels.API.Controllers.CategoriasController.GetAll">
             <summary>Devolve a lista de todas as categorias, ordenadas pela Ordem.</summary>
         </member>
@@ -11,16 +38,103 @@
             <summary>Devolve uma categoria pelo seu Id.</summary>
         </member>
         <member name="M:MyHotels.API.Controllers.CategoriasController.Create(MyHotels.API.DTOs.CriarCategoriaDto)">
-            <summary>Cria uma nova categoria.</summary>
+            <summary>Cria uma nova categoria (Administrador ou Funcionário).</summary>
         </member>
         <member name="M:MyHotels.API.Controllers.CategoriasController.Update(System.Int32,MyHotels.API.DTOs.AtualizarCategoriaDto)">
-            <summary>Altera uma categoria existente.</summary>
+            <summary>Altera uma categoria existente (Administrador ou Funcionário).</summary>
         </member>
         <member name="M:MyHotels.API.Controllers.CategoriasController.Delete(System.Int32)">
-            <summary>Apaga uma categoria se não tiver alojamentos associados.</summary>
+            <summary>Apaga uma categoria sem alojamentos (Administrador ou Funcionário).</summary>
+        </member>
+        <member name="T:MyHotels.API.Controllers.FavoritosController">
+            <summary>Os favoritos de quem tem a sessão iniciada (só clientes).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.FavoritosController.#ctor(MyHotels.API.Services.IFavoritoService)">
+            <summary>Os favoritos de quem tem a sessão iniciada (só clientes).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.FavoritosController.Obter">
+            <summary>Os meus favoritos, os mais recentes primeiro.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.FavoritosController.Adicionar(System.Int32)">
+            <summary>Marca um alojamento como favorito (PUT: repetir dá o mesmo resultado).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.FavoritosController.Remover(System.Int32)">
+            <summary>Tira um alojamento dos favoritos.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.FavoritosController.Sincronizar(System.Collections.Generic.List{System.Int32})">
+            <summary>Junta aos meus favoritos os do dispositivo (por exemplo [1, 3]).</summary>
+        </member>
+        <member name="T:MyHotels.API.Controllers.MinhaReservaController">
+            <summary>"A minha reserva" (antes de confirmar) de quem tem a sessão iniciada (só clientes).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.MinhaReservaController.#ctor(MyHotels.API.Services.IMinhaReservaService)">
+            <summary>"A minha reserva" (antes de confirmar) de quem tem a sessão iniciada (só clientes).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.MinhaReservaController.Obter">
+            <summary>A minha reserva, com preços e disponibilidade atuais (ajustes em "avisos").</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.MinhaReservaController.Definir(System.Int32,MyHotels.API.DTOs.DefinirItemReservaDto)">
+            <summary>Põe (ou muda) um alojamento: datas e unidades.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.MinhaReservaController.Remover(System.Int32)">
+            <summary>Tira um alojamento da reserva.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.MinhaReservaController.Sincronizar(System.Collections.Generic.List{MyHotels.API.DTOs.LinhaReservaDispositivoDto})">
+            <summary>Junta a reserva do dispositivo à da conta (mesmas datas: soma; datas diferentes: fica a do dispositivo).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ModosDisponibilizacaoController.GetAll">
+            <summary>Lista dos modos de disponibilização (regimes).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ModosDisponibilizacaoController.GetById(System.Int32)">
+            <summary>Devolve um modo de disponibilização pelo seu Id.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ModosDisponibilizacaoController.Create(MyHotels.API.DTOs.CriarModoDisponibilizacaoDto)">
+            <summary>Cria um modo de disponibilização (Administrador ou Funcionário).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ModosDisponibilizacaoController.Update(System.Int32,MyHotels.API.DTOs.AtualizarModoDisponibilizacaoDto)">
+            <summary>Altera um modo de disponibilização (Administrador ou Funcionário).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ModosDisponibilizacaoController.Delete(System.Int32)">
+            <summary>Apaga um modo de disponibilização (Administrador ou Funcionário).</summary>
         </member>
         <member name="M:MyHotels.API.Controllers.ProdutosController.GetAll(System.Nullable{System.Int32},System.String)">
             <summary>Lista de alojamentos. Pode ser filtrada por categoria ou texto.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ProdutosController.GetById(System.Int32)">
+            <summary>Devolve um alojamento pelo seu Id.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ProdutosController.Create(MyHotels.API.DTOs.CriarProdutoDto)">
+            <summary>Cria um alojamento (Administrador ou Funcionário).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ProdutosController.Update(System.Int32,MyHotels.API.DTOs.AtualizarProdutoDto)">
+            <summary>Altera um alojamento (Administrador ou Funcionário).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ProdutosController.Delete(System.Int32)">
+            <summary>Apaga um alojamento (Administrador ou Funcionário).</summary>
+        </member>
+        <member name="T:MyHotels.API.Controllers.ReservasController">
+            <summary>As reservas efetivas de quem tem sessão iniciada (só clientes).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ReservasController.#ctor(MyHotels.API.Services.IReservaService)">
+            <summary>As reservas efetivas de quem tem sessão iniciada (só clientes).</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ReservasController.Criar(MyHotels.API.DTOs.CriarReservaDto)">
+            <summary>Cria a reserva com "A minha reserva" inteira.</summary>
+            <remarks>Alojamentos, datas, unidades e preços vêm da API, não do pedido.
+            Se faltar disponibilidade, a linha fica com o que havia (quantidadeConfirmada).</remarks>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ReservasController.Listar(MyHotels.API.DTOs.FiltroReservasDto)">
+            <summary>As minhas reservas: filtros, ordenação e páginas no endereço.</summary>
+            <remarks>Exemplo: /api/reservas?estado=Paga&amp;ordem=antigas&amp;pagina=2&amp;porPagina=5</remarks>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ReservasController.Obter(System.Int32)">
+            <summary>Uma reserva, com as linhas, a morada de faturação e o histórico.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ReservasController.Pagar(System.Int32)">
+            <summary>Pagamento simulado (2 segundos): a reserva fica à espera da confirmação do hotel.</summary>
+        </member>
+        <member name="M:MyHotels.API.Controllers.ReservasController.Cancelar(System.Int32,MyHotels.API.DTOs.CancelarReservaDto)">
+            <summary>Cancela a reserva (só até estar paga) e devolve a disponibilidade.</summary>
         </member>
         <member name="T:MyHotels.API.DTOs.AtualizarCategoriaDto">
             <summary>Os dados necessários para alterar uma categoria existente. O id viaja no URL.</summary>
@@ -28,6 +142,24 @@
         <member name="P:MyHotels.API.DTOs.AtualizarProdutoDto.TaxaIva">
             <summary>A taxa de IVA (%): 6, 13 ou 23.</summary>
             <example>6</example>
+        </member>
+        <member name="T:MyHotels.API.DTOs.ContaDto">
+            <summary>A conta de quem tem a sessão iniciada (GET /api/auth/me).</summary>
+        </member>
+        <member name="M:MyHotels.API.DTOs.ContaDto.#ctor(System.String,System.String,System.String,System.String,System.Nullable{System.Int64},MyHotels.API.DTOs.MoradaDto,System.Collections.Generic.IList{System.String})">
+            <summary>A conta de quem tem a sessão iniciada (GET /api/auth/me).</summary>
+        </member>
+        <member name="T:MyHotels.API.DTOs.AtualizarContaDto">
+            <summary>O que se envia no PUT /api/auth/me.</summary>
+        </member>
+        <member name="P:MyHotels.API.DTOs.AtualizarContaDto.Nome">
+            <example>Ana Silva</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.AtualizarContaDto.Telemovel">
+            <example>912345678</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.AtualizarContaDto.NIF">
+            <example>123456789</example>
         </member>
         <member name="T:MyHotels.API.DTOs.CriarCategoriaDto">
             <summary>Os dados necessários para criar uma nova categoria.</summary>
@@ -64,6 +196,105 @@
         <member name="P:MyHotels.API.DTOs.CriarProdutoDto.CategoriaId">
             <summary>A categoria do alojamento.</summary>
             <example>1</example>
+        </member>
+        <member name="T:MyHotels.API.DTOs.EntrarDto">
+            <summary>O que se envia no POST /api/auth/entrar.</summary>
+        </member>
+        <member name="P:MyHotels.API.DTOs.EntrarDto.Email">
+            <example>admin@localhost.com</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.EntrarDto.Password">
+            <example>Is3C..00</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.EntrarDto.Aplicacao">
+            <example>Web</example>
+        </member>
+        <member name="T:MyHotels.API.DTOs.ItemReservaDto">
+            <summary>Uma linha: o alojamento com os dados ATUAIS, as datas, as unidades e o subtotal.</summary>
+        </member>
+        <member name="M:MyHotels.API.DTOs.ItemReservaDto.#ctor(MyHotels.API.DTOs.ProdutoDto,System.DateOnly,System.DateOnly,System.Int32)">
+            <summary>Uma linha: o alojamento com os dados ATUAIS, as datas, as unidades e o subtotal.</summary>
+        </member>
+        <member name="T:MyHotels.API.DTOs.MinhaReservaDto">
+            <summary>A reserva em preparação: as linhas, o total e os avisos de ajustes.</summary>
+        </member>
+        <member name="M:MyHotels.API.DTOs.MinhaReservaDto.#ctor(System.Collections.Generic.List{MyHotels.API.DTOs.ItemReservaDto},System.Collections.Generic.List{System.String})">
+            <summary>A reserva em preparação: as linhas, o total e os avisos de ajustes.</summary>
+        </member>
+        <member name="T:MyHotels.API.DTOs.DefinirItemReservaDto">
+            <summary>O que entra no PUT /api/reserva/{produtoId}.</summary>
+        </member>
+        <member name="P:MyHotels.API.DTOs.DefinirItemReservaDto.CheckIn">
+            <example>2026-12-20</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.DefinirItemReservaDto.CheckOut">
+            <example>2026-12-23</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.DefinirItemReservaDto.Quantidade">
+            <example>1</example>
+        </member>
+        <member name="T:MyHotels.API.DTOs.LinhaReservaDispositivoDto">
+            <summary>Uma linha da reserva que estava no dispositivo (POST /api/reserva/sincronizar).</summary>
+        </member>
+        <member name="P:MyHotels.API.DTOs.LinhaReservaDispositivoDto.ProdutoId">
+            <example>1</example>
+        </member>
+        <member name="T:MyHotels.API.DTOs.MoradaDto">
+            <summary>Uma morada.</summary>
+        </member>
+        <member name="P:MyHotels.API.DTOs.MoradaDto.Rua">
+            <example>Rua da Sofia, 12</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.MoradaDto.Localidade">
+            <example>Santa Cruz</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.MoradaDto.Cidade">
+            <example>Coimbra</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.MoradaDto.CodigoPostal">
+            <example>3000-123</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.MoradaDto.Pais">
+            <example>Portugal</example>
+        </member>
+        <member name="T:MyHotels.API.DTOs.RefreshTokenDto">
+            <summary>O refresh token recebido no entrar (ou na última renovação).</summary>
+        </member>
+        <member name="P:MyHotels.API.DTOs.RefreshTokenDto.RefreshToken">
+            <example>cole aqui o refreshToken</example>
+        </member>
+        <member name="T:MyHotels.API.DTOs.RegistarDto">
+            <summary>O que se envia no POST /api/auth/registar.</summary>
+        </member>
+        <member name="P:MyHotels.API.DTOs.RegistarDto.Nome">
+            <example>Ana Silva</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.RegistarDto.Email">
+            <example>ana@exemplo.pt</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.RegistarDto.Password">
+            <example>Hotel.2026</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.RegistarDto.Telemovel">
+            <example>912345678</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.RegistarDto.NIF">
+            <example>123456789</example>
+        </member>
+        <member name="P:MyHotels.API.DTOs.RegistarDto.Morada">
+            <summary>A morada (obrigatória: é a morada de faturação por omissão).</summary>
+        </member>
+        <member name="T:MyHotels.API.DTOs.SessaoDto">
+            <summary>A sessão: os tokens e o utilizador.</summary>
+        </member>
+        <member name="M:MyHotels.API.DTOs.SessaoDto.#ctor(System.String,System.DateTime,System.String,MyHotels.API.DTOs.UtilizadorDto)">
+            <summary>A sessão: os tokens e o utilizador.</summary>
+        </member>
+        <member name="T:MyHotels.API.DTOs.UtilizadorDto">
+            <summary>Quem tem a sessão iniciada.</summary>
+        </member>
+        <member name="M:MyHotels.API.DTOs.UtilizadorDto.#ctor(System.String,System.String,System.String,System.Collections.Generic.IList{System.String})">
+            <summary>Quem tem a sessão iniciada.</summary>
         </member>
     </members>
 </doc>

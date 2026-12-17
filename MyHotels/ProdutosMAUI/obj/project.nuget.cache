@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "8vOhbrsaPEk=",
+  "dgSpecHash": "jtFOr+p46DQ=",
   "success": true,
   "projectFilePath": "C:\\Users\\minis\\Documents\\GitHub\\PWEB_2627\\MyHotels\\ProdutosMAUI\\MyHotels.Cliente.MAUI.csproj",
   "expectedPackageFiles": [
@@ -8,6 +8,7 @@
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.authorization\\8.0.22\\microsoft.aspnetcore.authorization.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components\\8.0.22\\microsoft.aspnetcore.components.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.analyzers\\8.0.22\\microsoft.aspnetcore.components.analyzers.8.0.22.nupkg.sha512",
+    "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.authorization\\8.0.22\\microsoft.aspnetcore.components.authorization.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.forms\\8.0.22\\microsoft.aspnetcore.components.forms.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.web\\8.0.22\\microsoft.aspnetcore.components.web.8.0.22.nupkg.sha512",
     "C:\\Users\\minis\\.nuget\\packages\\microsoft.aspnetcore.components.webview\\8.0.10\\microsoft.aspnetcore.components.webview.8.0.10.nupkg.sha512",

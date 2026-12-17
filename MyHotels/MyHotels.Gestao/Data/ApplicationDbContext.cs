@@ -1,4 +1,4 @@
-using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using MyHotels.Gestao.Entities;
 
@@ -18,21 +18,24 @@ public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options
     public DbSet<Reserva> Reservas { get; set; }
     public DbSet<LinhaReserva> LinhasReserva { get; set; }
 
+    // Aula C: o histórico das reservas.
+    public DbSet<AcaoReserva> AcoesReserva { get; set; }
+
     protected override void OnModelCreating(ModelBuilder builder)
     {
         // Nunca apagar: configura as tabelas do Identity.
         base.OnModelCreating(builder);
 
-        // N�o podem existir duas categorias com o mesmo nome.
+        // Não podem existir duas categorias com o mesmo nome.
         builder.Entity<Categoria>().HasIndex(c => c.Nome).IsUnique();
 
-        // Produtos (alojamentos): pre�o > 0 e taxa de IVA v�lida.
+        // Produtos (alojamentos): preço > 0 e taxa de IVA válida.
         builder.Entity<Produto>().ToTable(t =>
         {
             t.HasCheckConstraint("CK_Produtos_PrecoBase", "[PrecoBase] > 0");
             t.HasCheckConstraint("CK_Produtos_TaxaIva", $"[TaxaIva] IN ({string.Join(", ", TaxasIva.Todas)})");
         });
-        // Os alojamentos que j� existem ficam com 6 % (sem isto ficavam a 0 e o CHECK recusava).
+        // Os alojamentos que já existem ficam com 6 % (sem isto ficavam a 0 e o CHECK recusava).
         builder.Entity<Produto>().Property(p => p.TaxaIva).HasDefaultValue(TaxasIva.Reduzida);
 
         // ---------- Favoritos ----------
@@ -56,7 +59,7 @@ public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options
 
         // ---------- Reservas ----------
         builder.Entity<Reserva>().HasIndex(r => r.Numero).IsUnique();
-        // Restrict: n�o se apaga um cliente com reservas (s�o documentos).
+        // Restrict: não se apaga um cliente com reservas (são documentos).
         builder.Entity<Reserva>().HasOne<ApplicationUser>().WithMany()
             .HasForeignKey(r => r.UtilizadorId).OnDelete(DeleteBehavior.Restrict);
         builder.Entity<Reserva>().HasOne(r => r.MoradaFaturacao).WithMany()
@@ -67,13 +70,22 @@ public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options
         // Apagar a reserva apaga as linhas.
         builder.Entity<LinhaReserva>().HasOne(l => l.Reserva).WithMany(r => r.Linhas)
             .HasForeignKey(l => l.ReservaId).OnDelete(DeleteBehavior.Cascade);
-        // Restrict: n�o se apaga um alojamento que tenha reservas (regra do enunciado).
+        // Restrict: não se apaga um alojamento que tenha reservas (regra do enunciado).
         builder.Entity<LinhaReserva>().HasOne(l => l.Produto).WithMany()
             .HasForeignKey(l => l.ProdutoId).OnDelete(DeleteBehavior.Restrict);
+        // Aula C: a pedida é sempre positiva; a confirmada vai de 0 até à pedida.
+        // (Substituem a CK_LinhasReserva_Quantidade: a coluna Quantidade deu lugar a estas duas.)
         builder.Entity<LinhaReserva>().ToTable(t =>
         {
-            t.HasCheckConstraint("CK_LinhasReserva_Quantidade", "[Quantidade] > 0");
+            t.HasCheckConstraint("CK_LinhasReserva_QuantidadePedida", "[QuantidadePedida] > 0");
+            t.HasCheckConstraint("CK_LinhasReserva_QuantidadeConfirmada",
+                "[QuantidadeConfirmada] >= 0 AND [QuantidadeConfirmada] <= [QuantidadePedida]");
             t.HasCheckConstraint("CK_LinhasReserva_Datas", "[CheckOut] > [CheckIn]");
         });
+
+        // ---------- Aula C: o histórico das reservas ----------
+        // Apagar a reserva apaga o histórico. Sem ligação ao utilizador (ver AcaoReserva).
+        builder.Entity<AcaoReserva>().HasOne(a => a.Reserva).WithMany(r => r.Acoes)
+            .HasForeignKey(a => a.ReservaId).OnDelete(DeleteBehavior.Cascade);
     }
 }

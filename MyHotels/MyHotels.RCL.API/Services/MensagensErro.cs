@@ -18,10 +18,16 @@ public static class MensagensErro
         [SemLigacao] = "Não foi possível contactar o MyHotels. Verifica a ligação à internet.",
         [SemResposta] = "O MyHotels está a demorar a responder. Tenta outra vez daqui a pouco.",
         [RespostaInvalida] = "O MyHotels respondeu de forma inesperada. Tenta outra vez.",
+        // Aula B: os 401 querem todos dizer o mesmo, para o cliente.
         ["NAO_AUTENTICADO"] = "A sessão terminou. Entra outra vez.",
+        ["SESSAO_EXPIRADA"] = "A sessão terminou. Entra outra vez.",
+        ["TOKEN_EXPIRADO"] = "A sessão terminou. Entra outra vez.",
+        ["TOKEN_INVALIDO"] = "A sessão terminou. Entra outra vez.",
+        ["CONTA_PENDENTE"] = "A tua conta não está ativa. Contacta o MyHotels.",
         ["SEM_PERMISSAO"] = "Não tens permissão para fazer isto.",
         ["NAO_ENCONTRADO"] = "Não encontrámos o que procuravas.",
         ["ALOJAMENTO_NAO_ENCONTRADO"] = "Este alojamento já não existe.",
+        ["PRODUTO_NAO_ENCONTRADO"] = "Este alojamento já não existe.",
         ["CATEGORIA_NAO_ENCONTRADA"] = "Esta categoria já não existe.",
         ["ERRO_INTERNO"] = "Aconteceu um erro no servidor. Tenta outra vez daqui a pouco."
     };

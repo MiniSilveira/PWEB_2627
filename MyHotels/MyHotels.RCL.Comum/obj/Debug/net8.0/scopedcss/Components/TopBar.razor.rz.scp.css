@@ -134,6 +134,31 @@
     }
 }
 
+/* O Sair � um <button>: tira-se o aspeto de bot�o do browser. */
+button.topbar-botao[b-xkxekh32fg] {
+    background: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* "Ol�, Ana": leva � p�gina A minha conta (B.9). */
+.topbar-ola[b-xkxekh32fg] {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.4rem;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+    .topbar-ola:hover[b-xkxekh32fg] {
+        background-color: rgba(255, 255, 255, 0.15);
+        color: #fff;
+    }
+
 /* Telem�vel: s� �cones */
 @media (max-width: 640px) {
     .topbar[b-xkxekh32fg] {

@@ -24,8 +24,16 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xCb3Rhb0luZm8ucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Components/FormMorada.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xGb3JtTW9yYWRhLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Components/ImagemAlojameto.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJbWFnZW1BbG9qYW1ldG8ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Components/IrParaEntrar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJclBhcmFFbnRyYXIucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Components/ModalConfirmacao.razor]
@@ -34,6 +42,14 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Layout/MainLayout.razor]
 build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Pages/Conta/Perfil.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFcUGVyZmlsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Pages/Conta/Registar.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFcUmVnaXN0YXIucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/_Imports.razor]
@@ -63,6 +79,10 @@ build_metadata.AdditionalFiles.CssScope = b-90uyqnwp9b
 [C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Components/CartaoCategoria.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xDYXJ0YW9DYXRlZ29yaWEucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-7u6c03misa
+
+[C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Components/CartaoConta.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xDYXJ0YW9Db250YS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-mwyo5he247
 
 [C:/Users/minis/Documents/GitHub/PWEB_2627/MyHotels/MyHotels.RCL.Comum/Components/Destaque.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xEZXN0YXF1ZS5yYXpvcg==

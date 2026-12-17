@@ -57,7 +57,7 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <FileLength>1616</FileLength>
-      <LastWriteTime>Wed, 16 Dec 2026 00:27:47 GMT</LastWriteTime>
+      <LastWriteTime>Thu, 17 Dec 2026 03:28:47 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\RCLReservas.xhaiqs010i.bundle.scp.css'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>

@@ -14,7 +14,7 @@ public static class ServiceCollectionExtensions
     public static IServiceCollection AdicionarServicosApiMyHotels(this IServiceCollection services, string baseUrl)
     {
         services.AddSingleton(new ApiConfig { BaseUrl = baseUrl });
-        services.AddScoped<SessaoUtilizadorService>();
+        
 
         // HttpClient com nome: endereço, header do Dev Tunnel e 15 s de timeout.
         var cliente = services.AddHttpClient(ApiConfig.NomeCliente, c =>
@@ -34,18 +34,26 @@ public static class ServiceCollectionExtensions
         // Serviços novos (A.4): as páginas pedem estas interfaces.
         services.AddScoped<ICategoriasApi, CategoriasApi>();
         services.AddScoped<IAlojamentosApi, AlojamentosApi>();
+        // Aula B: os pedidos de /api/auth (entrar, renovar, sair). A sessão regista-a cada app.
+        services.AddScoped<IAutenticacaoApi, AutenticacaoApi>();
+        // Aula B: a minha conta (com token: a ISessaoUtilizador é registada por cada app).
+        services.AddScoped<IContaApi, ContaApi>();
         // Estado do visitante (A.6): localStorage, favoritos e "A minha reserva".
         // Scoped: na Web, um por separador; no MAUI, um para a app.
         services.AddScoped<IArmazenamentoLocal, ArmazenamentoLocal>();
-        services.AddScoped<IFavoritosEstado, FavoritosLocais>();
-        services.AddScoped<IReservaEstado, ReservaLocal>();
+        // Aula B: as classes locais continuam, mas agora são usadas pelos estados (não pelos componentes).
+        services.AddScoped<FavoritosLocais>();
+        services.AddScoped<ReservaLocal>();
+        services.AddScoped<IFavoritosApi, FavoritosApi>();
+        services.AddScoped<IReservaApi, ReservaApi>();
+        // Os componentes pedem as interfaces: o estado escolhe dispositivo ou conta.
+        services.AddScoped<IFavoritosEstado, FavoritosEstado>();
+        services.AddScoped<IReservaEstado, ReservaEstado>();
 
         // Serviços antigos: continuam a receber um HttpClient, agora vindo da fábrica.
         // O Auth muda na aula B; as Reservas na aula C.
         services.AddScoped(sp => sp.GetRequiredService<IHttpClientFactory>().CreateClient(ApiConfig.NomeCliente));
-        services.AddScoped<IAuthApiService, AuthApiService>();
-        services.AddScoped<IReservasApiService, ReservasApiService>();
-
+        
         return services;
     }
 }

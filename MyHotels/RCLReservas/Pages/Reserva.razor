@@ -58,7 +58,15 @@ else
         <div class="reserva-acoes">
             <button type="button" class="btn-secundario" @onclick="() => aLimpar = true">Limpar reserva</button>
             @* Confirmar e pagar exige conta (aula B) e chega na aula C. *@
-            <a class="btn-primario" href="conta/entrar">Entrar para confirmar a reserva</a>
+                        <AuthorizeView>
+                <Authorized>
+                    @* Confirmar e pagar chega na aula C. *@
+                    <button type="button" class="btn-primario" disabled title="Chega na aula C">Confirmar reserva</button>
+                </Authorized>
+                <NotAuthorized>
+                    <a class="btn-primario" href="conta/entrar?voltar=reserva">Entrar para confirmar a reserva</a>
+                </NotAuthorized>
+            </AuthorizeView>
         </div>
     </div>
 }

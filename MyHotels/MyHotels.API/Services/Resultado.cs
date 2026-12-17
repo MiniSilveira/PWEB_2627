@@ -19,4 +19,12 @@ public class Resultado<T>
 
     public static Resultado<T> Conflito(string codigo, string mensagem) =>
         new() { Sucesso = false, Codigo = codigo, Mensagem = mensagem, StatusErro = 409 };
+
+    // Ficha 8: não se sabe quem é (credenciais erradas, refresh que já não vale) → 401.
+    public static Resultado<T> NaoAutenticado(string codigo, string mensagem) =>
+        new() { Sucesso = false, Codigo = codigo, Mensagem = mensagem, StatusErro = 401 };
+
+    // Ficha 8: sabe-se quem é, mas não pode (conta Pendente) → 403.
+    public static Resultado<T> Proibido(string codigo, string mensagem) =>
+        new() { Sucesso = false, Codigo = codigo, Mensagem = mensagem, StatusErro = 403 };
 }

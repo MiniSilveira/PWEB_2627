@@ -1,5 +1,5 @@
-@* Bot„o "Reservar" de um alojamento: abre o modal das datas e quantidade.
-   Desativado se esgotado; marcado se j· est· na reserva. *@
+Ôªø@* Bot√£o "Reservar" de um alojamento: abre o modal das datas e quantidade.
+   Desativado se esgotado; marcado se j√° est√° na reserva. *@
 @implements IDisposable
 @inject IReservaEstado Reserva
 
@@ -17,8 +17,8 @@
     private bool naReserva => Reserva.LinhaDe(Alojamento.Id) is not null;
 
     private string titulo => !Alojamento.Disponivel ? "Esgotado"
-                           : naReserva ? "J· est· na reserva: alterar"
-                           : "Juntar ‡ reserva";
+                           : naReserva ? "J√° est√° na reserva: alterar"
+                           : "Juntar √† reserva";
 
     protected override async Task OnInitializedAsync()
     {

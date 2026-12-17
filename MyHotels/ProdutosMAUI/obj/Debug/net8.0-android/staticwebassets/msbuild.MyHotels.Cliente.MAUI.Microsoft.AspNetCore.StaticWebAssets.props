@@ -112,12 +112,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName>ScopedCss</AssetTraitName>
       <AssetTraitValue>ApplicationBundle</AssetTraitValue>
-      <Fingerprint>hje3y21git</Fingerprint>
-      <Integrity>XSYo9Y3qoAISFnDpSMfJwJcqHZit5zwND01ag4ZS8CY=</Integrity>
+      <Fingerprint>18l2s9zt9m</Fingerprint>
+      <Integrity>8afcXwrgRD0xLKmrwkJRLpPhbdyqbDKN+0XhOzHisho=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <FileLength>235</FileLength>
-      <LastWriteTime>Wed, 16 Dec 2026 00:27:49 GMT</LastWriteTime>
+      <LastWriteTime>Thu, 17 Dec 2026 03:28:51 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MyHotels.Cliente.MAUI.styles.css'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>

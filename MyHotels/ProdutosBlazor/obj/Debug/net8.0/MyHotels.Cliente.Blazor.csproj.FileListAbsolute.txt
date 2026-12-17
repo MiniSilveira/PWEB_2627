@@ -17,11 +17,14 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\MyHotels.Cliente.Blazor.pdb
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.AspNetCore.Authorization.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.AspNetCore.Components.dll
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Authorization.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Forms.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Web.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.AspNetCore.Metadata.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
@@ -58,5 +61,3 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\obj\Debug\net8
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\obj\Debug\net8.0\MyHotels.Cliente.Blazor.pdb
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\obj\Debug\net8.0\MyHotels.Cliente.Blazor.genruntimeconfig.cache
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\obj\Debug\net8.0\ref\MyHotels.Cliente.Blazor.dll
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\ProdutosBlazor\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll

@@ -21,8 +21,11 @@
 
     private async Task AlternarAsync()
     {
-        var ficou = await Favoritos.AlternarAsync(Alojamento.Id);
-        if (ficou)
+        // Aula B: na conta, o pedido à API pode falhar.
+        var resultado = await Favoritos.AlternarAsync(Alojamento.Id);
+        if (!resultado.Sucesso)
+            Notificacoes.Erro(resultado.Mensagem!);
+        else if (resultado.Dados)
             Notificacoes.Sucesso($"{Alojamento.Nome} juntou-se aos favoritos.");
         else
             Notificacoes.Info($"{Alojamento.Nome} saiu dos favoritos.");

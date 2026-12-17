@@ -21,7 +21,9 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\scopedcss\Pages\Reserva.razor.rz.scp.css
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\scopedcss\bundle\RCLReservas.styles.css
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\scopedcss\projectbundle\RCLReservas.bundle.scp.css
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\staticwebassets.development.json
@@ -38,5 +40,3 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\refint\RCLReservas.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\RCLReservas.pdb
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\ref\RCLReservas.dll
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\scopedcss\Pages\Reserva.razor.rz.scp.css
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLReservas\obj\Debug\net8.0\scopedcss\projectbundle\RCLReservas.bundle.scp.css

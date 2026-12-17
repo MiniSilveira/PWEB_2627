@@ -21,7 +21,10 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\Pages\Alojamento.razor.rz.scp.css
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\Pages\Alojamentos.razor.rz.scp.css
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\bundle\RCLAlojamentos.styles.css
+C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\projectbundle\RCLAlojamentos.bundle.scp.css
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\staticwebassets.development.json
@@ -38,6 +41,3 @@ C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\refint\RCLAlojamentos.dll
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\RCLAlojamentos.pdb
 C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\ref\RCLAlojamentos.dll
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\Pages\Alojamento.razor.rz.scp.css
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\Pages\Alojamentos.razor.rz.scp.css
-C:\Users\minis\Documents\GitHub\PWEB_2627\MyHotels\RCLAlojamentos\obj\Debug\net8.0\scopedcss\projectbundle\RCLAlojamentos.bundle.scp.css

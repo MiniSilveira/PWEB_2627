@@ -12,6 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
+	  <PackageReference Include="Microsoft.AspNetCore.Components.Authorization" Version="8.0.22" />
     <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="8.0.22" />
   </ItemGroup>
 
@@ -21,7 +22,7 @@
 
   <ItemGroup>
     <Folder Include="Layout\" />
-    <Folder Include="Pages\" />
+    <Folder Include="Pages\Conta\" />
     <Folder Include="wwwroot\css\" />
   </ItemGroup>
 

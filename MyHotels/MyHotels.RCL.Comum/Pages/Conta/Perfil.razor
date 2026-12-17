@@ -1,0 +1,106 @@
+@page "/conta/perfil"
+@* A minha conta. [Authorize]: sem sessão, o AuthorizeRouteView mostra o IrParaEntrar (entra e volta aqui).
+   É a primeira página que usa o token: se tiver expirado, o ApiClienteBase renova-o sem a página dar por isso. *@
+@attribute [Authorize]
+@inject IContaApi ContaApi
+@inject INotificacoes Notificacoes
+
+<PageTitle>A minha conta · MyHotels</PageTitle>
+
+<Voltar />
+
+@if (dados is null && erro is not null)
+{
+    <div class="caixa-erro" role="alert">
+        <span>@erro</span>
+        <button type="button" class="btn-secundario" @onclick="CarregarAsync">Tentar outra vez</button>
+    </div>
+}
+else if (dados is null)
+{
+    <Carregando Texto="A carregar a tua conta..." />
+}
+else
+{
+    <CartaoConta Titulo="A minha conta" Subtitulo="@email" Largo="true">
+        <EditForm Model="dados" OnValidSubmit="GuardarAsync">
+            <DataAnnotationsValidator />
+
+            @if (erro is not null)
+            {
+                <div class="caixa-erro" role="alert" style="margin-bottom:1rem"><span>@erro</span></div>
+            }
+
+            <div class="linha-2">
+                <div class="campo largura-total">
+                    <label for="nome">Nome completo</label>
+                    <InputText id="nome" @bind-Value="dados.Nome" />
+                    <ValidationMessage For="() => dados.Nome" />
+                </div>
+                <div class="campo">
+                    <label for="telemovel">Telemóvel</label>
+                    <InputText id="telemovel" type="tel" @bind-Value="dados.Telemovel" />
+                    <ValidationMessage For="() => dados.Telemovel" />
+                </div>
+                <div class="campo">
+                    <label for="nif">NIF</label>
+                    <InputNumber id="nif" @bind-Value="dados.NIF" />
+                    <ValidationMessage For="() => dados.NIF" />
+                </div>
+            </div>
+
+            <h2 class="titulo-secao">Morada</h2>
+            <FormMorada Morada="dados.Morada" />
+
+            <button type="submit" class="btn-primario" disabled="@aGravar">
+                @(aGravar ? "A guardar..." : "Guardar")
+            </button>
+        </EditForm>
+    </CartaoConta>
+}
+
+@code {
+    private AtualizarContaDto? dados;
+    private string? email;
+    private string? erro;
+    private bool aGravar;
+
+    protected override Task OnInitializedAsync() => CarregarAsync();
+
+    // GET /api/auth/me: preenche o formulário.
+    private async Task CarregarAsync()
+    {
+        erro = null;
+        var resultado = await ContaApi.ObterAsync();
+        if (!resultado.Sucesso)
+        {
+            erro = resultado.Mensagem;
+            return;
+        }
+
+        var conta = resultado.Dados!;
+        email = conta.Email;
+        dados = new AtualizarContaDto
+        {
+            Nome = conta.Nome ?? "",
+            Telemovel = conta.Telemovel ?? "",
+            NIF = conta.NIF,
+            Morada = conta.Morada ?? new MoradaDto()
+        };
+    }
+
+    // PUT /api/auth/me.
+    private async Task GuardarAsync()
+    {
+        aGravar = true;
+        erro = null;
+
+        var resultado = await ContaApi.AtualizarAsync(dados!);
+        aGravar = false;
+
+        if (resultado.Sucesso)
+            Notificacoes.Sucesso("Dados guardados.");
+        else
+            erro = resultado.Mensagem;
+    }
+}

@@ -1,10 +1,42 @@
 ﻿@using System.Reflection
 @using MyHotels.RCL.Comum.Layout
+@inject NavigationManager Navegacao
 
 <Router AppAssembly="@typeof(Program).Assembly"
-        AdditionalAssemblies="@(new Assembly[] { typeof(MyHotels.RCL.Comum._Imports).Assembly, typeof(RCLAlojamentos._Imports).Assembly, typeof(RCLReservas._Imports).Assembly })">
+        AdditionalAssemblies="@(new Assembly[] { typeof(MyHotels.RCL.Comum._Imports).Assembly, typeof(RCLAlojamentos._Imports).Assembly, typeof(RCLReservas._Imports).Assembly })" OnNavigateAsync="AoNavegar">
     <Found Context="routeData">
-        <RouteView RouteData="routeData" DefaultLayout="typeof(MyHotels.RCL.Comum.Layout.MainLayout)" />
+        @* Aula B: respeita o [Authorize] das páginas; sem sessão, manda entrar. *@
+        <AuthorizeRouteView RouteData="routeData" DefaultLayout="typeof(MainLayout)">
+            <NotAuthorized>
+                <IrParaEntrar />
+            </NotAuthorized>
+        </AuthorizeRouteView>
         <FocusOnNavigate RouteData="@routeData" Selector="h1" />
     </Found>
+    <NotFound>
+        <LayoutView Layout="typeof(MainLayout)">
+            <h1>Página não encontrada</h1>
+            <p>Ainda não há nada neste endereço. <a href="">Voltar ao início</a></p>
+        </LayoutView>
+    </NotFound>
 </Router>
+
+@code {
+    // Só existe no pedido HTTP (página estática). Dentro do circuito interativo é null.
+    [CascadingParameter] private HttpContext? HttpContext { get; set; }
+
+    // Páginas que têm de ser carregadas pelo servidor: a Entrar (escreve o cookie) e o Sair (MapGet).
+    private static readonly string[] SoPeloServidor = ["conta/entrar", "conta/sair"];
+
+    private void AoNavegar(NavigationContext contexto)
+    {
+        if (HttpContext is not null) return;   // já é um pedido ao servidor: nada a fazer
+
+        var caminho = contexto.Path.Split('?', '#')[0].Trim('/');
+        if (SoPeloServidor.Contains(caminho, StringComparer.OrdinalIgnoreCase))
+        {
+            // Carrega a página de raiz, sem perder o ?destino=...
+            Navegacao.NavigateTo(Navegacao.ToAbsoluteUri(contexto.Path).ToString(), forceLoad: true);
+        }
+    }
+}
